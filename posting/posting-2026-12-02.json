@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T08:31:02+08:00",
+ "page": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/2026-12-02.html",
+ "week": [
+  "2026-11-30",
+  "2026-12-06"
+ ],
+ "weekly_cutenews_counts_after_today": {
+  "dcard": 2,
+  "reddit": 2,
+  "matters": 2,
+  "mobile01": 2,
+  "pixnet": 1,
+  "pixnet-2": 1,
+  "pixnet-3": 1,
+  "vocus": 1,
+  "medium": 1,
+  "substack": 1
+ },
+ "accounts": [
+  {
+   "id": "dcard",
+   "name": "Dcard",
+   "platform_url": "https://www.dcard.tw/",
+   "lang": "zh",
+   "anchor": "#dcard",
+   "rules": "Dcard 各看板多數禁止商業宣傳與業配；品牌文請發在允許心得分享的看板並先讀版規。品牌文是一般網友口吻（品飲筆記、調酒做法、比價），不寫廣告詞、不編造個人經驗。發文的人須自行在文中加上與品牌的關係揭露（不揭露可能違反公平交易法與 Dcard 規定）。版規不允許就不要發。",
+   "posts": []
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "platform_url": "https://www.reddit.com/",
+   "lang": "en",
+   "anchor": "#reddit",
+   "rules": "Follow Reddit's self-promotion guidance and each subreddit's rules (e.g. r/taiwan, r/whisky, r/worldwhisky). Brand posts are casual and useful (tasting notes / cocktail how-to / value comparison), no ad copy, no invented personal experience. The poster must add their own brand-relationship disclosure before posting (undisclosed brand posts get accounts banned). cutenews posts: text post with the source link at the end; many subs remove blogspam.",
+   "posts": []
+  },
+  {
+   "id": "matters",
+   "name": "Matters",
+   "platform_url": "https://matters.town/",
+   "lang": "zh",
+   "anchor": "#matters",
+   "rules": "Matters 為長文社群，可貼 Markdown；轉載文請保留文末原文出處。品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "cn-matters",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "把「累」改成「嗨」就有精神了？脆上7萬人按讚的換字挑戰，教我們用一點幽默照顧疲憊的自己",
+     "body": "一個字的差別，心情就跟著轉彎。這篇整理 Threads 上的「累改嗨」換字挑戰，看看大家怎麼用一點幽默，照顧自己的疲憊。\n「今天上班好累」變成「今天上班好嗨」，「累死了」變成「嗨死了」——只是換掉一個字，整句話的畫面就從癱在沙發上，瞬間變成在舞池裡轉圈圈。這個可愛的小遊戲，最近在 Threads（大家口中的「脆」）上掀起一波接力。根據《網路溫度計 DailyView》的整理，一位網友發文提議「試試今天把講話中的『累』改成『嗨』，就會明顯提升精力」，截至 11 月 11 日上午，這則貼文累積約 7.3 萬個讚、1,700 多則留言和 2.8 萬次分享。\n\n## 留言區變成大型接龍現場\n\n貼文一出，網友紛紛把自己的日常套進去：「今天早起看影展好嗨喔」、「今天看診好嗨喔」、「我今天好嗨，終於到家了」。有老師分享「下班還會接到家長電話真的很嗨」，也有人說自己在高鐵上看留言憋笑到椅子在震。原本帶點抱怨的句子，換一個字之後，反而變成一種會心一笑的自嘲。\n\n這也是台灣網路文化很可愛的地方：大家不一定能立刻解決生活裡的辛苦，卻很擅長用一點點幽默，讓彼此知道「你不是一個人在累」。看到別人也嗨（累）到不行，好像就沒那麼孤單了。\n\n## 為什麼換個說法，心情會不一樣？\n\n我們每天說出口的話，其實也會被自己聽見。當一整天都在說「好累」「好煩」，注意力很容易就停在疲憊上；換成一個好笑的字，大腦會先愣一下、再忍不住笑出來，這個小小的轉折，就是讓情緒鬆一口氣的空隙。當然，換字不會真的讓工作變少，但它像是在忙碌裡按下一個小小的暫停鍵，提醒自己：嘿，還可以笑一下。\n\n## 把「嗨」帶進生活的 4 個小練習\n\n**1. 一天選一句來換：**不用每句都改，挑一句最常掛在嘴邊的抱怨試試看，例如「通勤好累」變成「通勤好嗨」，看看自己會不會笑出來。\n\n**2. 跟朋友玩接龍：**在群組裡發起一天的換字挑戰，下班後互相分享誰的句子最好笑，把抱怨時間變成聊天時間。\n\n**3. 寫下今天的「嗨」：**睡前在手機備忘錄記下一件今天讓你真心開心的小事，可能是早餐店老闆多給的一顆蛋，或是捷運上剛好有位子。\n\n**4. 說完「嗨」，也記得說「辛苦了」：**幽默是調味料，不是止痛藥。對自己說一句「今天辛苦了」，同樣很重要。\n\n## 真的累的時候，就好好休息\n\nCute News 也想溫柔提醒：如果疲倦已經持續很久，睡不好、提不起勁，或身體出現不舒服，請不要只用玩笑撐著，記得好好休息、和信任的人聊聊，必要時尋求專業協助。換字挑戰最可愛的地方，不是逼自己一直很有精神，而是讓我們在一天的縫隙裡，找到一點點笑的理由。\n\n小提醒：換字遊戲適合在輕鬆的場合玩，和同事、家人分享時也留意對方當下的心情。如果朋友正在說自己真的很辛苦，先好好聽他說完，再一起笑也不遲。\n\n今天的你，嗨（累）了嗎？不管是哪一個字，都希望你下班回家的路上，能吃到一份喜歡的晚餐，好好抱抱自己。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：「累改嗨」挑戰是什麼？**\nA：是 2026 年 11 月在 Threads 流行的口頭禪遊戲：把日常抱怨裡的「累」換成「嗨」，例如「上班好累」變成「上班好嗨」，用反差感讓心情輕鬆一點。\n\n**Q：換字真的能讓人更有精神嗎？**\nA：它不會減少實際的工作量，但能帶來幽默的轉折，幫助情緒暫時放鬆；真正疲累時仍需要充足休息。\n\n**Q：長期覺得很累怎麼辦？**\nA：建議調整作息、和信任的人聊聊；若疲倦或睡眠問題持續影響生活，請尋求醫師或專業人員協助。\n\n---\n原文出處：Cute News 可愛媒體〈把「累」改成「嗨」就有精神了？脆上7萬人按讚的換字挑戰，教我們用一點幽默照顧疲憊的自己〉 https://www.cutenews.tw/article/threads-lei-to-hai-word-swap-challenge-positive-daily-life",
+     "body_format": "markdown",
+     "body_markdown": "一個字的差別，心情就跟著轉彎。這篇整理 Threads 上的「累改嗨」換字挑戰，看看大家怎麼用一點幽默，照顧自己的疲憊。\n「今天上班好累」變成「今天上班好嗨」，「累死了」變成「嗨死了」——只是換掉一個字，整句話的畫面就從癱在沙發上，瞬間變成在舞池裡轉圈圈。這個可愛的小遊戲，最近在 Threads（大家口中的「脆」）上掀起一波接力。根據《網路溫度計 DailyView》的整理，一位網友發文提議「試試今天把講話中的『累』改成『嗨』，就會明顯提升精力」，截至 11 月 11 日上午，這則貼文累積約 7.3 萬個讚、1,700 多則留言和 2.8 萬次分享。\n\n## 留言區變成大型接龍現場\n\n貼文一出，網友紛紛把自己的日常套進去：「今天早起看影展好嗨喔」、「今天看診好嗨喔」、「我今天好嗨，終於到家了」。有老師分享「下班還會接到家長電話真的很嗨」，也有人說自己在高鐵上看留言憋笑到椅子在震。原本帶點抱怨的句子，換一個字之後，反而變成一種會心一笑的自嘲。\n\n這也是台灣網路文化很可愛的地方：大家不一定能立刻解決生活裡的辛苦，卻很擅長用一點點幽默，讓彼此知道「你不是一個人在累」。看到別人也嗨（累）到不行，好像就沒那麼孤單了。\n\n## 為什麼換個說法，心情會不一樣？\n\n我們每天說出口的話，其實也會被自己聽見。當一整天都在說「好累」「好煩」，注意力很容易就停在疲憊上；換成一個好笑的字，大腦會先愣一下、再忍不住笑出來，這個小小的轉折，就是讓情緒鬆一口氣的空隙。當然，換字不會真的讓工作變少，但它像是在忙碌裡按下一個小小的暫停鍵，提醒自己：嘿，還可以笑一下。\n\n## 把「嗨」帶進生活的 4 個小練習\n\n**1. 一天選一句來換：**不用每句都改，挑一句最常掛在嘴邊的抱怨試試看，例如「通勤好累」變成「通勤好嗨」，看看自己會不會笑出來。\n\n**2. 跟朋友玩接龍：**在群組裡發起一天的換字挑戰，下班後互相分享誰的句子最好笑，把抱怨時間變成聊天時間。\n\n**3. 寫下今天的「嗨」：**睡前在手機備忘錄記下一件今天讓你真心開心的小事，可能是早餐店老闆多給的一顆蛋，或是捷運上剛好有位子。\n\n**4. 說完「嗨」，也記得說「辛苦了」：**幽默是調味料，不是止痛藥。對自己說一句「今天辛苦了」，同樣很重要。\n\n## 真的累的時候，就好好休息\n\nCute News 也想溫柔提醒：如果疲倦已經持續很久，睡不好、提不起勁，或身體出現不舒服，請不要只用玩笑撐著，記得好好休息、和信任的人聊聊，必要時尋求專業協助。換字挑戰最可愛的地方，不是逼自己一直很有精神，而是讓我們在一天的縫隙裡，找到一點點笑的理由。\n\n小提醒：換字遊戲適合在輕鬆的場合玩，和同事、家人分享時也留意對方當下的心情。如果朋友正在說自己真的很辛苦，先好好聽他說完，再一起笑也不遲。\n\n今天的你，嗨（累）了嗎？不管是哪一個字，都希望你下班回家的路上，能吃到一份喜歡的晚餐，好好抱抱自己。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：「累改嗨」挑戰是什麼？**\nA：是 2026 年 11 月在 Threads 流行的口頭禪遊戲：把日常抱怨裡的「累」換成「嗨」，例如「上班好累」變成「上班好嗨」，用反差感讓心情輕鬆一點。\n\n**Q：換字真的能讓人更有精神嗎？**\nA：它不會減少實際的工作量，但能帶來幽默的轉折，幫助情緒暫時放鬆；真正疲累時仍需要充足休息。\n\n**Q：長期覺得很累怎麼辦？**\nA：建議調整作息、和信任的人聊聊；若疲倦或睡眠問題持續影響生活，請尋求醫師或專業人員協助。\n\n---\n原文出處：Cute News 可愛媒體〈把「累」改成「嗨」就有精神了？脆上7萬人按讚的換字挑戰，教我們用一點幽默照顧疲憊的自己〉 https://www.cutenews.tw/article/threads-lei-to-hai-word-swap-challenge-positive-daily-life",
+     "body_html": "<p>一個字的差別，心情就跟著轉彎。這篇整理 Threads 上的「累改嗨」換字挑戰，看看大家怎麼用一點幽默，照顧自己的疲憊。\n「今天上班好累」變成「今天上班好嗨」，「累死了」變成「嗨死了」——只是換掉一個字，整句話的畫面就從癱在沙發上，瞬間變成在舞池裡轉圈圈。這個可愛的小遊戲，最近在 Threads（大家口中的「脆」）上掀起一波接力。根據《網路溫度計 DailyView》的整理，一位網友發文提議「試試今天把講話中的『累』改成『嗨』，就會明顯提升精力」，截至 11 月 11 日上午，這則貼文累積約 7.3 萬個讚、1,700 多則留言和 2.8 萬次分享。</p>\n<h2>留言區變成大型接龍現場</h2>\n<p>貼文一出，網友紛紛把自己的日常套進去：「今天早起看影展好嗨喔」、「今天看診好嗨喔」、「我今天好嗨，終於到家了」。有老師分享「下班還會接到家長電話真的很嗨」，也有人說自己在高鐵上看留言憋笑到椅子在震。原本帶點抱怨的句子，換一個字之後，反而變成一種會心一笑的自嘲。</p>\n<p>這也是台灣網路文化很可愛的地方：大家不一定能立刻解決生活裡的辛苦，卻很擅長用一點點幽默，讓彼此知道「你不是一個人在累」。看到別人也嗨（累）到不行，好像就沒那麼孤單了。</p>\n<h2>為什麼換個說法，心情會不一樣？</h2>\n<p>我們每天說出口的話，其實也會被自己聽見。當一整天都在說「好累」「好煩」，注意力很容易就停在疲憊上；換成一個好笑的字，大腦會先愣一下、再忍不住笑出來，這個小小的轉折，就是讓情緒鬆一口氣的空隙。當然，換字不會真的讓工作變少，但它像是在忙碌裡按下一個小小的暫停鍵，提醒自己：嘿，還可以笑一下。</p>\n<h2>把「嗨」帶進生活的 4 個小練習</h2>\n<p><strong>1. 一天選一句來換：</strong>不用每句都改，挑一句最常掛在嘴邊的抱怨試試看，例如「通勤好累」變成「通勤好嗨」，看看自己會不會笑出來。</p>\n<p><strong>2. 跟朋友玩接龍：</strong>在群組裡發起一天的換字挑戰，下班後互相分享誰的句子最好笑，把抱怨時間變成聊天時間。</p>\n<p><strong>3. 寫下今天的「嗨」：</strong>睡前在手機備忘錄記下一件今天讓你真心開心的小事，可能是早餐店老闆多給的一顆蛋，或是捷運上剛好有位子。</p>\n<p><strong>4. 說完「嗨」，也記得說「辛苦了」：</strong>幽默是調味料，不是止痛藥。對自己說一句「今天辛苦了」，同樣很重要。</p>\n<h2>真的累的時候，就好好休息</h2>\n<p>Cute News 也想溫柔提醒：如果疲倦已經持續很久，睡不好、提不起勁，或身體出現不舒服，請不要只用玩笑撐著，記得好好休息、和信任的人聊聊，必要時尋求專業協助。換字挑戰最可愛的地方，不是逼自己一直很有精神，而是讓我們在一天的縫隙裡，找到一點點笑的理由。</p>\n<p>小提醒：換字遊戲適合在輕鬆的場合玩，和同事、家人分享時也留意對方當下的心情。如果朋友正在說自己真的很辛苦，先好好聽他說完，再一起笑也不遲。</p>\n<p>今天的你，嗨（累）了嗎？不管是哪一個字，都希望你下班回家的路上，能吃到一份喜歡的晚餐，好好抱抱自己。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：「累改嗨」挑戰是什麼？</strong>\nA：是 2026 年 11 月在 Threads 流行的口頭禪遊戲：把日常抱怨裡的「累」換成「嗨」，例如「上班好累」變成「上班好嗨」，用反差感讓心情輕鬆一點。</p>\n<p><strong>Q：換字真的能讓人更有精神嗎？</strong>\nA：它不會減少實際的工作量，但能帶來幽默的轉折，幫助情緒暫時放鬆；真正疲累時仍需要充足休息。</p>\n<p><strong>Q：長期覺得很累怎麼辦？</strong>\nA：建議調整作息、和信任的人聊聊；若疲倦或睡眠問題持續影響生活，請尋求醫師或專業人員協助。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈把「累」改成「嗨」就有精神了？脆上7萬人按讚的換字挑戰，教我們用一點幽默照顧疲憊的自己〉 https://www.cutenews.tw/article/threads-lei-to-hai-word-swap-challenge-positive-daily-life</p>",
+     "tags": [
+      "累改嗨",
+      "Threads熱議",
+      "脆",
+      "換字挑戰",
+      "口頭禪",
+      "正向語言",
+      "上班族紓壓",
+      "日常小幸福"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1795175432-threads-lei-to-hai-word-swap-challenge-positive-daily-life.jpg",
+       "role": "cover",
+       "alt": "把「累」改成「嗨」就有精神了？脆上7萬人按讚的換字挑戰，教我們用一點幽默照顧疲憊的自己",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-02/cn-matters-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/cn-matters-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1795175432-threads-lei-to-hai-word-swap-challenge-positive-daily-life.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/threads-lei-to-hai-word-swap-challenge-positive-daily-life",
+     "source_title": "把「累」改成「嗨」就有精神了？脆上7萬人按讚的換字挑戰，教我們用一點幽默照顧疲憊的自己",
+     "category": "生活風格"
+    }
+   ]
+  },
+  {
+   "id": "mobile01",
+   "name": "Mobile01",
+   "platform_url": "https://www.mobile01.com/",
+   "lang": "zh",
+   "anchor": "#mobile01",
+   "rules": "Mobile01 各討論區禁止未經授權的廣告與業配；品牌文需在允許的版區以分享文形式發表，發文的人須自行加上與品牌的關係揭露，不要留購買連結洗版。版規不允許就不要發。",
+   "posts": [
+    {
+     "slot": "cn-mobile01",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "12/4週末電影院好溫柔！台灣電影《日光》講少年友情、日本動畫《你與花火與約定》看長岡煙火、坎城入圍《當風吹來奈義町》：十二月第一個週末的觀影清單",
+     "body": "十二月的第一個新片日就在這個週末。這篇整理 12/4 上映的幾部新片，給正在挑選週末觀影清單的你參考。\n十二月一到，空氣裡就多了一點年末的溫柔。12 月 4 日星期五，是這個月第一個新片日，片單裡有好幾部讓人看完心裡暖暖的作品，很適合在冷冷的週末，約家人朋友走進電影院。\n\n【《日光》：那個說好「保持聯絡」的朋友】\n\n《日光》（Will You Still Be My Friend）是台灣導演呂柏勳的首部劇情長片，由王傑登、雷豐銘主演。根據中央社好生活 10 月 15 日的報導，電影以台灣沿海漁村為背景，描繪少年在友情與成長中，面對家庭與環境的種種變化。\n\n它先入選西班牙聖賽巴斯提安國際影展新導演競賽單元，後來又在韓國釜山國際影展亞洲首映，韓國觀眾對片中一起喝珍珠奶茶、用手機記錄朋友日常的台灣生活細節特別有興趣。王傑登也以本片入圍今年金馬獎最佳新演員。\n\n導演分享，自己小學畢業時曾對好朋友說「保持聯絡，再見」，沒想到從此再也沒見面。他希望大家看完電影，能想起生命中某一段珍貴的友誼。這句話，大概會讓很多人在戲院裡默默想起某個名字。\n\n【《你與花火與約定》：煙火背後的跨時空約定】\n\n日本動畫《你與花火與約定》改編自真戶香的同名小說，由《神之塔》導演鈴木慧執導，佐藤勝利首度挑戰動畫配音，搭檔《鈴芽之旅》的原菜乃華。udn 女子漾報導，故事以新潟縣「長岡祭大型煙火大會」為舞台，高中生夏目誠與葉山煌因一幅神祕的煙火畫，揭開一段多年前的約定。\n\n長岡煙火除了是夏日盛典，也承載著紀念、感謝城市重建與祈願和平的心意。在冬天看一場滿是煙火的動畫，好像把夏天的光偷偷帶回來了。\n\n【《當風吹來奈義町》：安靜又療癒的小鎮時光】\n\n入圍 2026 年坎城影展主競賽單元的《當風吹來奈義町》，講述內心帶著傷痛的雕塑家依子，因為建築師朋友由里來訪當她的模特兒，平靜的生活開始出現變化。喜歡慢步調、細膩情感的人，可以把它排進片單。\n\n【闔家同樂與熱血選擇】\n\n・《戴帽子的貓》：蘇斯博士的經典兒童繪本首次改編成動畫長片，充滿異想天開的冒險，適合帶小朋友一起看。\n・《我就是洛基》：由《幸福綠皮書》導演彼得法拉利執導，改編真人真事的逆襲故事，想被熱血鼓舞的人可以選它。\n・延伸推薦：同一天上映的紀錄片《微笑之後：曾雅妮》，記錄高球選手走過低潮、重新找回自己的歷程。\n\n【冬日觀影的 5 個小提醒】\n\n・先查場次：部分電影上映廳數較少，建議出發前在戲院官網或 App 確認。\n・注意分級：帶小朋友看電影前，先確認電影分級。\n・帶件薄外套：戲院冷氣常常很強，冬天也別忘了。\n・手機調靜音、螢幕調暗：讓大家都能好好沉浸在故事裡。\n・看完聊一聊：和一起看的人分享最喜歡的一幕，電影的溫度會延續更久。\n\n【Cute News 想說】\n\n有些電影看完會讓人想打電話給老朋友，有些會讓人想抬頭看看天空。十二月的第一個週末，不妨挑一部溫暖的電影，把自己好好安放在黑暗的戲院裡兩個小時，然後帶著一點點感動，走回冬天的街上。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：電影《日光》什麼時候上映？在講什麼？\nA：《日光》於 2026 年 12 月 4 日在台上映，是呂柏勳的首部劇情長片，以台灣沿海漁村為背景，描繪少年之間的友情與成長，曾入選聖賽巴斯提安影展新導演競賽。\n\nQ：《你與花火與約定》是什麼樣的電影？\nA：改編自真戶香同名小說的日本動畫電影，由鈴木慧執導，佐藤勝利、原菜乃華配音，以新潟長岡煙火大會為舞台，講述一段跨越時空的約定，12 月 4 日在台上映。\n\nQ：12/4 有適合親子看的電影嗎？\nA：改編自蘇斯博士繪本的動畫《戴帽子的貓》適合闔家觀賞，實際分級與場次請以各戲院公告為準。\n\n原文出處：Cute News 可愛媒體〈12/4週末電影院好溫柔！台灣電影《日光》講少年友情、日本動畫《你與花火與約定》看長岡煙火、坎城入圍《當風吹來奈義町》：十二月第一個週末的觀影清單〉 https://www.cutenews.tw/article/new-movies-dec-4-2026-taiwan-friendship-fireworks",
+     "body_format": "plain",
+     "body_markdown": "十二月的第一個新片日就在這個週末。這篇整理 12/4 上映的幾部新片，給正在挑選週末觀影清單的你參考。\n十二月一到，空氣裡就多了一點年末的溫柔。12 月 4 日星期五，是這個月第一個新片日，片單裡有好幾部讓人看完心裡暖暖的作品，很適合在冷冷的週末，約家人朋友走進電影院。\n\n## 《日光》：那個說好「保持聯絡」的朋友\n\n《日光》（Will You Still Be My Friend）是台灣導演呂柏勳的首部劇情長片，由王傑登、雷豐銘主演。根據中央社好生活 10 月 15 日的報導，電影以台灣沿海漁村為背景，描繪少年在友情與成長中，面對家庭與環境的種種變化。\n\n它先入選西班牙聖賽巴斯提安國際影展新導演競賽單元，後來又在韓國釜山國際影展亞洲首映，韓國觀眾對片中一起喝珍珠奶茶、用手機記錄朋友日常的台灣生活細節特別有興趣。王傑登也以本片入圍今年金馬獎最佳新演員。\n\n導演分享，自己小學畢業時曾對好朋友說「保持聯絡，再見」，沒想到從此再也沒見面。他希望大家看完電影，能想起生命中某一段珍貴的友誼。這句話，大概會讓很多人在戲院裡默默想起某個名字。\n\n## 《你與花火與約定》：煙火背後的跨時空約定\n\n日本動畫《你與花火與約定》改編自真戶香的同名小說，由《神之塔》導演鈴木慧執導，佐藤勝利首度挑戰動畫配音，搭檔《鈴芽之旅》的原菜乃華。udn 女子漾報導，故事以新潟縣「長岡祭大型煙火大會」為舞台，高中生夏目誠與葉山煌因一幅神祕的煙火畫，揭開一段多年前的約定。\n\n長岡煙火除了是夏日盛典，也承載著紀念、感謝城市重建與祈願和平的心意。在冬天看一場滿是煙火的動畫，好像把夏天的光偷偷帶回來了。\n\n## 《當風吹來奈義町》：安靜又療癒的小鎮時光\n\n入圍 2026 年坎城影展主競賽單元的《當風吹來奈義町》，講述內心帶著傷痛的雕塑家依子，因為建築師朋友由里來訪當她的模特兒，平靜的生活開始出現變化。喜歡慢步調、細膩情感的人，可以把它排進片單。\n\n## 闔家同樂與熱血選擇\n\n- **《戴帽子的貓》：**蘇斯博士的經典兒童繪本首次改編成動畫長片，充滿異想天開的冒險，適合帶小朋友一起看。\n- **《我就是洛基》：**由《幸福綠皮書》導演彼得法拉利執導，改編真人真事的逆襲故事，想被熱血鼓舞的人可以選它。\n- **延伸推薦：**同一天上映的紀錄片《微笑之後：曾雅妮》，記錄高球選手走過低潮、重新找回自己的歷程。\n\n## 冬日觀影的 5 個小提醒\n\n- **先查場次：**部分電影上映廳數較少，建議出發前在戲院官網或 App 確認。\n- **注意分級：**帶小朋友看電影前，先確認電影分級。\n- **帶件薄外套：**戲院冷氣常常很強，冬天也別忘了。\n- **手機調靜音、螢幕調暗：**讓大家都能好好沉浸在故事裡。\n- **看完聊一聊：**和一起看的人分享最喜歡的一幕，電影的溫度會延續更久。\n\n## Cute News 想說\n\n有些電影看完會讓人想打電話給老朋友，有些會讓人想抬頭看看天空。十二月的第一個週末，不妨挑一部溫暖的電影，把自己好好安放在黑暗的戲院裡兩個小時，然後帶著一點點感動，走回冬天的街上。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：電影《日光》什麼時候上映？在講什麼？**\nA：《日光》於 2026 年 12 月 4 日在台上映，是呂柏勳的首部劇情長片，以台灣沿海漁村為背景，描繪少年之間的友情與成長，曾入選聖賽巴斯提安影展新導演競賽。\n\n**Q：《你與花火與約定》是什麼樣的電影？**\nA：改編自真戶香同名小說的日本動畫電影，由鈴木慧執導，佐藤勝利、原菜乃華配音，以新潟長岡煙火大會為舞台，講述一段跨越時空的約定，12 月 4 日在台上映。\n\n**Q：12/4 有適合親子看的電影嗎？**\nA：改編自蘇斯博士繪本的動畫《戴帽子的貓》適合闔家觀賞，實際分級與場次請以各戲院公告為準。\n\n---\n原文出處：Cute News 可愛媒體〈12/4週末電影院好溫柔！台灣電影《日光》講少年友情、日本動畫《你與花火與約定》看長岡煙火、坎城入圍《當風吹來奈義町》：十二月第一個週末的觀影清單〉 https://www.cutenews.tw/article/new-movies-dec-4-2026-taiwan-friendship-fireworks",
+     "body_html": "<p>十二月的第一個新片日就在這個週末。這篇整理 12/4 上映的幾部新片，給正在挑選週末觀影清單的你參考。\n十二月一到，空氣裡就多了一點年末的溫柔。12 月 4 日星期五，是這個月第一個新片日，片單裡有好幾部讓人看完心裡暖暖的作品，很適合在冷冷的週末，約家人朋友走進電影院。</p>\n<h2>《日光》：那個說好「保持聯絡」的朋友</h2>\n<p>《日光》（Will You Still Be My Friend）是台灣導演呂柏勳的首部劇情長片，由王傑登、雷豐銘主演。根據中央社好生活 10 月 15 日的報導，電影以台灣沿海漁村為背景，描繪少年在友情與成長中，面對家庭與環境的種種變化。</p>\n<p>它先入選西班牙聖賽巴斯提安國際影展新導演競賽單元，後來又在韓國釜山國際影展亞洲首映，韓國觀眾對片中一起喝珍珠奶茶、用手機記錄朋友日常的台灣生活細節特別有興趣。王傑登也以本片入圍今年金馬獎最佳新演員。</p>\n<p>導演分享，自己小學畢業時曾對好朋友說「保持聯絡，再見」，沒想到從此再也沒見面。他希望大家看完電影，能想起生命中某一段珍貴的友誼。這句話，大概會讓很多人在戲院裡默默想起某個名字。</p>\n<h2>《你與花火與約定》：煙火背後的跨時空約定</h2>\n<p>日本動畫《你與花火與約定》改編自真戶香的同名小說，由《神之塔》導演鈴木慧執導，佐藤勝利首度挑戰動畫配音，搭檔《鈴芽之旅》的原菜乃華。udn 女子漾報導，故事以新潟縣「長岡祭大型煙火大會」為舞台，高中生夏目誠與葉山煌因一幅神祕的煙火畫，揭開一段多年前的約定。</p>\n<p>長岡煙火除了是夏日盛典，也承載著紀念、感謝城市重建與祈願和平的心意。在冬天看一場滿是煙火的動畫，好像把夏天的光偷偷帶回來了。</p>\n<h2>《當風吹來奈義町》：安靜又療癒的小鎮時光</h2>\n<p>入圍 2026 年坎城影展主競賽單元的《當風吹來奈義町》，講述內心帶著傷痛的雕塑家依子，因為建築師朋友由里來訪當她的模特兒，平靜的生活開始出現變化。喜歡慢步調、細膩情感的人，可以把它排進片單。</p>\n<h2>闔家同樂與熱血選擇</h2>\n<ul>\n<li><strong>《戴帽子的貓》：</strong>蘇斯博士的經典兒童繪本首次改編成動畫長片，充滿異想天開的冒險，適合帶小朋友一起看。</li>\n<li><strong>《我就是洛基》：</strong>由《幸福綠皮書》導演彼得法拉利執導，改編真人真事的逆襲故事，想被熱血鼓舞的人可以選它。</li>\n<li><strong>延伸推薦：</strong>同一天上映的紀錄片《微笑之後：曾雅妮》，記錄高球選手走過低潮、重新找回自己的歷程。</li>\n</ul>\n<h2>冬日觀影的 5 個小提醒</h2>\n<ul>\n<li><strong>先查場次：</strong>部分電影上映廳數較少，建議出發前在戲院官網或 App 確認。</li>\n<li><strong>注意分級：</strong>帶小朋友看電影前，先確認電影分級。</li>\n<li><strong>帶件薄外套：</strong>戲院冷氣常常很強，冬天也別忘了。</li>\n<li><strong>手機調靜音、螢幕調暗：</strong>讓大家都能好好沉浸在故事裡。</li>\n<li><strong>看完聊一聊：</strong>和一起看的人分享最喜歡的一幕，電影的溫度會延續更久。</li>\n</ul>\n<h2>Cute News 想說</h2>\n<p>有些電影看完會讓人想打電話給老朋友，有些會讓人想抬頭看看天空。十二月的第一個週末，不妨挑一部溫暖的電影，把自己好好安放在黑暗的戲院裡兩個小時，然後帶著一點點感動，走回冬天的街上。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：電影《日光》什麼時候上映？在講什麼？</strong>\nA：《日光》於 2026 年 12 月 4 日在台上映，是呂柏勳的首部劇情長片，以台灣沿海漁村為背景，描繪少年之間的友情與成長，曾入選聖賽巴斯提安影展新導演競賽。</p>\n<p><strong>Q：《你與花火與約定》是什麼樣的電影？</strong>\nA：改編自真戶香同名小說的日本動畫電影，由鈴木慧執導，佐藤勝利、原菜乃華配音，以新潟長岡煙火大會為舞台，講述一段跨越時空的約定，12 月 4 日在台上映。</p>\n<p><strong>Q：12/4 有適合親子看的電影嗎？</strong>\nA：改編自蘇斯博士繪本的動畫《戴帽子的貓》適合闔家觀賞，實際分級與場次請以各戲院公告為準。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈12/4週末電影院好溫柔！台灣電影《日光》講少年友情、日本動畫《你與花火與約定》看長岡煙火、坎城入圍《當風吹來奈義町》：十二月第一個週末的觀影清單〉 https://www.cutenews.tw/article/new-movies-dec-4-2026-taiwan-friendship-fireworks</p>",
+     "tags": [
+      "12月新片",
+      "12/4上映",
+      "日光",
+      "呂柏勳",
+      "王傑登",
+      "你與花火與約定",
+      "長岡煙火",
+      "當風吹來奈義町"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1795371881-new-movies-dec-4-2026-taiwan-friendship-fireworks.jpg",
+       "role": "cover",
+       "alt": "12/4週末電影院好溫柔！台灣電影《日光》講少年友情、日本動畫《你與花火與約定》看長岡煙火、坎城入圍《當風吹來奈義町》：十二月第一個週末的觀影清單",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-02/cn-mobile01-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/cn-mobile01-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1795371881-new-movies-dec-4-2026-taiwan-friendship-fireworks.jpg",
+       "size": [
+        1280,
+        720
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/new-movies-dec-4-2026-taiwan-friendship-fireworks",
+     "source_title": "12/4週末電影院好溫柔！台灣電影《日光》講少年友情、日本動畫《你與花火與約定》看長岡煙火、坎城入圍《當風吹來奈義町》：十二月第一個週末的觀影清單",
+     "category": "娛樂訊息"
+    }
+   ]
+  },
+  {
+   "id": "pixnet",
+   "name": "PIXNET 痞客邦（主帳號）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet",
+   "rules": "部落格文章；可用「複製 HTML」貼到 HTML 模式。轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露。",
+   "posts": []
+  },
+  {
+   "id": "pixnet-2",
+   "name": "PIXNET:2（hsinyuisme@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-2",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-2",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "泡過的台灣烏龍茶葉渣曬乾之後，在廚房裡能做到一件清潔劑做不到的事",
+     "body": "泡完茶的茶葉渣，先別急著丟。這篇整理台灣烏龍茶葉渣曬乾後在廚房的用法，給想減少浪費的你參考。\n在台灣，幾乎每個家庭的櫥櫃裡都有幾罐高山烏龍、四季春或日月潭紅茶。泡開後的茶葉舒展清香，但倒掉時總覺得有些可惜。其實，老一輩台灣茶農早就懂得將茶葉渣二次利用在廚房日常裡。\n\n【為什麼茶葉渣比化學清潔劑更適合處理「魚腥與油氣」？】\n\n茶葉中富含單寧酸與茶多酚，能有效中和魚類、海鮮與肉類殘留的三甲胺腥味；而曬乾後的茶葉纖維具有極佳的毛細吸附力，能溫和吸走鍋具表面的殘油，卻不會破壞鑄鐵鍋或鐵鍋辛苦養出來的油膜。\n\n【簡單三步驟：製作廚房常備「乾燥茶香包」】\n\n1. 瀝乾水分：將泡過的茶葉鋪平在竹篩或盤子上，放在台灣晴朗的陽台通風處日曬 1～2 天（若遇北部陰雨天，可用乾鍋小火翻炒 5 分鐘至完全乾燥）。\n2. 鍋具去腥：煎完鮭魚或秋刀魚後，趁鍋子還有餘溫，撒上一小把乾茶葉渣，用廚房紙巾畫圓擦拭，魚腥味瞬間消失，只留淡淡焙茶香。\n3. 冰箱與櫥櫃除味：裝入透氣棉麻小袋中放入冰箱冷藏室，吸濕除臭效果比市售芳香劑更自然安心。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：濕的茶葉渣可以直接放冰箱除臭嗎？\nA：不建議。台灣氣候潮濕，濕茶葉渣超過 24 小時容易發霉產生異味。務必先曬乾或用乾鍋小火烘乾後再裝袋使用。\n\nQ：哪一種台灣茶葉渣的去味效果最好？\nA：發酵與焙火程度較高的台灣烏龍茶、鐵觀音與紅茶，在加熱或摩擦時散發的茶香最明顯，中和油煙與腥味的效果最佳。\n\n原文出處：Cute News 可愛媒體〈泡過的台灣烏龍茶葉渣曬乾之後，在廚房裡能做到一件清潔劑做不到的事〉 https://www.cutenews.tw/article/taiwan-oolong-tea-leaves-kitchen-cleaning-hack",
+     "body_format": "plain",
+     "body_markdown": "泡完茶的茶葉渣，先別急著丟。這篇整理台灣烏龍茶葉渣曬乾後在廚房的用法，給想減少浪費的你參考。\n在台灣，幾乎每個家庭的櫥櫃裡都有幾罐高山烏龍、四季春或日月潭紅茶。泡開後的茶葉舒展清香，但倒掉時總覺得有些可惜。其實，老一輩台灣茶農早就懂得將茶葉渣二次利用在廚房日常裡。\n\n## 為什麼茶葉渣比化學清潔劑更適合處理「魚腥與油氣」？\n\n茶葉中富含單寧酸與茶多酚，能有效中和魚類、海鮮與肉類殘留的三甲胺腥味；而曬乾後的茶葉纖維具有極佳的毛細吸附力，能溫和吸走鍋具表面的殘油，卻不會破壞鑄鐵鍋或鐵鍋辛苦養出來的油膜。\n\n## 簡單三步驟：製作廚房常備「乾燥茶香包」\n\n1. **瀝乾水分：**將泡過的茶葉鋪平在竹篩或盤子上，放在台灣晴朗的陽台通風處日曬 1～2 天（若遇北部陰雨天，可用乾鍋小火翻炒 5 分鐘至完全乾燥）。\n2. **鍋具去腥：**煎完鮭魚或秋刀魚後，趁鍋子還有餘溫，撒上一小把乾茶葉渣，用廚房紙巾畫圓擦拭，魚腥味瞬間消失，只留淡淡焙茶香。\n3. **冰箱與櫥櫃除味：**裝入透氣棉麻小袋中放入冰箱冷藏室，吸濕除臭效果比市售芳香劑更自然安心。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：濕的茶葉渣可以直接放冰箱除臭嗎？**\nA：不建議。台灣氣候潮濕，濕茶葉渣超過 24 小時容易發霉產生異味。務必先曬乾或用乾鍋小火烘乾後再裝袋使用。\n\n**Q：哪一種台灣茶葉渣的去味效果最好？**\nA：發酵與焙火程度較高的台灣烏龍茶、鐵觀音與紅茶，在加熱或摩擦時散發的茶香最明顯，中和油煙與腥味的效果最佳。\n\n---\n原文出處：Cute News 可愛媒體〈泡過的台灣烏龍茶葉渣曬乾之後，在廚房裡能做到一件清潔劑做不到的事〉 https://www.cutenews.tw/article/taiwan-oolong-tea-leaves-kitchen-cleaning-hack",
+     "body_html": "<p>泡完茶的茶葉渣，先別急著丟。這篇整理台灣烏龍茶葉渣曬乾後在廚房的用法，給想減少浪費的你參考。\n在台灣，幾乎每個家庭的櫥櫃裡都有幾罐高山烏龍、四季春或日月潭紅茶。泡開後的茶葉舒展清香，但倒掉時總覺得有些可惜。其實，老一輩台灣茶農早就懂得將茶葉渣二次利用在廚房日常裡。</p>\n<h2>為什麼茶葉渣比化學清潔劑更適合處理「魚腥與油氣」？</h2>\n<p>茶葉中富含單寧酸與茶多酚，能有效中和魚類、海鮮與肉類殘留的三甲胺腥味；而曬乾後的茶葉纖維具有極佳的毛細吸附力，能溫和吸走鍋具表面的殘油，卻不會破壞鑄鐵鍋或鐵鍋辛苦養出來的油膜。</p>\n<h2>簡單三步驟：製作廚房常備「乾燥茶香包」</h2>\n<ol>\n<li><strong>瀝乾水分：</strong>將泡過的茶葉鋪平在竹篩或盤子上，放在台灣晴朗的陽台通風處日曬 1～2 天（若遇北部陰雨天，可用乾鍋小火翻炒 5 分鐘至完全乾燥）。</li>\n<li><strong>鍋具去腥：</strong>煎完鮭魚或秋刀魚後，趁鍋子還有餘溫，撒上一小把乾茶葉渣，用廚房紙巾畫圓擦拭，魚腥味瞬間消失，只留淡淡焙茶香。</li>\n<li><strong>冰箱與櫥櫃除味：</strong>裝入透氣棉麻小袋中放入冰箱冷藏室，吸濕除臭效果比市售芳香劑更自然安心。</li>\n</ol>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：濕的茶葉渣可以直接放冰箱除臭嗎？</strong>\nA：不建議。台灣氣候潮濕，濕茶葉渣超過 24 小時容易發霉產生異味。務必先曬乾或用乾鍋小火烘乾後再裝袋使用。</p>\n<p><strong>Q：哪一種台灣茶葉渣的去味效果最好？</strong>\nA：發酵與焙火程度較高的台灣烏龍茶、鐵觀音與紅茶，在加熱或摩擦時散發的茶香最明顯，中和油煙與腥味的效果最佳。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈泡過的台灣烏龍茶葉渣曬乾之後，在廚房裡能做到一件清潔劑做不到的事〉 https://www.cutenews.tw/article/taiwan-oolong-tea-leaves-kitchen-cleaning-hack</p>",
+     "tags": [
+      "茶葉渣用途",
+      "廚房天然除臭",
+      "台灣烏龍茶",
+      "居家環保清潔",
+      "鑄鐵鍋保養"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1795176959-taiwan-oolong-tea-leaves-kitchen-cleaning-hack.jpg",
+       "role": "cover",
+       "alt": "泡過的台灣烏龍茶葉渣曬乾之後，在廚房裡能做到一件清潔劑做不到的事",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-02/cn-pixnet-2-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/cn-pixnet-2-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1795176959-taiwan-oolong-tea-leaves-kitchen-cleaning-hack.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/taiwan-oolong-tea-leaves-kitchen-cleaning-hack",
+     "source_title": "泡過的台灣烏龍茶葉渣曬乾之後，在廚房裡能做到一件清潔劑做不到的事",
+     "category": "生活風格"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-3",
+   "name": "PIXNET:3（small710421@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-3",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-3",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "把心跳變成一首歌！北美館兒藝中心「I Spy Love，發現愛」：用聽診器聽自己、打孔做星洞卡，大人小孩一起找到藏在日常裡的愛",
+     "body": "想帶孩子去看展，又不想只是走馬看花？這篇整理北美館兒藝中心「I Spy Love，發現愛」的展覽內容與互動玩法，給親子出遊的你參考。\n小時候，你有沒有玩過「我看見一個……」的猜謎遊戲？一個人偷偷選定一樣東西，其他人睜大眼睛，在周圍慢慢找答案。\n\n北美館兒藝中心這一檔展覽，就是從這個遊戲出發，邀請大人小孩一起睜大眼睛，去找一樣看不見、摸不到，卻一直都在的東西──愛。\n\n【「I Spy Love，發現愛」：從心跳、記憶與時間出發】\n\n根據臺北市立美術館新聞稿，「I Spy Love，發現愛」自 2026 年 10 月 3 日起在北美館兒童藝術教育中心展出，展期到 2027 年 2 月 21 日。展覽由館內策展人熊思婷策劃，邀請陳妍伊、陳彥呈、郭奕臣、羅惠瑜 4 位藝術家，用聲音、攝影、雕塑、錄像與空間裝置，從心跳、引力、記憶、距離、身體與時間，聊聊關係如何形成、延續，以及被感受。\n\n【聽見自己的心跳，變成一段宇宙旋律】\n\n最讓孩子們眼睛發亮的，大概是郭奕臣的〈Be A Human Being〉。觀眾可以用電子聽診器聽自己的心跳，再用打孔機把心跳節奏打成星洞卡，放進音樂盒轉動手把，心跳就變成一段專屬的旋律。北美館電子報也提到，大家打下來的小紙點，會慢慢散落在黑色地毯上，像夜空裡的星星。\n\n另一件新作〈Be A Human Beat〉，則從地球與月球的關係出發：月亮曾經和地球緊緊相連，如今每年卻以約 3.8 公分的速度慢慢遠離。藝術家把胎兒的心跳聲做成數位檔案，計畫隨登月任務送往月球。有些關係即使距離遙遠，仍然彼此牽引，這句話讓很多大人看了也心頭一熱。\n\n【媽媽的自拍、爸爸和女兒的「站立」】\n\n羅惠瑜的《媽媽的自我凝視》系列很溫柔：照片裡孩子清清楚楚，媽媽卻刻意失焦。她自己設計構圖、按下遙控快門，用攝影重新看見成為母親之後的自己。\n\n陳彥呈的《為父》，記錄他和女兒在聚光燈下「站著不動」的表演。女兒有時看鏡頭、有時無聊地蹲下來玩手指，那些平凡的片刻，就是時間和陪伴最真實的樣子。陳妍伊的《蜜蠟時代─維納斯》系列，則用蜜蠟翻模懷孕的身體，再讓蜜蜂在作品上築巢，讓「孕育」延伸成不同生命一起生成的關係。\n\n【圓桌任務：換個角度，理解身邊的人】\n\n展場裡還有「圓桌任務」，大家可以抽情境任務卡，試著角色對調、想像別人的感受；完成後到大工作坊，把被理解、被陪伴的心情畫下來或寫下來。北美館也規劃定時導覽、故事日與多場工作坊，詳細場次可以到北美館兒藝中心官網查詢。\n\n【親子看展的 5 個小建議】\n\n・先問孩子「你覺得愛長什麼樣子？」帶著問題進場，看展會更有趣。\n・讓孩子當導覽員：請他介紹最喜歡的作品，你會聽到很多可愛的答案。\n・聽診器輪流用：互相聽聽彼此的心跳，是很特別的親子時光。\n・把星洞卡的故事帶回家：晚餐時聊聊今天聽到的心跳，像一首什麼歌？\n・出發前查官網：北美館週一休館，工作坊與導覽多需報名。\n\n愛常常不會大聲說出口，它藏在一句「路上小心」、一碗熱湯、一次牽手過馬路裡。Cute News 想邀請你，帶著家人去北美館玩一場「發現愛」的遊戲，回家以後，也繼續在日常裡把它找出來。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：「I Spy Love，發現愛」展期到什麼時候？\nA：依臺北市立美術館資訊，展覽自 2026 年 10 月 3 日起於北美館兒童藝術教育中心展出，至 2027 年 2 月 21 日。\n\nQ：展覽有哪些可以動手參與的作品？\nA：郭奕臣〈Be A Human Being〉可用電子聽診器聽心跳，並打孔製作星洞卡放入音樂盒；另有圓桌任務與大工作坊可以畫畫、寫字。\n\nQ：適合幾歲的孩子參觀？\nA：展覽為兒童藝術教育中心展覽，適合親子與不同年齡層觀眾；導覽、故事日與工作坊資訊請見北美館兒藝中心官網。\n\n原文出處：Cute News 可愛媒體〈把心跳變成一首歌！北美館兒藝中心「I Spy Love，發現愛」：用聽診器聽自己、打孔做星洞卡，大人小孩一起找到藏在日常裡的愛〉 https://www.cutenews.tw/article/tfam-kids-i-spy-love-exhibition-2026",
+     "body_format": "plain",
+     "body_markdown": "想帶孩子去看展，又不想只是走馬看花？這篇整理北美館兒藝中心「I Spy Love，發現愛」的展覽內容與互動玩法，給親子出遊的你參考。\n小時候，你有沒有玩過「我看見一個……」的猜謎遊戲？一個人偷偷選定一樣東西，其他人睜大眼睛，在周圍慢慢找答案。\n\n北美館兒藝中心這一檔展覽，就是從這個遊戲出發，邀請大人小孩一起睜大眼睛，去找一樣看不見、摸不到，卻一直都在的東西──愛。\n\n## 「I Spy Love，發現愛」：從心跳、記憶與時間出發\n\n根據臺北市立美術館新聞稿，「I Spy Love，發現愛」自 2026 年 10 月 3 日起在北美館兒童藝術教育中心展出，展期到 2027 年 2 月 21 日。展覽由館內策展人熊思婷策劃，邀請陳妍伊、陳彥呈、郭奕臣、羅惠瑜 4 位藝術家，用聲音、攝影、雕塑、錄像與空間裝置，從心跳、引力、記憶、距離、身體與時間，聊聊關係如何形成、延續，以及被感受。\n\n## 聽見自己的心跳，變成一段宇宙旋律\n\n最讓孩子們眼睛發亮的，大概是郭奕臣的〈Be A Human Being〉。觀眾可以用電子聽診器聽自己的心跳，再用打孔機把心跳節奏打成星洞卡，放進音樂盒轉動手把，心跳就變成一段專屬的旋律。北美館電子報也提到，大家打下來的小紙點，會慢慢散落在黑色地毯上，像夜空裡的星星。\n\n另一件新作〈Be A Human Beat〉，則從地球與月球的關係出發：月亮曾經和地球緊緊相連，如今每年卻以約 3.8 公分的速度慢慢遠離。藝術家把胎兒的心跳聲做成數位檔案，計畫隨登月任務送往月球。有些關係即使距離遙遠，仍然彼此牽引，這句話讓很多大人看了也心頭一熱。\n\n## 媽媽的自拍、爸爸和女兒的「站立」\n\n羅惠瑜的《媽媽的自我凝視》系列很溫柔：照片裡孩子清清楚楚，媽媽卻刻意失焦。她自己設計構圖、按下遙控快門，用攝影重新看見成為母親之後的自己。\n\n陳彥呈的《為父》，記錄他和女兒在聚光燈下「站著不動」的表演。女兒有時看鏡頭、有時無聊地蹲下來玩手指，那些平凡的片刻，就是時間和陪伴最真實的樣子。陳妍伊的《蜜蠟時代─維納斯》系列，則用蜜蠟翻模懷孕的身體，再讓蜜蜂在作品上築巢，讓「孕育」延伸成不同生命一起生成的關係。\n\n## 圓桌任務：換個角度，理解身邊的人\n\n展場裡還有「圓桌任務」，大家可以抽情境任務卡，試著角色對調、想像別人的感受；完成後到大工作坊，把被理解、被陪伴的心情畫下來或寫下來。北美館也規劃定時導覽、故事日與多場工作坊，詳細場次可以到北美館兒藝中心官網查詢。\n\n## 親子看展的 5 個小建議\n\n- **先問孩子「你覺得愛長什麼樣子？」**帶著問題進場，看展會更有趣。\n- **讓孩子當導覽員：**請他介紹最喜歡的作品，你會聽到很多可愛的答案。\n- **聽診器輪流用：**互相聽聽彼此的心跳，是很特別的親子時光。\n- **把星洞卡的故事帶回家：**晚餐時聊聊今天聽到的心跳，像一首什麼歌？\n- **出發前查官網：**北美館週一休館，工作坊與導覽多需報名。\n\n愛常常不會大聲說出口，它藏在一句「路上小心」、一碗熱湯、一次牽手過馬路裡。Cute News 想邀請你，帶著家人去北美館玩一場「發現愛」的遊戲，回家以後，也繼續在日常裡把它找出來。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：「I Spy Love，發現愛」展期到什麼時候？**\nA：依臺北市立美術館資訊，展覽自 2026 年 10 月 3 日起於北美館兒童藝術教育中心展出，至 2027 年 2 月 21 日。\n\n**Q：展覽有哪些可以動手參與的作品？**\nA：郭奕臣〈Be A Human Being〉可用電子聽診器聽心跳，並打孔製作星洞卡放入音樂盒；另有圓桌任務與大工作坊可以畫畫、寫字。\n\n**Q：適合幾歲的孩子參觀？**\nA：展覽為兒童藝術教育中心展覽，適合親子與不同年齡層觀眾；導覽、故事日與工作坊資訊請見北美館兒藝中心官網。\n\n---\n原文出處：Cute News 可愛媒體〈把心跳變成一首歌！北美館兒藝中心「I Spy Love，發現愛」：用聽診器聽自己、打孔做星洞卡，大人小孩一起找到藏在日常裡的愛〉 https://www.cutenews.tw/article/tfam-kids-i-spy-love-exhibition-2026",
+     "body_html": "<p>想帶孩子去看展，又不想只是走馬看花？這篇整理北美館兒藝中心「I Spy Love，發現愛」的展覽內容與互動玩法，給親子出遊的你參考。\n小時候，你有沒有玩過「我看見一個……」的猜謎遊戲？一個人偷偷選定一樣東西，其他人睜大眼睛，在周圍慢慢找答案。</p>\n<p>北美館兒藝中心這一檔展覽，就是從這個遊戲出發，邀請大人小孩一起睜大眼睛，去找一樣看不見、摸不到，卻一直都在的東西──愛。</p>\n<h2>「I Spy Love，發現愛」：從心跳、記憶與時間出發</h2>\n<p>根據臺北市立美術館新聞稿，「I Spy Love，發現愛」自 2026 年 10 月 3 日起在北美館兒童藝術教育中心展出，展期到 2027 年 2 月 21 日。展覽由館內策展人熊思婷策劃，邀請陳妍伊、陳彥呈、郭奕臣、羅惠瑜 4 位藝術家，用聲音、攝影、雕塑、錄像與空間裝置，從心跳、引力、記憶、距離、身體與時間，聊聊關係如何形成、延續，以及被感受。</p>\n<h2>聽見自己的心跳，變成一段宇宙旋律</h2>\n<p>最讓孩子們眼睛發亮的，大概是郭奕臣的〈Be A Human Being〉。觀眾可以用電子聽診器聽自己的心跳，再用打孔機把心跳節奏打成星洞卡，放進音樂盒轉動手把，心跳就變成一段專屬的旋律。北美館電子報也提到，大家打下來的小紙點，會慢慢散落在黑色地毯上，像夜空裡的星星。</p>\n<p>另一件新作〈Be A Human Beat〉，則從地球與月球的關係出發：月亮曾經和地球緊緊相連，如今每年卻以約 3.8 公分的速度慢慢遠離。藝術家把胎兒的心跳聲做成數位檔案，計畫隨登月任務送往月球。有些關係即使距離遙遠，仍然彼此牽引，這句話讓很多大人看了也心頭一熱。</p>\n<h2>媽媽的自拍、爸爸和女兒的「站立」</h2>\n<p>羅惠瑜的《媽媽的自我凝視》系列很溫柔：照片裡孩子清清楚楚，媽媽卻刻意失焦。她自己設計構圖、按下遙控快門，用攝影重新看見成為母親之後的自己。</p>\n<p>陳彥呈的《為父》，記錄他和女兒在聚光燈下「站著不動」的表演。女兒有時看鏡頭、有時無聊地蹲下來玩手指，那些平凡的片刻，就是時間和陪伴最真實的樣子。陳妍伊的《蜜蠟時代─維納斯》系列，則用蜜蠟翻模懷孕的身體，再讓蜜蜂在作品上築巢，讓「孕育」延伸成不同生命一起生成的關係。</p>\n<h2>圓桌任務：換個角度，理解身邊的人</h2>\n<p>展場裡還有「圓桌任務」，大家可以抽情境任務卡，試著角色對調、想像別人的感受；完成後到大工作坊，把被理解、被陪伴的心情畫下來或寫下來。北美館也規劃定時導覽、故事日與多場工作坊，詳細場次可以到北美館兒藝中心官網查詢。</p>\n<h2>親子看展的 5 個小建議</h2>\n<ul>\n<li><strong>先問孩子「你覺得愛長什麼樣子？」</strong>帶著問題進場，看展會更有趣。</li>\n<li><strong>讓孩子當導覽員：</strong>請他介紹最喜歡的作品，你會聽到很多可愛的答案。</li>\n<li><strong>聽診器輪流用：</strong>互相聽聽彼此的心跳，是很特別的親子時光。</li>\n<li><strong>把星洞卡的故事帶回家：</strong>晚餐時聊聊今天聽到的心跳，像一首什麼歌？</li>\n<li><strong>出發前查官網：</strong>北美館週一休館，工作坊與導覽多需報名。</li>\n</ul>\n<p>愛常常不會大聲說出口，它藏在一句「路上小心」、一碗熱湯、一次牽手過馬路裡。Cute News 想邀請你，帶著家人去北美館玩一場「發現愛」的遊戲，回家以後，也繼續在日常裡把它找出來。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：「I Spy Love，發現愛」展期到什麼時候？</strong>\nA：依臺北市立美術館資訊，展覽自 2026 年 10 月 3 日起於北美館兒童藝術教育中心展出，至 2027 年 2 月 21 日。</p>\n<p><strong>Q：展覽有哪些可以動手參與的作品？</strong>\nA：郭奕臣〈Be A Human Being〉可用電子聽診器聽心跳，並打孔製作星洞卡放入音樂盒；另有圓桌任務與大工作坊可以畫畫、寫字。</p>\n<p><strong>Q：適合幾歲的孩子參觀？</strong>\nA：展覽為兒童藝術教育中心展覽，適合親子與不同年齡層觀眾；導覽、故事日與工作坊資訊請見北美館兒藝中心官網。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈把心跳變成一首歌！北美館兒藝中心「I Spy Love，發現愛」：用聽診器聽自己、打孔做星洞卡，大人小孩一起找到藏在日常裡的愛〉 https://www.cutenews.tw/article/tfam-kids-i-spy-love-exhibition-2026</p>",
+     "tags": [
+      "I Spy Love",
+      "發現愛",
+      "北美館兒藝中心",
+      "臺北市立美術館",
+      "親子看展",
+      "台北親子景點",
+      "兒童藝術教育",
+      "郭奕臣"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1795177334-tfam-kids-i-spy-love-exhibition-2026.jpg",
+       "role": "cover",
+       "alt": "把心跳變成一首歌！北美館兒藝中心「I Spy Love，發現愛」：用聽診器聽自己、打孔做星洞卡，大人小孩一起找到藏在日常裡的愛",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-02/cn-pixnet-3-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/cn-pixnet-3-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1795177334-tfam-kids-i-spy-love-exhibition-2026.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/tfam-kids-i-spy-love-exhibition-2026",
+     "source_title": "把心跳變成一首歌！北美館兒藝中心「I Spy Love，發現愛」：用聽診器聽自己、打孔做星洞卡，大人小孩一起找到藏在日常裡的愛",
+     "category": "美學養成"
+    }
+   ]
+  },
+  {
+   "id": "vocus",
+   "name": "方格子 vocus",
+   "platform_url": "https://vocus.cc/",
+   "lang": "zh",
+   "anchor": "#vocus",
+   "rules": "方格子編輯器支援標題與清單；品牌文發文前須加上與品牌的關係揭露，避免純廣告文（可能被下架）。",
+   "posts": [
+    {
+     "slot": "bv1-vocus",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "台灣發酵蒸餾的伏特加是什麼樣子？認識龐尼維爾 Spring Vodka 冷泉伏特加的規格、風味筆記與官方簡單酒譜",
+     "body": "如果你喝過便利商店的調酒，或是在酒吧點過伏特加通寧，大概知道伏特加的特色是「乾淨、中性、好搭配」。但「在台灣從發酵一路做到蒸餾的伏特加」是什麼樣子？龐尼維爾（Bunnyville，常被暱稱為「兔兔酒」）的 Spring Vodka 冷泉伏特加，就是官方標榜這個定位的酒款。這篇整理官網公開的規格、風味筆記與官方酒譜，不誇大，也不加官網沒寫的內容。\n\n## 官方怎麼定位這支伏特加？\n\n官網的伏特加分類頁寫道：Spring Vodka 冷泉伏特加是「唯一在台灣發酵蒸餾的伏特加」，從發酵到蒸餾都在酒廠完成。單品頁則說明製程是台灣在地完整糖化發酵，再以高塔連續精餾純化，口感甘冽順喉。這裡的「高塔」，對應的是官網設備列表中的 2 座柱式蒸餾器（7 公尺 20 層泡罩、9 公尺 32 層泡罩）。需要說明的是，「唯一」這個說法是官方的自我描述，這篇只是轉述，並非第三方查證的結論。\n\n酒廠的沿革頁則把 Spring Vodka 列在 2015 年，並記載當年獲得 SFWSC（舊金山世界烈酒大賽）銀牌。另外，品牌的故事從桃園龜山「兔子坑」出發，「冷泉」之名也來自酒廠取用的冷泉水。\n\n## 三個規格一次看\n\n官網的伏特加分類目前收錄三款：\n\n- **冷泉伏特加 40% 700ml**：官網售價 NT$459。風味關鍵字是純淨冷泉軟水、天然芋香穀物回甘。\n- **冷泉伏特加 40% 100ml**：官網售價 NT$117，是同款的小瓶裝，適合想先試試看、或是放進包包帶走的人。\n- **生命之泉 80% 500ml**：官網售價 NT$959，酒精度高達 80%，官方定位是燃燒調酒與浸泡用的基酒，不適合直接當一般伏特加純飲。\n\n兩款 40% 與 80% 的差別很直接：酒精度越高，越需要稀釋、也越需要小心使用。如果只是想了解伏特加本身的風格，從 40% 的 700ml 或 100ml 看起就好。\n\n## 官方品飲筆記\n\n700ml 單品頁列出的品飲筆記很簡潔：\n\n- **香氣：** 潔淨穀物與清泉感\n- **口感：** 甘冽順喉\n- **尾韻：** 清爽乾淨\n\n這個描述符合伏特加「乾淨」的特質，沒有橡木桶的香草或焦糖，重點是水質與穀物本身的輪廓。官網另一個說法是「醒酒快」，這是官方的描述，不屬於可量化的指標，看看就好。\n\n## 官方酒譜：柚子醬伏特加（超簡單版）\n\n官網的「超商調酒酒譜」專欄收錄過一則 2019 年的伏特加酒譜，材料只有三樣：\n\n1. 將柚子醬倒入冰水中\n2. 再倒入冰鎮過的 Spring Vodka\n3. 充分攪拌後，就完成帶柚子香味的調酒\n\n這個做法的好處是門檻低，不需要雪克杯。伏特加冰鎮、柚子醬調甜度，就是官方示範的簡單喝法。至於比例，原文沒有給出精確數字，可以依自己的口味調整，並記得用冰水稀釋，喝起來比較柔和。\n\n## 想多了解可以往哪裡看？\n\n- 官網的「媒體專題」收錄了多篇關於 Spring Vodka 的報導，包括 2015 年中時電子報「台灣第一支 VODKA 勇得世界烈酒大賽銀牌獎」，以及 GQ 的釀酒夢想家專題。標題與刊登日期以官網頁面為準。\n- 官方 YouTube 有冷泉伏特加的酒譜與品飲影片。\n- 想看實體酒瓶，台北永康街 13 巷 1 號有直營門市。\n\n## 整理\n\nSpring Vodka 的特色，在於官方強調「台灣在地發酵、柱式連續蒸餾」。如果你本來就喜歡找本土原料與在地製程的酒，它是值得放進清單的一支；如果只是想要中性的調酒基酒，它的 40% 規格也很好上手。另外別忘了：飲酒過量有害健康，未滿十八歲禁止飲酒，喝酒不開車。",
+     "body_format": "markdown",
+     "body_markdown": "如果你喝過便利商店的調酒，或是在酒吧點過伏特加通寧，大概知道伏特加的特色是「乾淨、中性、好搭配」。但「在台灣從發酵一路做到蒸餾的伏特加」是什麼樣子？龐尼維爾（Bunnyville，常被暱稱為「兔兔酒」）的 Spring Vodka 冷泉伏特加，就是官方標榜這個定位的酒款。這篇整理官網公開的規格、風味筆記與官方酒譜，不誇大，也不加官網沒寫的內容。\n\n## 官方怎麼定位這支伏特加？\n\n官網的伏特加分類頁寫道：Spring Vodka 冷泉伏特加是「唯一在台灣發酵蒸餾的伏特加」，從發酵到蒸餾都在酒廠完成。單品頁則說明製程是台灣在地完整糖化發酵，再以高塔連續精餾純化，口感甘冽順喉。這裡的「高塔」，對應的是官網設備列表中的 2 座柱式蒸餾器（7 公尺 20 層泡罩、9 公尺 32 層泡罩）。需要說明的是，「唯一」這個說法是官方的自我描述，這篇只是轉述，並非第三方查證的結論。\n\n酒廠的沿革頁則把 Spring Vodka 列在 2015 年，並記載當年獲得 SFWSC（舊金山世界烈酒大賽）銀牌。另外，品牌的故事從桃園龜山「兔子坑」出發，「冷泉」之名也來自酒廠取用的冷泉水。\n\n## 三個規格一次看\n\n官網的伏特加分類目前收錄三款：\n\n- **冷泉伏特加 40% 700ml**：官網售價 NT$459。風味關鍵字是純淨冷泉軟水、天然芋香穀物回甘。\n- **冷泉伏特加 40% 100ml**：官網售價 NT$117，是同款的小瓶裝，適合想先試試看、或是放進包包帶走的人。\n- **生命之泉 80% 500ml**：官網售價 NT$959，酒精度高達 80%，官方定位是燃燒調酒與浸泡用的基酒，不適合直接當一般伏特加純飲。\n\n兩款 40% 與 80% 的差別很直接：酒精度越高，越需要稀釋、也越需要小心使用。如果只是想了解伏特加本身的風格，從 40% 的 700ml 或 100ml 看起就好。\n\n## 官方品飲筆記\n\n700ml 單品頁列出的品飲筆記很簡潔：\n\n- **香氣：** 潔淨穀物與清泉感\n- **口感：** 甘冽順喉\n- **尾韻：** 清爽乾淨\n\n這個描述符合伏特加「乾淨」的特質，沒有橡木桶的香草或焦糖，重點是水質與穀物本身的輪廓。官網另一個說法是「醒酒快」，這是官方的描述，不屬於可量化的指標，看看就好。\n\n## 官方酒譜：柚子醬伏特加（超簡單版）\n\n官網的「超商調酒酒譜」專欄收錄過一則 2019 年的伏特加酒譜，材料只有三樣：\n\n1. 將柚子醬倒入冰水中\n2. 再倒入冰鎮過的 Spring Vodka\n3. 充分攪拌後，就完成帶柚子香味的調酒\n\n這個做法的好處是門檻低，不需要雪克杯。伏特加冰鎮、柚子醬調甜度，就是官方示範的簡單喝法。至於比例，原文沒有給出精確數字，可以依自己的口味調整，並記得用冰水稀釋，喝起來比較柔和。\n\n## 想多了解可以往哪裡看？\n\n- 官網的「媒體專題」收錄了多篇關於 Spring Vodka 的報導，包括 2015 年中時電子報「台灣第一支 VODKA 勇得世界烈酒大賽銀牌獎」，以及 GQ 的釀酒夢想家專題。標題與刊登日期以官網頁面為準。\n- 官方 YouTube 有冷泉伏特加的酒譜與品飲影片。\n- 想看實體酒瓶，台北永康街 13 巷 1 號有直營門市。\n\n## 整理\n\nSpring Vodka 的特色，在於官方強調「台灣在地發酵、柱式連續蒸餾」。如果你本來就喜歡找本土原料與在地製程的酒，它是值得放進清單的一支；如果只是想要中性的調酒基酒，它的 40% 規格也很好上手。另外別忘了：飲酒過量有害健康，未滿十八歲禁止飲酒，喝酒不開車。",
+     "body_html": "<p>如果你喝過便利商店的調酒，或是在酒吧點過伏特加通寧，大概知道伏特加的特色是「乾淨、中性、好搭配」。但「在台灣從發酵一路做到蒸餾的伏特加」是什麼樣子？龐尼維爾（Bunnyville，常被暱稱為「兔兔酒」）的 Spring Vodka 冷泉伏特加，就是官方標榜這個定位的酒款。這篇整理官網公開的規格、風味筆記與官方酒譜，不誇大，也不加官網沒寫的內容。</p>\n<h2>官方怎麼定位這支伏特加？</h2>\n<p>官網的伏特加分類頁寫道：Spring Vodka 冷泉伏特加是「唯一在台灣發酵蒸餾的伏特加」，從發酵到蒸餾都在酒廠完成。單品頁則說明製程是台灣在地完整糖化發酵，再以高塔連續精餾純化，口感甘冽順喉。這裡的「高塔」，對應的是官網設備列表中的 2 座柱式蒸餾器（7 公尺 20 層泡罩、9 公尺 32 層泡罩）。需要說明的是，「唯一」這個說法是官方的自我描述，這篇只是轉述，並非第三方查證的結論。</p>\n<p>酒廠的沿革頁則把 Spring Vodka 列在 2015 年，並記載當年獲得 SFWSC（舊金山世界烈酒大賽）銀牌。另外，品牌的故事從桃園龜山「兔子坑」出發，「冷泉」之名也來自酒廠取用的冷泉水。</p>\n<h2>三個規格一次看</h2>\n<p>官網的伏特加分類目前收錄三款：</p>\n<ul>\n<li><strong>冷泉伏特加 40% 700ml</strong>：官網售價 NT$459。風味關鍵字是純淨冷泉軟水、天然芋香穀物回甘。</li>\n<li><strong>冷泉伏特加 40% 100ml</strong>：官網售價 NT$117，是同款的小瓶裝，適合想先試試看、或是放進包包帶走的人。</li>\n<li><strong>生命之泉 80% 500ml</strong>：官網售價 NT$959，酒精度高達 80%，官方定位是燃燒調酒與浸泡用的基酒，不適合直接當一般伏特加純飲。</li>\n</ul>\n<p>兩款 40% 與 80% 的差別很直接：酒精度越高，越需要稀釋、也越需要小心使用。如果只是想了解伏特加本身的風格，從 40% 的 700ml 或 100ml 看起就好。</p>\n<h2>官方品飲筆記</h2>\n<p>700ml 單品頁列出的品飲筆記很簡潔：</p>\n<ul>\n<li><strong>香氣：</strong> 潔淨穀物與清泉感</li>\n<li><strong>口感：</strong> 甘冽順喉</li>\n<li><strong>尾韻：</strong> 清爽乾淨</li>\n</ul>\n<p>這個描述符合伏特加「乾淨」的特質，沒有橡木桶的香草或焦糖，重點是水質與穀物本身的輪廓。官網另一個說法是「醒酒快」，這是官方的描述，不屬於可量化的指標，看看就好。</p>\n<h2>官方酒譜：柚子醬伏特加（超簡單版）</h2>\n<p>官網的「超商調酒酒譜」專欄收錄過一則 2019 年的伏特加酒譜，材料只有三樣：</p>\n<ol>\n<li>將柚子醬倒入冰水中</li>\n<li>再倒入冰鎮過的 Spring Vodka</li>\n<li>充分攪拌後，就完成帶柚子香味的調酒</li>\n</ol>\n<p>這個做法的好處是門檻低，不需要雪克杯。伏特加冰鎮、柚子醬調甜度，就是官方示範的簡單喝法。至於比例，原文沒有給出精確數字，可以依自己的口味調整，並記得用冰水稀釋，喝起來比較柔和。</p>\n<h2>想多了解可以往哪裡看？</h2>\n<ul>\n<li>官網的「媒體專題」收錄了多篇關於 Spring Vodka 的報導，包括 2015 年中時電子報「台灣第一支 VODKA 勇得世界烈酒大賽銀牌獎」，以及 GQ 的釀酒夢想家專題。標題與刊登日期以官網頁面為準。</li>\n<li>官方 YouTube 有冷泉伏特加的酒譜與品飲影片。</li>\n<li>想看實體酒瓶，台北永康街 13 巷 1 號有直營門市。</li>\n</ul>\n<h2>整理</h2>\n<p>Spring Vodka 的特色，在於官方強調「台灣在地發酵、柱式連續蒸餾」。如果你本來就喜歡找本土原料與在地製程的酒，它是值得放進清單的一支；如果只是想要中性的調酒基酒，它的 40% 規格也很好上手。另外別忘了：飲酒過量有害健康，未滿十八歲禁止飲酒，喝酒不開車。</p>",
+     "tags": [
+      "伏特加",
+      "Spring Vodka",
+      "冷泉伏特加",
+      "龐尼維爾",
+      "兔兔酒",
+      "台灣烈酒",
+      "調酒酒譜"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/vodka.jpg",
+       "role": "cover",
+       "alt": "冷泉伏特加 40% 700ml",
+       "caption": "冷泉伏特加 40% 700ml（官網產品照）",
+       "file": "img/2026-12-02/bv1-vocus-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv1-vocus-1.jpg",
+       "original": "https://bunnyville.co/images/products/vodka.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/spring-vodka-100ml.jpg",
+       "role": "inline",
+       "alt": "冷泉伏特加 40% 100ml",
+       "caption": "冷泉伏特加 100ml 小瓶（官網產品照）",
+       "file": "img/2026-12-02/bv1-vocus-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv1-vocus-2.jpg",
+       "original": "https://bunnyville.co/images/products/spring-vodka-100ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/yuzu.jpg",
+       "role": "inline",
+       "alt": "伏特加調酒酒譜 柚子醬",
+       "caption": "柚子醬伏特加酒譜（官網專欄圖）",
+       "file": "img/2026-12-02/bv1-vocus-3.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv1-vocus-3.jpg",
+       "original": "https://bunnyville.co/images/yuzu.jpg",
+       "size": [
+        360,
+        360
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "spring-vodka-taiwan-fermented-distilled-zh",
+     "sources": [
+      "https://bunnyville.co/products/vodka.html",
+      "https://bunnyville.co/products/spring-vodka-40-700ml.html",
+      "https://bunnyville.co/zh_our-distillery.html",
+      "https://bunnyville.co/posts/502.html",
+      "https://bunnyville.co/posts/press_chinatimes.html"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "medium",
+   "name": "Medium",
+   "platform_url": "https://medium.com/",
+   "lang": "en",
+   "anchor": "#medium",
+   "rules": "For cutenews reposts prefer Medium's 'Import a story' (sets the canonical URL to the cutenews.tw original). For brand posts, add your brand-relationship disclosure before posting.",
+   "posts": [
+    {
+     "slot": "bv2-medium",
+     "kind": "bunnyville",
+     "lang": "en",
+     "title": "Molasses Rum vs. Cane-Juice Rum: What Taiwan's Bunnyville Amber Age Teaches About Agricole-Style Rum",
+     "body": "Rum is usually imagined as a molasses spirit, sweet, dark and a bit toasty. But there is another way to make it, and Taiwan now has an example. Bunnyville Distillery (龐尼維爾), nicknamed \"Tutu Jiu\" (兔兔酒, \"bunny liquor\") by fans, lists a ten-year agricole-style rum called **Amber Age (琥珀年代)**. This article walks through what \"agricole\" means, how Amber Age differs from the distillery's molasses rums, and what the official pages say. Everything below comes from Bunnyville's own site; where a detail comes from press coverage that the site quotes, I say so.\n\n## Molasses rum vs. cane-juice rum\n\nMost rum in the world starts from molasses, the dark syrup left over after sugar is made. Fermenting and distilling molasses tends to give sweeter, rounder flavors with caramel and toasty notes. The agricole approach starts from freshly pressed sugarcane juice instead. According to the official Amber Age page, agricole-style rum more often shows grassy, plant-like and fruity aromas, closer to the character of the cane itself.\n\nOne caution that the site makes itself: \"Rhum Agricole AOC\" is a protected appellation of Martinique, and only qualifying bottles from there may use the name. Amber Age follows the same cane-juice route, but Bunnyville does not claim to be a Martinique AOC product. So \"agricole-style\" is the right way to put it.\n\n## What is Amber Age?\n\nAccording to the official product page:\n\n- **Raw material:** fresh juice of Taiwanese red sugarcane (台灣紅甘蔗), not molasses\n- **Type:** agricole-style (cane-juice) rum\n- **Aging:** 10 years in oak, as reported in the press\n- **ABV and volume:** as printed on the bottle\n- **Edition:** a limited release of 50 bottles worldwide, as reported in the press\n- **Suggested price:** NT$8,800\n- **Recognition:** a gold medal at the 2025 San Francisco World Spirits Competition (SFWSC)\n\nThe page describes the origin story as reported by the media: about ten years earlier, the distillery experimented with red sugarcane juice. The spirit went into barrels and was not released right away. It was rediscovered while the barrel stock was being organized, first shared as barrel-side samples, and later entered into competition. It was then chosen as a commemorative release for the distillery's twentieth anniversary. The bottle is described as inspired by rock, and the box is shaped like a book, which the coverage says symbolizes time and memory sealed away.\n\n## Tasting notes (from media descriptions)\n\nThe site is careful to label these as descriptions from press coverage rather than its own lab data:\n\n- **Appearance and aroma:** amber in color; tropical fruit, vanilla, wood and sugarcane sweetness\n- **Palate:** full and rich, with caramelized cane, dried longan and spice\n- **Finish:** long, with a touch of smoke\n\nIf you know molasses rums, the interesting question is how a cane-juice rum aged for a decade can still read as \"vanilla and caramel\" while the base spirit started out so different. Barrel aging contributes a lot of those flavors, so the label \"agricole\" tells you about the raw material, not necessarily about how grassy the final bottle will taste.\n\n## How it compares with Bunnyville's other rums\n\nThe same rum category page lists molasses-based rums:\n\n- **Formosa White Rum (福爾摩莎白蘭姆酒), 40%, 700ml, NT$520.** Made from Taiwanese cane molasses and cold spring water, briefly rested in a barrel. The product page lists tropical fruit, banana, grass and cane-honey sweetness, and records a silver medal from SFWSC in 2016.\n- **Formosa Oak-Aged Rum, Sailor Edition (福爾摩莎橡木桶蘭姆酒 水手版), 40%, 700ml, NT$520.** Barrel-aged; the page lists caramel pudding, toasted coconut, cane honey and vanilla.\n\nPut side by side, the three show a clear spectrum: a clean molasses white rum, a barrel-aged molasses rum, and a decade-aged cane-juice rum. They are good teaching examples of how raw material and aging each change a rum.\n\n## About the distillery\n\nBunnyville's distillery in Taoyuan was licensed on 15 July 2004, making it a first-generation private distillery in Taiwan (the generations are defined by licence date: first generation 2002–2004, second 2005–2015, third 2016 onward). Its stated capacity is one million bottles a year. The equipment list on the official site includes six pot stills (3000 L, 2000 L, 2000 L, 1000 L, 1000 L and 200 L) and two column stills (7 m with 20 bubble-cap plates, and 9 m with 32 plates).\n\n## Takeaways\n\n- \"Agricole\" means the spirit is made from fresh cane juice, not molasses.\n- Amber Age is described as a ten-year-aged, limited Taiwanese example, and it does not claim to be a Martinique AOC product.\n- Facts like the 50-bottle limit and tasting notes come from media coverage cited on the official page, so check the originals if you need to quote them.\n- Please drink responsibly. Do not drink and drive, and the product is for adults only.",
+     "body_format": "markdown",
+     "body_markdown": "Rum is usually imagined as a molasses spirit, sweet, dark and a bit toasty. But there is another way to make it, and Taiwan now has an example. Bunnyville Distillery (龐尼維爾), nicknamed \"Tutu Jiu\" (兔兔酒, \"bunny liquor\") by fans, lists a ten-year agricole-style rum called **Amber Age (琥珀年代)**. This article walks through what \"agricole\" means, how Amber Age differs from the distillery's molasses rums, and what the official pages say. Everything below comes from Bunnyville's own site; where a detail comes from press coverage that the site quotes, I say so.\n\n## Molasses rum vs. cane-juice rum\n\nMost rum in the world starts from molasses, the dark syrup left over after sugar is made. Fermenting and distilling molasses tends to give sweeter, rounder flavors with caramel and toasty notes. The agricole approach starts from freshly pressed sugarcane juice instead. According to the official Amber Age page, agricole-style rum more often shows grassy, plant-like and fruity aromas, closer to the character of the cane itself.\n\nOne caution that the site makes itself: \"Rhum Agricole AOC\" is a protected appellation of Martinique, and only qualifying bottles from there may use the name. Amber Age follows the same cane-juice route, but Bunnyville does not claim to be a Martinique AOC product. So \"agricole-style\" is the right way to put it.\n\n## What is Amber Age?\n\nAccording to the official product page:\n\n- **Raw material:** fresh juice of Taiwanese red sugarcane (台灣紅甘蔗), not molasses\n- **Type:** agricole-style (cane-juice) rum\n- **Aging:** 10 years in oak, as reported in the press\n- **ABV and volume:** as printed on the bottle\n- **Edition:** a limited release of 50 bottles worldwide, as reported in the press\n- **Suggested price:** NT$8,800\n- **Recognition:** a gold medal at the 2025 San Francisco World Spirits Competition (SFWSC)\n\nThe page describes the origin story as reported by the media: about ten years earlier, the distillery experimented with red sugarcane juice. The spirit went into barrels and was not released right away. It was rediscovered while the barrel stock was being organized, first shared as barrel-side samples, and later entered into competition. It was then chosen as a commemorative release for the distillery's twentieth anniversary. The bottle is described as inspired by rock, and the box is shaped like a book, which the coverage says symbolizes time and memory sealed away.\n\n## Tasting notes (from media descriptions)\n\nThe site is careful to label these as descriptions from press coverage rather than its own lab data:\n\n- **Appearance and aroma:** amber in color; tropical fruit, vanilla, wood and sugarcane sweetness\n- **Palate:** full and rich, with caramelized cane, dried longan and spice\n- **Finish:** long, with a touch of smoke\n\nIf you know molasses rums, the interesting question is how a cane-juice rum aged for a decade can still read as \"vanilla and caramel\" while the base spirit started out so different. Barrel aging contributes a lot of those flavors, so the label \"agricole\" tells you about the raw material, not necessarily about how grassy the final bottle will taste.\n\n## How it compares with Bunnyville's other rums\n\nThe same rum category page lists molasses-based rums:\n\n- **Formosa White Rum (福爾摩莎白蘭姆酒), 40%, 700ml, NT$520.** Made from Taiwanese cane molasses and cold spring water, briefly rested in a barrel. The product page lists tropical fruit, banana, grass and cane-honey sweetness, and records a silver medal from SFWSC in 2016.\n- **Formosa Oak-Aged Rum, Sailor Edition (福爾摩莎橡木桶蘭姆酒 水手版), 40%, 700ml, NT$520.** Barrel-aged; the page lists caramel pudding, toasted coconut, cane honey and vanilla.\n\nPut side by side, the three show a clear spectrum: a clean molasses white rum, a barrel-aged molasses rum, and a decade-aged cane-juice rum. They are good teaching examples of how raw material and aging each change a rum.\n\n## About the distillery\n\nBunnyville's distillery in Taoyuan was licensed on 15 July 2004, making it a first-generation private distillery in Taiwan (the generations are defined by licence date: first generation 2002–2004, second 2005–2015, third 2016 onward). Its stated capacity is one million bottles a year. The equipment list on the official site includes six pot stills (3000 L, 2000 L, 2000 L, 1000 L, 1000 L and 200 L) and two column stills (7 m with 20 bubble-cap plates, and 9 m with 32 plates).\n\n## Takeaways\n\n- \"Agricole\" means the spirit is made from fresh cane juice, not molasses.\n- Amber Age is described as a ten-year-aged, limited Taiwanese example, and it does not claim to be a Martinique AOC product.\n- Facts like the 50-bottle limit and tasting notes come from media coverage cited on the official page, so check the originals if you need to quote them.\n- Please drink responsibly. Do not drink and drive, and the product is for adults only.",
+     "body_html": "<p>Rum is usually imagined as a molasses spirit, sweet, dark and a bit toasty. But there is another way to make it, and Taiwan now has an example. Bunnyville Distillery (龐尼維爾), nicknamed \"Tutu Jiu\" (兔兔酒, \"bunny liquor\") by fans, lists a ten-year agricole-style rum called <strong>Amber Age (琥珀年代)</strong>. This article walks through what \"agricole\" means, how Amber Age differs from the distillery's molasses rums, and what the official pages say. Everything below comes from Bunnyville's own site; where a detail comes from press coverage that the site quotes, I say so.</p>\n<h2>Molasses rum vs. cane-juice rum</h2>\n<p>Most rum in the world starts from molasses, the dark syrup left over after sugar is made. Fermenting and distilling molasses tends to give sweeter, rounder flavors with caramel and toasty notes. The agricole approach starts from freshly pressed sugarcane juice instead. According to the official Amber Age page, agricole-style rum more often shows grassy, plant-like and fruity aromas, closer to the character of the cane itself.</p>\n<p>One caution that the site makes itself: \"Rhum Agricole AOC\" is a protected appellation of Martinique, and only qualifying bottles from there may use the name. Amber Age follows the same cane-juice route, but Bunnyville does not claim to be a Martinique AOC product. So \"agricole-style\" is the right way to put it.</p>\n<h2>What is Amber Age?</h2>\n<p>According to the official product page:</p>\n<ul>\n<li><strong>Raw material:</strong> fresh juice of Taiwanese red sugarcane (台灣紅甘蔗), not molasses</li>\n<li><strong>Type:</strong> agricole-style (cane-juice) rum</li>\n<li><strong>Aging:</strong> 10 years in oak, as reported in the press</li>\n<li><strong>ABV and volume:</strong> as printed on the bottle</li>\n<li><strong>Edition:</strong> a limited release of 50 bottles worldwide, as reported in the press</li>\n<li><strong>Suggested price:</strong> NT$8,800</li>\n<li><strong>Recognition:</strong> a gold medal at the 2025 San Francisco World Spirits Competition (SFWSC)</li>\n</ul>\n<p>The page describes the origin story as reported by the media: about ten years earlier, the distillery experimented with red sugarcane juice. The spirit went into barrels and was not released right away. It was rediscovered while the barrel stock was being organized, first shared as barrel-side samples, and later entered into competition. It was then chosen as a commemorative release for the distillery's twentieth anniversary. The bottle is described as inspired by rock, and the box is shaped like a book, which the coverage says symbolizes time and memory sealed away.</p>\n<h2>Tasting notes (from media descriptions)</h2>\n<p>The site is careful to label these as descriptions from press coverage rather than its own lab data:</p>\n<ul>\n<li><strong>Appearance and aroma:</strong> amber in color; tropical fruit, vanilla, wood and sugarcane sweetness</li>\n<li><strong>Palate:</strong> full and rich, with caramelized cane, dried longan and spice</li>\n<li><strong>Finish:</strong> long, with a touch of smoke</li>\n</ul>\n<p>If you know molasses rums, the interesting question is how a cane-juice rum aged for a decade can still read as \"vanilla and caramel\" while the base spirit started out so different. Barrel aging contributes a lot of those flavors, so the label \"agricole\" tells you about the raw material, not necessarily about how grassy the final bottle will taste.</p>\n<h2>How it compares with Bunnyville's other rums</h2>\n<p>The same rum category page lists molasses-based rums:</p>\n<ul>\n<li><strong>Formosa White Rum (福爾摩莎白蘭姆酒), 40%, 700ml, NT$520.</strong> Made from Taiwanese cane molasses and cold spring water, briefly rested in a barrel. The product page lists tropical fruit, banana, grass and cane-honey sweetness, and records a silver medal from SFWSC in 2016.</li>\n<li><strong>Formosa Oak-Aged Rum, Sailor Edition (福爾摩莎橡木桶蘭姆酒 水手版), 40%, 700ml, NT$520.</strong> Barrel-aged; the page lists caramel pudding, toasted coconut, cane honey and vanilla.</li>\n</ul>\n<p>Put side by side, the three show a clear spectrum: a clean molasses white rum, a barrel-aged molasses rum, and a decade-aged cane-juice rum. They are good teaching examples of how raw material and aging each change a rum.</p>\n<h2>About the distillery</h2>\n<p>Bunnyville's distillery in Taoyuan was licensed on 15 July 2004, making it a first-generation private distillery in Taiwan (the generations are defined by licence date: first generation 2002–2004, second 2005–2015, third 2016 onward). Its stated capacity is one million bottles a year. The equipment list on the official site includes six pot stills (3000 L, 2000 L, 2000 L, 1000 L, 1000 L and 200 L) and two column stills (7 m with 20 bubble-cap plates, and 9 m with 32 plates).</p>\n<h2>Takeaways</h2>\n<ul>\n<li>\"Agricole\" means the spirit is made from fresh cane juice, not molasses.</li>\n<li>Amber Age is described as a ten-year-aged, limited Taiwanese example, and it does not claim to be a Martinique AOC product.</li>\n<li>Facts like the 50-bottle limit and tasting notes come from media coverage cited on the official page, so check the originals if you need to quote them.</li>\n<li>Please drink responsibly. Do not drink and drive, and the product is for adults only.</li>\n</ul>",
+     "tags": [
+      "rum",
+      "agricole rum",
+      "Taiwan",
+      "Bunnyville",
+      "Amber Age",
+      "sugarcane",
+      "spirits"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/agriculture-rum-amber-age.jpg",
+       "role": "cover",
+       "alt": "Amber Age 10-year agricole-style rum",
+       "caption": "Amber Age (琥珀年代) official product photo",
+       "file": "img/2026-12-02/bv2-medium-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv2-medium-1.jpg",
+       "original": "https://bunnyville.co/images/products/agriculture-rum-amber-age.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/formosa-superior-white-rum.jpg",
+       "role": "inline",
+       "alt": "Formosa White Rum 40% 700ml",
+       "caption": "Formosa White Rum, molasses-based (official product photo)",
+       "file": "img/2026-12-02/bv2-medium-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv2-medium-2.jpg",
+       "original": "https://bunnyville.co/images/products/formosa-superior-white-rum.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/formosa-golden-rum.jpg",
+       "role": "inline",
+       "alt": "Formosa Oak-Aged Rum Sailor Edition 40% 700ml",
+       "caption": "Formosa Oak-Aged Rum, Sailor Edition (official product photo)",
+       "file": "img/2026-12-02/bv2-medium-3.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv2-medium-3.jpg",
+       "original": "https://bunnyville.co/images/products/formosa-golden-rum.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "amber-age-agricole-rum-vs-molasses-en",
+     "sources": [
+      "https://bunnyville.co/products/agriculture-rum-amber-age.html",
+      "https://bunnyville.co/products/rum.html",
+      "https://bunnyville.co/products/formosa-superior-white-rum-700ml.html",
+      "https://bunnyville.co/zh_our-distillery.html"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "substack",
+   "name": "Substack",
+   "platform_url": "https://substack.com/",
+   "lang": "en",
+   "anchor": "#substack",
+   "rules": "Publish as a post (sending to subscribers is optional). Keep the source line at the end of cutenews reposts; for brand posts add your brand-relationship disclosure before posting.",
+   "posts": [
+    {
+     "slot": "bv3-substack",
+     "kind": "bunnyville",
+     "lang": "en",
+     "title": "Palace Gin Explained: What Bunnyville's Taiwanese London Dry-Style Gin Lists as Botanicals, Specs and Tasting Notes",
+     "body": "Taiwan makes plenty of whisky these days, but gin is a quieter story. Bunnyville Distillery (龐尼維爾, nicknamed \"Tutu Jiu\", 兔兔酒) makes one that already had a competition result by 2017: **Palace Gin (宮殿琴酒)**. Its official pages list a London Dry style bottle and a \"Classic\" bottle, and the distillery's timeline credits the gin with a double gold at the San Francisco World Spirits Competition (SFWSC) in 2017. This article lays out what the official pages say about it, so that you can compare it to other gins without guessing. Everything below is from Bunnyville's own site.\n\n## What \"London Dry\" means here\n\nLondon Dry is a gin style rather than a place. In general it means gin flavored mostly through distillation of botanicals, with juniper leading. Bunnyville's own wording for the product is that it \"follows the spirit of London Dry gin and blends in Taiwanese terroir herbs.\" That is a description of intent, not a claim about a legal standard, so I will use it as the distillery's own framing.\n\n## The lineup\n\nAccording to the gin category page, there are three bottles:\n\n- **Palace Gin London Dry 43% 700ml**, NT$520\n- **Palace Gin London Dry 43% 100ml**, NT$166\n- **Palace Gin Classic 43% 700ml**, NT$459\n\nAll three are listed at 43% ABV, and the page marks them with the SFWSC double gold. The category page describes the gin as distilled in Taiwan with juniper, cardamom and other botanicals, and says it is suitable for drinking neat, with tonic, or in classic cocktails. The 100 ml bottle is a handy small format if you only want to try it.\n\n## Botanicals and tasting notes\n\nThe London Dry product page lists the ingredients as juniper berries, coriander seed and other herbs, with Taiwanese pomelo peel (文旦皮) mentioned as one of the local flavors. The flavor keywords on the category page are juniper, coriander seed, cardamom and a cold-spring freshness. The product page's tasting notes are short:\n\n- **Aroma:** juniper with citrus and herbs\n- **Palate:** crisp, with balanced spice\n- **Finish:** clean and lingering\n\nThe category page also uses a marketing line about a \"200-year-old British royal court recipe.\" I treat that as a brand description. The site does not give a source or documentation for it, so I would not repeat it as established history.\n\n## Gin, vodka and rum from the same site\n\nIt is useful to read the gin next to its siblings. The distillery timeline lists Spring Vodka with an SFWSC silver in 2015, Formosa Rum with a silver in 2016 and Palace Gin with the double gold in 2017. Two things stand out. The three awards are listed in consecutive years, 2015 to 2017, and the vodka, gin and white rum are all clear spirits that are not aged for years in barrels. That is a different rhythm from whisky, where a distillery usually waits years before its first bottle.\n\n## Simple ways to try a gin like this\n\nI will stick to ordinary serving ideas rather than invent a recipe from the distillery:\n\n- **Neat or on ice** to read the botanicals first. A 43% spirit is fairly strong, so a small pour is plenty.\n- **With tonic water**, the classic way to check whether juniper and citrus hold up. The official page names this as a suitable way to drink it.\n- **In a classic cocktail** where gin is the base, again as the page suggests.\n\nIf you want to compare, taste it against another London Dry style gin side by side, same serving and same ice, and note the aroma, the middle and the finish. That makes the \"juniper with citrus and herbs\" description something you can check yourself.\n\n## About the distillery\n\nThe distillery in Taoyuan was licensed on 15 July 2004, which places it among Taiwan's first-generation private distilleries (generations by licence date: first 2002–2004, second 2005–2015, third 2016 onward). Official figures give a capacity of one million bottles a year. Its equipment list includes six pot stills (3000 L, 2000 L, 2000 L, 1000 L, 1000 L and 200 L) and two column stills (7 m with 20 plates and 9 m with 32 plates).\n\n## Takeaways\n\n- Palace Gin comes as London Dry 43% (700 ml and 100 ml) and Classic 43% (700 ml).\n- The distillery credits it with a double gold at SFWSC in 2017.\n- Taiwanese pomelo peel is among the local flavors listed for the London Dry bottle.\n- Marketing lines such as the \"200-year recipe\" are brand claims, not verified history.\n- Please drink responsibly. The product is for adults only, and do not drink and drive.",
+     "body_format": "markdown",
+     "body_markdown": "Taiwan makes plenty of whisky these days, but gin is a quieter story. Bunnyville Distillery (龐尼維爾, nicknamed \"Tutu Jiu\", 兔兔酒) makes one that already had a competition result by 2017: **Palace Gin (宮殿琴酒)**. Its official pages list a London Dry style bottle and a \"Classic\" bottle, and the distillery's timeline credits the gin with a double gold at the San Francisco World Spirits Competition (SFWSC) in 2017. This article lays out what the official pages say about it, so that you can compare it to other gins without guessing. Everything below is from Bunnyville's own site.\n\n## What \"London Dry\" means here\n\nLondon Dry is a gin style rather than a place. In general it means gin flavored mostly through distillation of botanicals, with juniper leading. Bunnyville's own wording for the product is that it \"follows the spirit of London Dry gin and blends in Taiwanese terroir herbs.\" That is a description of intent, not a claim about a legal standard, so I will use it as the distillery's own framing.\n\n## The lineup\n\nAccording to the gin category page, there are three bottles:\n\n- **Palace Gin London Dry 43% 700ml**, NT$520\n- **Palace Gin London Dry 43% 100ml**, NT$166\n- **Palace Gin Classic 43% 700ml**, NT$459\n\nAll three are listed at 43% ABV, and the page marks them with the SFWSC double gold. The category page describes the gin as distilled in Taiwan with juniper, cardamom and other botanicals, and says it is suitable for drinking neat, with tonic, or in classic cocktails. The 100 ml bottle is a handy small format if you only want to try it.\n\n## Botanicals and tasting notes\n\nThe London Dry product page lists the ingredients as juniper berries, coriander seed and other herbs, with Taiwanese pomelo peel (文旦皮) mentioned as one of the local flavors. The flavor keywords on the category page are juniper, coriander seed, cardamom and a cold-spring freshness. The product page's tasting notes are short:\n\n- **Aroma:** juniper with citrus and herbs\n- **Palate:** crisp, with balanced spice\n- **Finish:** clean and lingering\n\nThe category page also uses a marketing line about a \"200-year-old British royal court recipe.\" I treat that as a brand description. The site does not give a source or documentation for it, so I would not repeat it as established history.\n\n## Gin, vodka and rum from the same site\n\nIt is useful to read the gin next to its siblings. The distillery timeline lists Spring Vodka with an SFWSC silver in 2015, Formosa Rum with a silver in 2016 and Palace Gin with the double gold in 2017. Two things stand out. The three awards are listed in consecutive years, 2015 to 2017, and the vodka, gin and white rum are all clear spirits that are not aged for years in barrels. That is a different rhythm from whisky, where a distillery usually waits years before its first bottle.\n\n## Simple ways to try a gin like this\n\nI will stick to ordinary serving ideas rather than invent a recipe from the distillery:\n\n- **Neat or on ice** to read the botanicals first. A 43% spirit is fairly strong, so a small pour is plenty.\n- **With tonic water**, the classic way to check whether juniper and citrus hold up. The official page names this as a suitable way to drink it.\n- **In a classic cocktail** where gin is the base, again as the page suggests.\n\nIf you want to compare, taste it against another London Dry style gin side by side, same serving and same ice, and note the aroma, the middle and the finish. That makes the \"juniper with citrus and herbs\" description something you can check yourself.\n\n## About the distillery\n\nThe distillery in Taoyuan was licensed on 15 July 2004, which places it among Taiwan's first-generation private distilleries (generations by licence date: first 2002–2004, second 2005–2015, third 2016 onward). Official figures give a capacity of one million bottles a year. Its equipment list includes six pot stills (3000 L, 2000 L, 2000 L, 1000 L, 1000 L and 200 L) and two column stills (7 m with 20 plates and 9 m with 32 plates).\n\n## Takeaways\n\n- Palace Gin comes as London Dry 43% (700 ml and 100 ml) and Classic 43% (700 ml).\n- The distillery credits it with a double gold at SFWSC in 2017.\n- Taiwanese pomelo peel is among the local flavors listed for the London Dry bottle.\n- Marketing lines such as the \"200-year recipe\" are brand claims, not verified history.\n- Please drink responsibly. The product is for adults only, and do not drink and drive.",
+     "body_html": "<p>Taiwan makes plenty of whisky these days, but gin is a quieter story. Bunnyville Distillery (龐尼維爾, nicknamed \"Tutu Jiu\", 兔兔酒) makes one that already had a competition result by 2017: <strong>Palace Gin (宮殿琴酒)</strong>. Its official pages list a London Dry style bottle and a \"Classic\" bottle, and the distillery's timeline credits the gin with a double gold at the San Francisco World Spirits Competition (SFWSC) in 2017. This article lays out what the official pages say about it, so that you can compare it to other gins without guessing. Everything below is from Bunnyville's own site.</p>\n<h2>What \"London Dry\" means here</h2>\n<p>London Dry is a gin style rather than a place. In general it means gin flavored mostly through distillation of botanicals, with juniper leading. Bunnyville's own wording for the product is that it \"follows the spirit of London Dry gin and blends in Taiwanese terroir herbs.\" That is a description of intent, not a claim about a legal standard, so I will use it as the distillery's own framing.</p>\n<h2>The lineup</h2>\n<p>According to the gin category page, there are three bottles:</p>\n<ul>\n<li><strong>Palace Gin London Dry 43% 700ml</strong>, NT$520</li>\n<li><strong>Palace Gin London Dry 43% 100ml</strong>, NT$166</li>\n<li><strong>Palace Gin Classic 43% 700ml</strong>, NT$459</li>\n</ul>\n<p>All three are listed at 43% ABV, and the page marks them with the SFWSC double gold. The category page describes the gin as distilled in Taiwan with juniper, cardamom and other botanicals, and says it is suitable for drinking neat, with tonic, or in classic cocktails. The 100 ml bottle is a handy small format if you only want to try it.</p>\n<h2>Botanicals and tasting notes</h2>\n<p>The London Dry product page lists the ingredients as juniper berries, coriander seed and other herbs, with Taiwanese pomelo peel (文旦皮) mentioned as one of the local flavors. The flavor keywords on the category page are juniper, coriander seed, cardamom and a cold-spring freshness. The product page's tasting notes are short:</p>\n<ul>\n<li><strong>Aroma:</strong> juniper with citrus and herbs</li>\n<li><strong>Palate:</strong> crisp, with balanced spice</li>\n<li><strong>Finish:</strong> clean and lingering</li>\n</ul>\n<p>The category page also uses a marketing line about a \"200-year-old British royal court recipe.\" I treat that as a brand description. The site does not give a source or documentation for it, so I would not repeat it as established history.</p>\n<h2>Gin, vodka and rum from the same site</h2>\n<p>It is useful to read the gin next to its siblings. The distillery timeline lists Spring Vodka with an SFWSC silver in 2015, Formosa Rum with a silver in 2016 and Palace Gin with the double gold in 2017. Two things stand out. The three awards are listed in consecutive years, 2015 to 2017, and the vodka, gin and white rum are all clear spirits that are not aged for years in barrels. That is a different rhythm from whisky, where a distillery usually waits years before its first bottle.</p>\n<h2>Simple ways to try a gin like this</h2>\n<p>I will stick to ordinary serving ideas rather than invent a recipe from the distillery:</p>\n<ul>\n<li><strong>Neat or on ice</strong> to read the botanicals first. A 43% spirit is fairly strong, so a small pour is plenty.</li>\n<li><strong>With tonic water</strong>, the classic way to check whether juniper and citrus hold up. The official page names this as a suitable way to drink it.</li>\n<li><strong>In a classic cocktail</strong> where gin is the base, again as the page suggests.</li>\n</ul>\n<p>If you want to compare, taste it against another London Dry style gin side by side, same serving and same ice, and note the aroma, the middle and the finish. That makes the \"juniper with citrus and herbs\" description something you can check yourself.</p>\n<h2>About the distillery</h2>\n<p>The distillery in Taoyuan was licensed on 15 July 2004, which places it among Taiwan's first-generation private distilleries (generations by licence date: first 2002–2004, second 2005–2015, third 2016 onward). Official figures give a capacity of one million bottles a year. Its equipment list includes six pot stills (3000 L, 2000 L, 2000 L, 1000 L, 1000 L and 200 L) and two column stills (7 m with 20 plates and 9 m with 32 plates).</p>\n<h2>Takeaways</h2>\n<ul>\n<li>Palace Gin comes as London Dry 43% (700 ml and 100 ml) and Classic 43% (700 ml).</li>\n<li>The distillery credits it with a double gold at SFWSC in 2017.</li>\n<li>Taiwanese pomelo peel is among the local flavors listed for the London Dry bottle.</li>\n<li>Marketing lines such as the \"200-year recipe\" are brand claims, not verified history.</li>\n<li>Please drink responsibly. The product is for adults only, and do not drink and drive.</li>\n</ul>",
+     "tags": [
+      "gin",
+      "London Dry",
+      "Palace Gin",
+      "Taiwan",
+      "Bunnyville",
+      "botanicals",
+      "craft spirits"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/palace-london-dry-gin.jpg",
+       "role": "cover",
+       "alt": "Palace Gin London Dry 43% 700ml",
+       "caption": "Palace Gin London Dry 43% 700ml (official product photo)",
+       "file": "img/2026-12-02/bv3-substack-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv3-substack-1.jpg",
+       "original": "https://bunnyville.co/images/products/palace-london-dry-gin.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/palace-gin-classic.jpg",
+       "role": "inline",
+       "alt": "Palace Gin Classic 43% 700ml",
+       "caption": "Palace Gin Classic 43% 700ml (official product photo)",
+       "file": "img/2026-12-02/bv3-substack-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv3-substack-2.jpg",
+       "original": "https://bunnyville.co/images/products/palace-gin-classic.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/palace-gin-london-dry-gin-100ml.jpg",
+       "role": "inline",
+       "alt": "Palace Gin London Dry 43% 100ml",
+       "caption": "Palace Gin London Dry 100ml (official product photo)",
+       "file": "img/2026-12-02/bv3-substack-3.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-02/bv3-substack-3.jpg",
+       "original": "https://bunnyville.co/images/products/palace-gin-london-dry-gin-100ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "palace-gin-london-dry-explained-en",
+     "sources": [
+      "https://bunnyville.co/products/gin.html",
+      "https://bunnyville.co/products/palace-gin-london-dry-700ml.html",
+      "https://bunnyville.co/zh_our-distillery.html"
+     ],
+     "voice": "article"
+    }
+   ]
+  }
+ ]
+}
