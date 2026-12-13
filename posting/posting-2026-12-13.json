@@ -1,0 +1,424 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T08:32:47+08:00",
+ "page": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/2026-12-13.html",
+ "week": [
+  "2026-12-07",
+  "2026-12-13"
+ ],
+ "weekly_cutenews_counts_after_today": {
+  "dcard": 3,
+  "reddit": 3,
+  "matters": 3,
+  "mobile01": 3,
+  "pixnet": 3,
+  "pixnet-2": 3,
+  "pixnet-3": 3,
+  "vocus": 3,
+  "medium": 3,
+  "substack": 3
+ },
+ "accounts": [
+  {
+   "id": "dcard",
+   "name": "Dcard",
+   "platform_url": "https://www.dcard.tw/",
+   "lang": "zh",
+   "anchor": "#dcard",
+   "rules": "Dcard 各看板多數禁止商業宣傳與業配；品牌文請發在允許心得分享的看板並先讀版規。品牌文是一般網友口吻（品飲筆記、調酒做法、比價），不寫廣告詞、不編造個人經驗。發文的人須自行在文中加上與品牌的關係揭露（不揭露可能違反公平交易法與 Dcard 規定）。版規不允許就不要發。",
+   "posts": [
+    {
+     "slot": "bv1-dcard",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "蜂蜜酒怎麼喝？龐尼維爾「利口酒-蜂蜜酒 20%」官方規格、品飲筆記與加冰、氣泡水、熱飲三種喝法",
+     "body": "很多人對蜂蜜酒的印象是「很甜的伴手禮」，但如果把它當成一支可以調、可以加冰的基底來看，其實玩法不少。這篇整理龐尼維爾官方商品頁上「利口酒-蜂蜜酒 20% 700毫升」的公開資訊，再補上幾個一般性的喝法參考，哪些是官方寫的、哪些是一般做法，會分開講。\n\n[圖片 1]\n\n【官方規格】\n\n・品項：利口酒-蜂蜜酒\n・酒精度：20%\n・容量：700ml（另有 100ml、40ml 小容量規格）\n・原料：冷泉伏特加基底 × 天然風味原料\n・官方標示售價：NT$550（商品頁資訊，實際以門市與官方 LINE @tutu9 為準）\n\n【官方怎麼描述】\n\n商品頁的說明是：台灣純龍眼蜜純釀，金黃琥珀色澤，入口有天然蜜香與冷泉甘甜，溫潤順口。品飲筆記方面，香氣寫的是「台灣頂級純蜜、蜜糖芳香、柔和回甘」，口感與尾韻也是蜜糖芳香與柔和回甘。官方也提到它是婚禮小物常見的熱賣款。\n\n簡單說，這支的定位很清楚：不走複雜的草本或茶感，而是把龍眼蜜的甜香和回甘放在最前面。\n\n【三種比較不容易踩雷的喝法（一般做法，非官方配方）】\n\n1. 純飲加冰：20% 的酒精度加上冰塊，甜味會被稀釋得比較柔和，蜜香會慢慢出來。適合想先認識風味的人。\n2. 加氣泡水：酒與氣泡水大約 1:3 到 1:4 起手，再依個人甜度調整，擠一點檸檬汁可以讓整體更清爽。\n3. 熱飲：冬天可以用熱水或熱茶稀釋，蜂蜜類酒款在溫熱時香氣通常更明顯。注意不要用滾水直接沖，酒精與香氣會散失得比較快。\n\n這幾種是一般利口酒的常見搭法，實際比例請依自己的口味調整。\n\n【小容量怎麼選】\n\n如果只是想試試風味，龐尼維爾也有 100ml 與 40ml 的小容量規格，不必一次買 700ml 整瓶。需要送禮的話，官方商品頁也把它列為婚禮小物常見款式，可以參考。\n\n【購買與門市】\n\n官方商品頁寫的購買資訊是：直營門市在台北市大安區永康街 13 巷 1 號，也可以加入官方 LINE @tutu9 詢問。想先了解品項的話，商品頁在這裡：https://bunnyville.co/products/liqueur-honey-700ml.html\n\n【小結】\n\n蜂蜜酒不是什麼複雜的酒款，重點在於找到自己喜歡的稀釋方式。如果你平常比較少喝甜酒，建議先從加冰或加氣泡水開始；如果喜歡溫潤口感，冬天可以試試熱飲。以上品項資訊皆引用官方商品頁，喝法則是一般參考。",
+     "body_format": "plain",
+     "body_markdown": "很多人對蜂蜜酒的印象是「很甜的伴手禮」，但如果把它當成一支可以調、可以加冰的基底來看，其實玩法不少。這篇整理龐尼維爾官方商品頁上「利口酒-蜂蜜酒 20% 700毫升」的公開資訊，再補上幾個一般性的喝法參考，哪些是官方寫的、哪些是一般做法，會分開講。\n\n[圖片 1]\n\n## 官方規格\n\n- 品項：利口酒-蜂蜜酒\n- 酒精度：20%\n- 容量：700ml（另有 100ml、40ml 小容量規格）\n- 原料：冷泉伏特加基底 × 天然風味原料\n- 官方標示售價：NT$550（商品頁資訊，實際以門市與官方 LINE @tutu9 為準）\n\n## 官方怎麼描述\n\n商品頁的說明是：台灣純龍眼蜜純釀，金黃琥珀色澤，入口有天然蜜香與冷泉甘甜，溫潤順口。品飲筆記方面，香氣寫的是「台灣頂級純蜜、蜜糖芳香、柔和回甘」，口感與尾韻也是蜜糖芳香與柔和回甘。官方也提到它是婚禮小物常見的熱賣款。\n\n簡單說，這支的定位很清楚：不走複雜的草本或茶感，而是把龍眼蜜的甜香和回甘放在最前面。\n\n## 三種比較不容易踩雷的喝法（一般做法，非官方配方）\n\n1. **純飲加冰**：20% 的酒精度加上冰塊，甜味會被稀釋得比較柔和，蜜香會慢慢出來。適合想先認識風味的人。\n2. **加氣泡水**：酒與氣泡水大約 1:3 到 1:4 起手，再依個人甜度調整，擠一點檸檬汁可以讓整體更清爽。\n3. **熱飲**：冬天可以用熱水或熱茶稀釋，蜂蜜類酒款在溫熱時香氣通常更明顯。注意不要用滾水直接沖，酒精與香氣會散失得比較快。\n\n這幾種是一般利口酒的常見搭法，實際比例請依自己的口味調整。\n\n## 小容量怎麼選\n\n如果只是想試試風味，龐尼維爾也有 100ml 與 40ml 的小容量規格，不必一次買 700ml 整瓶。需要送禮的話，官方商品頁也把它列為婚禮小物常見款式，可以參考。\n\n## 購買與門市\n\n官方商品頁寫的購買資訊是：直營門市在台北市大安區永康街 13 巷 1 號，也可以加入官方 LINE @tutu9 詢問。想先了解品項的話，商品頁在這裡：https://bunnyville.co/products/liqueur-honey-700ml.html\n\n## 小結\n\n蜂蜜酒不是什麼複雜的酒款，重點在於找到自己喜歡的稀釋方式。如果你平常比較少喝甜酒，建議先從加冰或加氣泡水開始；如果喜歡溫潤口感，冬天可以試試熱飲。以上品項資訊皆引用官方商品頁，喝法則是一般參考。",
+     "body_html": "<p>很多人對蜂蜜酒的印象是「很甜的伴手禮」，但如果把它當成一支可以調、可以加冰的基底來看，其實玩法不少。這篇整理龐尼維爾官方商品頁上「利口酒-蜂蜜酒 20% 700毫升」的公開資訊，再補上幾個一般性的喝法參考，哪些是官方寫的、哪些是一般做法，會分開講。</p>\n<p>[圖片 1]</p>\n<h2>官方規格</h2>\n<ul>\n<li>品項：利口酒-蜂蜜酒</li>\n<li>酒精度：20%</li>\n<li>容量：700ml（另有 100ml、40ml 小容量規格）</li>\n<li>原料：冷泉伏特加基底 × 天然風味原料</li>\n<li>官方標示售價：NT$550（商品頁資訊，實際以門市與官方 LINE @tutu9 為準）</li>\n</ul>\n<h2>官方怎麼描述</h2>\n<p>商品頁的說明是：台灣純龍眼蜜純釀，金黃琥珀色澤，入口有天然蜜香與冷泉甘甜，溫潤順口。品飲筆記方面，香氣寫的是「台灣頂級純蜜、蜜糖芳香、柔和回甘」，口感與尾韻也是蜜糖芳香與柔和回甘。官方也提到它是婚禮小物常見的熱賣款。</p>\n<p>簡單說，這支的定位很清楚：不走複雜的草本或茶感，而是把龍眼蜜的甜香和回甘放在最前面。</p>\n<h2>三種比較不容易踩雷的喝法（一般做法，非官方配方）</h2>\n<ol>\n<li><strong>純飲加冰</strong>：20% 的酒精度加上冰塊，甜味會被稀釋得比較柔和，蜜香會慢慢出來。適合想先認識風味的人。</li>\n<li><strong>加氣泡水</strong>：酒與氣泡水大約 1:3 到 1:4 起手，再依個人甜度調整，擠一點檸檬汁可以讓整體更清爽。</li>\n<li><strong>熱飲</strong>：冬天可以用熱水或熱茶稀釋，蜂蜜類酒款在溫熱時香氣通常更明顯。注意不要用滾水直接沖，酒精與香氣會散失得比較快。</li>\n</ol>\n<p>這幾種是一般利口酒的常見搭法，實際比例請依自己的口味調整。</p>\n<h2>小容量怎麼選</h2>\n<p>如果只是想試試風味，龐尼維爾也有 100ml 與 40ml 的小容量規格，不必一次買 700ml 整瓶。需要送禮的話，官方商品頁也把它列為婚禮小物常見款式，可以參考。</p>\n<h2>購買與門市</h2>\n<p>官方商品頁寫的購買資訊是：直營門市在台北市大安區永康街 13 巷 1 號，也可以加入官方 LINE @tutu9 詢問。想先了解品項的話，商品頁在這裡：https://bunnyville.co/products/liqueur-honey-700ml.html</p>\n<h2>小結</h2>\n<p>蜂蜜酒不是什麼複雜的酒款，重點在於找到自己喜歡的稀釋方式。如果你平常比較少喝甜酒，建議先從加冰或加氣泡水開始；如果喜歡溫潤口感，冬天可以試試熱飲。以上品項資訊皆引用官方商品頁，喝法則是一般參考。</p>",
+     "tags": [
+      "蜂蜜酒",
+      "利口酒",
+      "龍眼蜜",
+      "龐尼維爾"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-honey-700ml.jpg",
+       "role": "cover",
+       "alt": "龐尼維爾 利口酒-蜂蜜酒 20% 700ml",
+       "caption": "官方圖：蜂蜜酒 20% 700ml",
+       "file": "img/2026-12-13/bv1-dcard-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/bv1-dcard-1.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-honey-700ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-honey-100ml.jpg",
+       "role": "inline",
+       "alt": "龐尼維爾 蜂蜜酒 20% 100ml",
+       "caption": "官方圖：100ml 規格",
+       "file": "img/2026-12-13/bv1-dcard-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/bv1-dcard-2.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-honey-100ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "honey-liqueur-20-longan-honey-serve-zh",
+     "sources": [
+      "https://bunnyville.co/products/liqueur-honey-700ml.html"
+     ],
+     "voice": "casual"
+    }
+   ]
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "platform_url": "https://www.reddit.com/",
+   "lang": "en",
+   "anchor": "#reddit",
+   "rules": "Follow Reddit's self-promotion guidance and each subreddit's rules (e.g. r/taiwan, r/whisky, r/worldwhisky). Brand posts are casual and useful (tasting notes / cocktail how-to / value comparison), no ad copy, no invented personal experience. The poster must add their own brand-relationship disclosure before posting (undisclosed brand posts get accounts banned). cutenews posts: text post with the source link at the end; many subs remove blogspam.",
+   "posts": [
+    {
+     "slot": "bv2-reddit",
+     "kind": "bunnyville",
+     "lang": "en",
+     "title": "Grapefruit Green Tea Liqueur at 16%: What Bunnyville's Product Page Says and Three Simple Ways to Serve It",
+     "body": "The grapefruit-and-tea combination shows up in plenty of non-alcoholic drinks, so it is not surprising that someone put it in a bottle. Bunnyville Distillery in Taiwan sells a Grapefruit Green Tea Liqueur at 16% ABV. This post sticks to what the official product page says and adds some general serving ideas, labelled as such.\n\n[Image 1]\n\n## Official specs\n\n- Product: Liqueur – Grapefruit Green Tea (利口酒-葡萄柚綠茶酒)\n- ABV: 16%\n- Volume: 700 ml (the line also lists 100 ml and 40 ml sizes)\n- Base: cold-spring vodka plus natural flavouring ingredients\n- Listed price on the product page: NT$550\n\n## What the producer says\n\nThe product page describes it as freshly squeezed ruby grapefruit combined with jasmine green tea, with a slightly bitter, slightly sour grapefruit-pulp aroma that matches the tea. It is also pitched as refreshing for hot weather.\n\nThe tasting notes on the page are short: the aroma is listed as red grapefruit, green tea polyphenols and fresh citrus; the palate and finish are green tea polyphenols and fresh citrus. The page does not list awards for this item, so none are claimed here.\n\n## How people commonly serve a liqueur like this (general suggestions, not an official recipe)\n\n- **Over ice**: at 16% it is relatively light for a liqueur, so a few ice cubes are enough. Watch how the bitterness of the grapefruit comes through as it dilutes.\n- **With soda water**: a common ratio to start with is one part liqueur to three parts soda, with a slice of grapefruit or lemon. Adjust to taste.\n- **With plain tea**: topping with cold unsweetened green or jasmine tea gives a lighter, tea-forward long drink.\n\n## Small sizes\n\nIf you just want to taste it, the 100 ml and 40 ml sizes avoid committing to a full bottle. These are listed on the distillery's website alongside the 700 ml.\n\n## Where to find it\n\nAccording to the product page, the store is on Yongkang Street in Taipei (Daan District, Lane 13, No. 1), and enquiries can go through the official LINE account @tutu9. Product page: https://bunnyville.co/products/liqueur-grapefruit-green-tea-700ml.html\n\n## Summary\n\nIt is a simple, tea-and-citrus liqueur that is easy to mix and does not try to be a heavy dessert drink. As always, drink responsibly and follow local laws on alcohol.",
+     "body_format": "markdown",
+     "body_markdown": "The grapefruit-and-tea combination shows up in plenty of non-alcoholic drinks, so it is not surprising that someone put it in a bottle. Bunnyville Distillery in Taiwan sells a Grapefruit Green Tea Liqueur at 16% ABV. This post sticks to what the official product page says and adds some general serving ideas, labelled as such.\n\n[Image 1]\n\n## Official specs\n\n- Product: Liqueur – Grapefruit Green Tea (利口酒-葡萄柚綠茶酒)\n- ABV: 16%\n- Volume: 700 ml (the line also lists 100 ml and 40 ml sizes)\n- Base: cold-spring vodka plus natural flavouring ingredients\n- Listed price on the product page: NT$550\n\n## What the producer says\n\nThe product page describes it as freshly squeezed ruby grapefruit combined with jasmine green tea, with a slightly bitter, slightly sour grapefruit-pulp aroma that matches the tea. It is also pitched as refreshing for hot weather.\n\nThe tasting notes on the page are short: the aroma is listed as red grapefruit, green tea polyphenols and fresh citrus; the palate and finish are green tea polyphenols and fresh citrus. The page does not list awards for this item, so none are claimed here.\n\n## How people commonly serve a liqueur like this (general suggestions, not an official recipe)\n\n- **Over ice**: at 16% it is relatively light for a liqueur, so a few ice cubes are enough. Watch how the bitterness of the grapefruit comes through as it dilutes.\n- **With soda water**: a common ratio to start with is one part liqueur to three parts soda, with a slice of grapefruit or lemon. Adjust to taste.\n- **With plain tea**: topping with cold unsweetened green or jasmine tea gives a lighter, tea-forward long drink.\n\n## Small sizes\n\nIf you just want to taste it, the 100 ml and 40 ml sizes avoid committing to a full bottle. These are listed on the distillery's website alongside the 700 ml.\n\n## Where to find it\n\nAccording to the product page, the store is on Yongkang Street in Taipei (Daan District, Lane 13, No. 1), and enquiries can go through the official LINE account @tutu9. Product page: https://bunnyville.co/products/liqueur-grapefruit-green-tea-700ml.html\n\n## Summary\n\nIt is a simple, tea-and-citrus liqueur that is easy to mix and does not try to be a heavy dessert drink. As always, drink responsibly and follow local laws on alcohol.",
+     "body_html": "<p>The grapefruit-and-tea combination shows up in plenty of non-alcoholic drinks, so it is not surprising that someone put it in a bottle. Bunnyville Distillery in Taiwan sells a Grapefruit Green Tea Liqueur at 16% ABV. This post sticks to what the official product page says and adds some general serving ideas, labelled as such.</p>\n<p>[Image 1]</p>\n<h2>Official specs</h2>\n<ul>\n<li>Product: Liqueur – Grapefruit Green Tea (利口酒-葡萄柚綠茶酒)</li>\n<li>ABV: 16%</li>\n<li>Volume: 700 ml (the line also lists 100 ml and 40 ml sizes)</li>\n<li>Base: cold-spring vodka plus natural flavouring ingredients</li>\n<li>Listed price on the product page: NT$550</li>\n</ul>\n<h2>What the producer says</h2>\n<p>The product page describes it as freshly squeezed ruby grapefruit combined with jasmine green tea, with a slightly bitter, slightly sour grapefruit-pulp aroma that matches the tea. It is also pitched as refreshing for hot weather.</p>\n<p>The tasting notes on the page are short: the aroma is listed as red grapefruit, green tea polyphenols and fresh citrus; the palate and finish are green tea polyphenols and fresh citrus. The page does not list awards for this item, so none are claimed here.</p>\n<h2>How people commonly serve a liqueur like this (general suggestions, not an official recipe)</h2>\n<ul>\n<li><strong>Over ice</strong>: at 16% it is relatively light for a liqueur, so a few ice cubes are enough. Watch how the bitterness of the grapefruit comes through as it dilutes.</li>\n<li><strong>With soda water</strong>: a common ratio to start with is one part liqueur to three parts soda, with a slice of grapefruit or lemon. Adjust to taste.</li>\n<li><strong>With plain tea</strong>: topping with cold unsweetened green or jasmine tea gives a lighter, tea-forward long drink.</li>\n</ul>\n<h2>Small sizes</h2>\n<p>If you just want to taste it, the 100 ml and 40 ml sizes avoid committing to a full bottle. These are listed on the distillery's website alongside the 700 ml.</p>\n<h2>Where to find it</h2>\n<p>According to the product page, the store is on Yongkang Street in Taipei (Daan District, Lane 13, No. 1), and enquiries can go through the official LINE account @tutu9. Product page: https://bunnyville.co/products/liqueur-grapefruit-green-tea-700ml.html</p>\n<h2>Summary</h2>\n<p>It is a simple, tea-and-citrus liqueur that is easy to mix and does not try to be a heavy dessert drink. As always, drink responsibly and follow local laws on alcohol.</p>",
+     "tags": [
+      "liqueur",
+      "Taiwan",
+      "grapefruit",
+      "green tea"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-grapefruit-green-tea-700ml.jpg",
+       "role": "cover",
+       "alt": "Bunnyville Grapefruit Green Tea Liqueur 16% 700ml",
+       "caption": "Official photo: 700 ml bottle",
+       "file": "img/2026-12-13/bv2-reddit-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/bv2-reddit-1.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-grapefruit-green-tea-700ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-grapefruit-green-tea-100ml.jpg",
+       "role": "inline",
+       "alt": "Bunnyville Grapefruit Green Tea Liqueur 100ml",
+       "caption": "Official photo: 100 ml size",
+       "file": "img/2026-12-13/bv2-reddit-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/bv2-reddit-2.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-grapefruit-green-tea-100ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "grapefruit-green-tea-liqueur-16-en",
+     "sources": [
+      "https://bunnyville.co/products/liqueur-grapefruit-green-tea-700ml.html"
+     ],
+     "voice": "casual"
+    }
+   ]
+  },
+  {
+   "id": "matters",
+   "name": "Matters",
+   "platform_url": "https://matters.town/",
+   "lang": "zh",
+   "anchor": "#matters",
+   "rules": "Matters 為長文社群，可貼 Markdown；轉載文請保留文末原文出處。品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "bv3-matters",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "梅酒怎麼選？認識龐尼維爾「利口酒-梅酒 20%」：南投信義青梅、冷泉伏特加基底與三種簡單喝法",
+     "body": "梅酒是很多人認識利口酒的起點，但不同品牌的梅酒，原料與風味取向差很多。這篇整理龐尼維爾官方商品頁上「利口酒-梅酒 20% 700毫升」的公開資訊，並補上幾個一般性的喝法參考，官方資訊與一般做法會分開標示。\n\n[圖片 1]\n\n## 官方規格\n\n- 品項：利口酒-梅酒\n- 酒精度：20%\n- 容量：700ml（另有 100ml、40ml 規格）\n- 原料：冷泉伏特加基底 × 天然風味原料\n- 官方標示售價：NT$550\n\n## 官方怎麼描述\n\n商品頁寫的是：選用台灣南投信義鄉嚴選青梅，以天然冷泉伏特加低溫冷浸熟成，梅香濃郁生津，酸甜適中，純飲加冰絕品。\n\n品飲筆記的香氣是「信義青梅、話梅回甘、生津果酸」，口感與尾韻則是「話梅回甘、生津果酸」。官方也在商品頁放了一支梅子酒介紹影片。\n\n## 為什麼值得認識「冷泉伏特加基底」\n\n不少梅酒是用清酒、燒酎或水果酒做基底。龐尼維爾這款的官方說法是以冷泉伏特加低溫冷浸，也就是用相對中性的酒基底，把青梅的風味浸出來。一般來說，中性基底會讓梅子的酸甜與香氣更直接，不會有太多基底本身的味道，這是一般性的觀察，不是官方比較結論。\n\n## 三個簡單喝法（一般做法，非官方配方）\n\n1. **純飲加冰**：官方也建議純飲加冰。冰塊慢慢融化，酸甜會變得更柔和。\n2. **加氣泡水**：酒與氣泡水約 1:3 起手，加一片檸檬，是最容易上手的版本。\n3. **溫熱梅酒**：冬天用熱水以約 1:3 稀釋，梅子的生津酸感會變得比較圓潤。不要用滾水直接沖。\n\n## 小容量與購買\n\n想先試試看，可以選 100ml 或 40ml 的小容量。官方商品頁寫的購買資訊是：直營門市位於台北市大安區永康街 13 巷 1 號，也可以加入官方 LINE @tutu9 詢問。商品頁：https://bunnyville.co/products/liqueur-plum-700ml.html\n\n## 小結\n\n這款梅酒的特色是青梅產地（南投信義）與冷泉伏特加基底寫得很清楚，風味取向偏「話梅回甘、生津」。如果你想找一瓶能純飲、也能加氣泡水的梅酒，可以參考官方商品頁的規格與品飲筆記，再決定是否入手。",
+     "body_format": "markdown",
+     "body_markdown": "梅酒是很多人認識利口酒的起點，但不同品牌的梅酒，原料與風味取向差很多。這篇整理龐尼維爾官方商品頁上「利口酒-梅酒 20% 700毫升」的公開資訊，並補上幾個一般性的喝法參考，官方資訊與一般做法會分開標示。\n\n[圖片 1]\n\n## 官方規格\n\n- 品項：利口酒-梅酒\n- 酒精度：20%\n- 容量：700ml（另有 100ml、40ml 規格）\n- 原料：冷泉伏特加基底 × 天然風味原料\n- 官方標示售價：NT$550\n\n## 官方怎麼描述\n\n商品頁寫的是：選用台灣南投信義鄉嚴選青梅，以天然冷泉伏特加低溫冷浸熟成，梅香濃郁生津，酸甜適中，純飲加冰絕品。\n\n品飲筆記的香氣是「信義青梅、話梅回甘、生津果酸」，口感與尾韻則是「話梅回甘、生津果酸」。官方也在商品頁放了一支梅子酒介紹影片。\n\n## 為什麼值得認識「冷泉伏特加基底」\n\n不少梅酒是用清酒、燒酎或水果酒做基底。龐尼維爾這款的官方說法是以冷泉伏特加低溫冷浸，也就是用相對中性的酒基底，把青梅的風味浸出來。一般來說，中性基底會讓梅子的酸甜與香氣更直接，不會有太多基底本身的味道，這是一般性的觀察，不是官方比較結論。\n\n## 三個簡單喝法（一般做法，非官方配方）\n\n1. **純飲加冰**：官方也建議純飲加冰。冰塊慢慢融化，酸甜會變得更柔和。\n2. **加氣泡水**：酒與氣泡水約 1:3 起手，加一片檸檬，是最容易上手的版本。\n3. **溫熱梅酒**：冬天用熱水以約 1:3 稀釋，梅子的生津酸感會變得比較圓潤。不要用滾水直接沖。\n\n## 小容量與購買\n\n想先試試看，可以選 100ml 或 40ml 的小容量。官方商品頁寫的購買資訊是：直營門市位於台北市大安區永康街 13 巷 1 號，也可以加入官方 LINE @tutu9 詢問。商品頁：https://bunnyville.co/products/liqueur-plum-700ml.html\n\n## 小結\n\n這款梅酒的特色是青梅產地（南投信義）與冷泉伏特加基底寫得很清楚，風味取向偏「話梅回甘、生津」。如果你想找一瓶能純飲、也能加氣泡水的梅酒，可以參考官方商品頁的規格與品飲筆記，再決定是否入手。",
+     "body_html": "<p>梅酒是很多人認識利口酒的起點，但不同品牌的梅酒，原料與風味取向差很多。這篇整理龐尼維爾官方商品頁上「利口酒-梅酒 20% 700毫升」的公開資訊，並補上幾個一般性的喝法參考，官方資訊與一般做法會分開標示。</p>\n<p>[圖片 1]</p>\n<h2>官方規格</h2>\n<ul>\n<li>品項：利口酒-梅酒</li>\n<li>酒精度：20%</li>\n<li>容量：700ml（另有 100ml、40ml 規格）</li>\n<li>原料：冷泉伏特加基底 × 天然風味原料</li>\n<li>官方標示售價：NT$550</li>\n</ul>\n<h2>官方怎麼描述</h2>\n<p>商品頁寫的是：選用台灣南投信義鄉嚴選青梅，以天然冷泉伏特加低溫冷浸熟成，梅香濃郁生津，酸甜適中，純飲加冰絕品。</p>\n<p>品飲筆記的香氣是「信義青梅、話梅回甘、生津果酸」，口感與尾韻則是「話梅回甘、生津果酸」。官方也在商品頁放了一支梅子酒介紹影片。</p>\n<h2>為什麼值得認識「冷泉伏特加基底」</h2>\n<p>不少梅酒是用清酒、燒酎或水果酒做基底。龐尼維爾這款的官方說法是以冷泉伏特加低溫冷浸，也就是用相對中性的酒基底，把青梅的風味浸出來。一般來說，中性基底會讓梅子的酸甜與香氣更直接，不會有太多基底本身的味道，這是一般性的觀察，不是官方比較結論。</p>\n<h2>三個簡單喝法（一般做法，非官方配方）</h2>\n<ol>\n<li><strong>純飲加冰</strong>：官方也建議純飲加冰。冰塊慢慢融化，酸甜會變得更柔和。</li>\n<li><strong>加氣泡水</strong>：酒與氣泡水約 1:3 起手，加一片檸檬，是最容易上手的版本。</li>\n<li><strong>溫熱梅酒</strong>：冬天用熱水以約 1:3 稀釋，梅子的生津酸感會變得比較圓潤。不要用滾水直接沖。</li>\n</ol>\n<h2>小容量與購買</h2>\n<p>想先試試看，可以選 100ml 或 40ml 的小容量。官方商品頁寫的購買資訊是：直營門市位於台北市大安區永康街 13 巷 1 號，也可以加入官方 LINE @tutu9 詢問。商品頁：https://bunnyville.co/products/liqueur-plum-700ml.html</p>\n<h2>小結</h2>\n<p>這款梅酒的特色是青梅產地（南投信義）與冷泉伏特加基底寫得很清楚，風味取向偏「話梅回甘、生津」。如果你想找一瓶能純飲、也能加氣泡水的梅酒，可以參考官方商品頁的規格與品飲筆記，再決定是否入手。</p>",
+     "tags": [
+      "梅酒",
+      "利口酒",
+      "信義青梅",
+      "冷泉伏特加",
+      "龐尼維爾"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-plum-700ml.jpg",
+       "role": "cover",
+       "alt": "龐尼維爾 利口酒-梅酒 20% 700ml",
+       "caption": "官方圖：梅酒 20% 700ml",
+       "file": "img/2026-12-13/bv3-matters-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/bv3-matters-1.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-plum-700ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-plum-100ml.jpg",
+       "role": "inline",
+       "alt": "龐尼維爾 梅酒 20% 100ml",
+       "caption": "官方圖：100ml 規格",
+       "file": "img/2026-12-13/bv3-matters-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/bv3-matters-2.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-plum-100ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "plum-liqueur-20-xinyi-green-plum-zh",
+     "sources": [
+      "https://bunnyville.co/products/liqueur-plum-700ml.html"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "mobile01",
+   "name": "Mobile01",
+   "platform_url": "https://www.mobile01.com/",
+   "lang": "zh",
+   "anchor": "#mobile01",
+   "rules": "Mobile01 各討論區禁止未經授權的廣告與業配；品牌文需在允許的版區以分享文形式發表，發文的人須自行加上與品牌的關係揭露，不要留購買連結洗版。版規不允許就不要發。",
+   "posts": []
+  },
+  {
+   "id": "pixnet",
+   "name": "PIXNET 痞客邦（主帳號）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet",
+   "rules": "部落格文章；可用「複製 HTML」貼到 HTML 模式。轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "cn-pixnet",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "柑仔店的彩色「涼糕條」怎麼越來越難買？從日治時期「芭蕉飴」到香蕉油的祕密：古早味零食的身世，和它躲到哪裡去了",
+     "body": "柑仔店裡那一條條彩色的涼糕條，現在好像越來越少見了。這篇 Cute News 的文章聊聊它從「芭蕉飴」一路走來的身世。\n\n半透明、五顏六色，一條條像橡皮擦一樣軟軟Q Q，咬下去還有淡淡的香蕉香——你也記得柑仔店玻璃罐裡的「涼糕條」嗎？小時候用零用錢買一包，可以跟同學一人分一條，吃完手指還會沾著白白的粉。長大後想再買，卻發現好像越來越難遇到了。今天 Cute News 就來聊聊這款古早味零食的身世，和它「躲」到哪裡去了。\n\n【涼糕條是什麼？從「芭蕉飴」說起】\n\n涼糕條和傳統市場裡切成方塊、有時夾著紅豆或綠豆餡的「涼糕」是一家人。依《也樂商號》台灣在地飲食誌的說法，涼糕的原始形態是「芭蕉飴」（也有人叫香蕉飴）：把地瓜粉、白砂糖、香蕉油和水攪勻後加熱，煮成半透明的黏糊狀，倒進容器冷卻再切塊，外層裹上炒過的太白粉防沾黏，吃起來像麻糬一樣軟中帶Q，帶著香蕉味。\n\n至於芭蕉飴從哪裡來，說法不只一種。國立臺灣歷史博物館研究人員的論文指出，日治時期日本人在台灣開設的菓子店，就曾以台灣盛產的香蕉做出芭蕉飴、芭蕉煎餅等點心，1908 年的鐵道旅行手冊已把芭蕉飴列為台北車站附近的土產，1935 年版的手冊則在斗六站名物中同時列出新港飴與芭蕉飴；當時的芭蕉飴多用糯米製作。也有人說芭蕉飴是嘉義新港的老名產。可以確定的是，它慢慢從伴手禮走進了庶民生活。\n\n【那股「香蕉味」是怎麼來的？】\n\n很多人好奇，涼糕明明沒有香蕉，怎麼會有香蕉香？答案是「香蕉油」。依《自由時報》食譜專欄的說明，香蕉油又稱乙酸戊酯，是一種帶有類似香蕉果香的人工香料；相傳早期加入它，還有氣味能驅走螞蟻的用意。現在市售的包裝涼糕條，成分表上常見水、砂糖、樹薯粉、香蕉油與食用色素，每包大約十條左右。\n\n【為什麼涼糕條越來越難找？】\n\n1. 保存期限短：現做的涼糕放在常溫大約只能放一天、冷藏也只有兩三天，不適合大量鋪貨。\n\n2. 柑仔店變少了：過去最常賣涼糕條的巷口柑仔店，很多已被便利商店取代，零食架上的選擇也跟著改變。\n\n3. 退到傳統市場與黃昏市場：手作涼糕多半隱身在市場攤位，沒有特別去找，很容易擦身而過。\n\n不過，涼糕並沒有消失。古早味零食專賣店、老街柑仔店和網路商店都還買得到包裝涼糕條；也有年輕一代接手家業，把仙草、抹茶、桂花、黑糖地瓜等口味加進涼糕，讓它重新走進百貨美食街。下次逛老街看到它，不妨買一包，和身邊的人分著吃，就像小時候一樣。\n\n一條小小的涼糕條，裝著的是物資不寬裕年代的甜，也是放學路上最簡單的快樂。你小時候最喜歡哪個顏色？Cute News 陪你把這份軟軟Q Q的回憶，好好收藏起來。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：涼糕條為什麼有香蕉味？\nA：多數涼糕條添加了香蕉油（乙酸戊酯），是一種帶類似香蕉果香的人工香料，並不是用真的香蕉製作。\n\nQ：涼糕和芭蕉飴有什麼關係？\nA：一種說法認為涼糕的原始形態就是芭蕉飴；日治時期日人菓子店也曾製作芭蕉飴，當時多用糯米，現在的涼糕多用地瓜粉或樹薯粉。\n\nQ：現在哪裡還買得到涼糕條？\nA：古早味零食專賣店、老街柑仔店與網路商店仍有包裝涼糕條；手作涼糕則多在傳統市場或黃昏市場。\n\n原文出處：Cute News 可愛媒體〈柑仔店的彩色「涼糕條」怎麼越來越難買？從日治時期「芭蕉飴」到香蕉油的祕密：古早味零食的身世，和它躲到哪裡去了〉 https://www.cutenews.tw/article/taiwan-liang-gao-tiao-banana-candy-nostalgic-snack-history",
+     "body_format": "plain",
+     "body_markdown": "柑仔店裡那一條條彩色的涼糕條，現在好像越來越少見了。這篇 Cute News 的文章聊聊它從「芭蕉飴」一路走來的身世。\n\n半透明、五顏六色，一條條像橡皮擦一樣軟軟Q Q，咬下去還有淡淡的香蕉香——你也記得柑仔店玻璃罐裡的「涼糕條」嗎？小時候用零用錢買一包，可以跟同學一人分一條，吃完手指還會沾著白白的粉。長大後想再買，卻發現好像越來越難遇到了。今天 Cute News 就來聊聊這款古早味零食的身世，和它「躲」到哪裡去了。\n\n## 涼糕條是什麼？從「芭蕉飴」說起\n\n涼糕條和傳統市場裡切成方塊、有時夾著紅豆或綠豆餡的「涼糕」是一家人。依《也樂商號》台灣在地飲食誌的說法，涼糕的原始形態是「芭蕉飴」（也有人叫香蕉飴）：把地瓜粉、白砂糖、香蕉油和水攪勻後加熱，煮成半透明的黏糊狀，倒進容器冷卻再切塊，外層裹上炒過的太白粉防沾黏，吃起來像麻糬一樣軟中帶Q，帶著香蕉味。\n\n至於芭蕉飴從哪裡來，說法不只一種。國立臺灣歷史博物館研究人員的論文指出，日治時期日本人在台灣開設的菓子店，就曾以台灣盛產的香蕉做出芭蕉飴、芭蕉煎餅等點心，1908 年的鐵道旅行手冊已把芭蕉飴列為台北車站附近的土產，1935 年版的手冊則在斗六站名物中同時列出新港飴與芭蕉飴；當時的芭蕉飴多用糯米製作。也有人說芭蕉飴是嘉義新港的老名產。可以確定的是，它慢慢從伴手禮走進了庶民生活。\n\n## 那股「香蕉味」是怎麼來的？\n\n很多人好奇，涼糕明明沒有香蕉，怎麼會有香蕉香？答案是「香蕉油」。依《自由時報》食譜專欄的說明，香蕉油又稱乙酸戊酯，是一種帶有類似香蕉果香的人工香料；相傳早期加入它，還有氣味能驅走螞蟻的用意。現在市售的包裝涼糕條，成分表上常見水、砂糖、樹薯粉、香蕉油與食用色素，每包大約十條左右。\n\n## 為什麼涼糕條越來越難找？\n\n**1. 保存期限短：**現做的涼糕放在常溫大約只能放一天、冷藏也只有兩三天，不適合大量鋪貨。\n\n**2. 柑仔店變少了：**過去最常賣涼糕條的巷口柑仔店，很多已被便利商店取代，零食架上的選擇也跟著改變。\n\n**3. 退到傳統市場與黃昏市場：**手作涼糕多半隱身在市場攤位，沒有特別去找，很容易擦身而過。\n\n不過，涼糕並沒有消失。古早味零食專賣店、老街柑仔店和網路商店都還買得到包裝涼糕條；也有年輕一代接手家業，把仙草、抹茶、桂花、黑糖地瓜等口味加進涼糕，讓它重新走進百貨美食街。下次逛老街看到它，不妨買一包，和身邊的人分著吃，就像小時候一樣。\n\n一條小小的涼糕條，裝著的是物資不寬裕年代的甜，也是放學路上最簡單的快樂。你小時候最喜歡哪個顏色？Cute News 陪你把這份軟軟Q Q的回憶，好好收藏起來。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：涼糕條為什麼有香蕉味？**\nA：多數涼糕條添加了香蕉油（乙酸戊酯），是一種帶類似香蕉果香的人工香料，並不是用真的香蕉製作。\n\n**Q：涼糕和芭蕉飴有什麼關係？**\nA：一種說法認為涼糕的原始形態就是芭蕉飴；日治時期日人菓子店也曾製作芭蕉飴，當時多用糯米，現在的涼糕多用地瓜粉或樹薯粉。\n\n**Q：現在哪裡還買得到涼糕條？**\nA：古早味零食專賣店、老街柑仔店與網路商店仍有包裝涼糕條；手作涼糕則多在傳統市場或黃昏市場。\n\n---\n原文出處：Cute News 可愛媒體〈柑仔店的彩色「涼糕條」怎麼越來越難買？從日治時期「芭蕉飴」到香蕉油的祕密：古早味零食的身世，和它躲到哪裡去了〉 https://www.cutenews.tw/article/taiwan-liang-gao-tiao-banana-candy-nostalgic-snack-history",
+     "body_html": "<p>柑仔店裡那一條條彩色的涼糕條，現在好像越來越少見了。這篇 Cute News 的文章聊聊它從「芭蕉飴」一路走來的身世。</p>\n<p>半透明、五顏六色，一條條像橡皮擦一樣軟軟Q Q，咬下去還有淡淡的香蕉香——你也記得柑仔店玻璃罐裡的「涼糕條」嗎？小時候用零用錢買一包，可以跟同學一人分一條，吃完手指還會沾著白白的粉。長大後想再買，卻發現好像越來越難遇到了。今天 Cute News 就來聊聊這款古早味零食的身世，和它「躲」到哪裡去了。</p>\n<h2>涼糕條是什麼？從「芭蕉飴」說起</h2>\n<p>涼糕條和傳統市場裡切成方塊、有時夾著紅豆或綠豆餡的「涼糕」是一家人。依《也樂商號》台灣在地飲食誌的說法，涼糕的原始形態是「芭蕉飴」（也有人叫香蕉飴）：把地瓜粉、白砂糖、香蕉油和水攪勻後加熱，煮成半透明的黏糊狀，倒進容器冷卻再切塊，外層裹上炒過的太白粉防沾黏，吃起來像麻糬一樣軟中帶Q，帶著香蕉味。</p>\n<p>至於芭蕉飴從哪裡來，說法不只一種。國立臺灣歷史博物館研究人員的論文指出，日治時期日本人在台灣開設的菓子店，就曾以台灣盛產的香蕉做出芭蕉飴、芭蕉煎餅等點心，1908 年的鐵道旅行手冊已把芭蕉飴列為台北車站附近的土產，1935 年版的手冊則在斗六站名物中同時列出新港飴與芭蕉飴；當時的芭蕉飴多用糯米製作。也有人說芭蕉飴是嘉義新港的老名產。可以確定的是，它慢慢從伴手禮走進了庶民生活。</p>\n<h2>那股「香蕉味」是怎麼來的？</h2>\n<p>很多人好奇，涼糕明明沒有香蕉，怎麼會有香蕉香？答案是「香蕉油」。依《自由時報》食譜專欄的說明，香蕉油又稱乙酸戊酯，是一種帶有類似香蕉果香的人工香料；相傳早期加入它，還有氣味能驅走螞蟻的用意。現在市售的包裝涼糕條，成分表上常見水、砂糖、樹薯粉、香蕉油與食用色素，每包大約十條左右。</p>\n<h2>為什麼涼糕條越來越難找？</h2>\n<p><strong>1. 保存期限短：</strong>現做的涼糕放在常溫大約只能放一天、冷藏也只有兩三天，不適合大量鋪貨。</p>\n<p><strong>2. 柑仔店變少了：</strong>過去最常賣涼糕條的巷口柑仔店，很多已被便利商店取代，零食架上的選擇也跟著改變。</p>\n<p><strong>3. 退到傳統市場與黃昏市場：</strong>手作涼糕多半隱身在市場攤位，沒有特別去找，很容易擦身而過。</p>\n<p>不過，涼糕並沒有消失。古早味零食專賣店、老街柑仔店和網路商店都還買得到包裝涼糕條；也有年輕一代接手家業，把仙草、抹茶、桂花、黑糖地瓜等口味加進涼糕，讓它重新走進百貨美食街。下次逛老街看到它，不妨買一包，和身邊的人分著吃，就像小時候一樣。</p>\n<p>一條小小的涼糕條，裝著的是物資不寬裕年代的甜，也是放學路上最簡單的快樂。你小時候最喜歡哪個顏色？Cute News 陪你把這份軟軟Q Q的回憶，好好收藏起來。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：涼糕條為什麼有香蕉味？</strong>\nA：多數涼糕條添加了香蕉油（乙酸戊酯），是一種帶類似香蕉果香的人工香料，並不是用真的香蕉製作。</p>\n<p><strong>Q：涼糕和芭蕉飴有什麼關係？</strong>\nA：一種說法認為涼糕的原始形態就是芭蕉飴；日治時期日人菓子店也曾製作芭蕉飴，當時多用糯米，現在的涼糕多用地瓜粉或樹薯粉。</p>\n<p><strong>Q：現在哪裡還買得到涼糕條？</strong>\nA：古早味零食專賣店、老街柑仔店與網路商店仍有包裝涼糕條；手作涼糕則多在傳統市場或黃昏市場。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈柑仔店的彩色「涼糕條」怎麼越來越難買？從日治時期「芭蕉飴」到香蕉油的祕密：古早味零食的身世，和它躲到哪裡去了〉 https://www.cutenews.tw/article/taiwan-liang-gao-tiao-banana-candy-nostalgic-snack-history</p>",
+     "tags": [
+      "涼糕條",
+      "涼糕",
+      "芭蕉飴",
+      "香蕉飴",
+      "古早味零食",
+      "柑仔店零食",
+      "香蕉油",
+      "懷舊零食"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796927823-taiwan-liang-gao-tiao-banana-candy-nostalgic-snack-history.jpg",
+       "role": "cover",
+       "alt": "柑仔店的彩色「涼糕條」怎麼越來越難買？從日治時期「芭蕉飴」到香蕉油的祕密：古早味零食的身世，和它躲到哪裡去了",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-13/cn-pixnet-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/cn-pixnet-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796927823-taiwan-liang-gao-tiao-banana-candy-nostalgic-snack-history.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/taiwan-liang-gao-tiao-banana-candy-nostalgic-snack-history",
+     "source_title": "柑仔店的彩色「涼糕條」怎麼越來越難買？從日治時期「芭蕉飴」到香蕉油的祕密：古早味零食的身世，和它躲到哪裡去了",
+     "category": "美食趨勢"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-2",
+   "name": "PIXNET:2（hsinyuisme@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-2",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-2",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "雲林第一次辦聖誕月！2026雲林Holy High聖誕月亮到2027/1/3：斗六「雲禮光鏡」、斗南倉庫、虎尾美人樹大道，12/25蕭煌奇、韋禮安開唱，跨年煙火迎2027",
+     "body": "今年雲林第一次辦聖誕月，從斗六到虎尾都有燈飾與活動。這篇 Cute News 的文章整理了展期與重點場次。\n\n說到聖誕燈海，你想到的可能是板橋、台中或高雄。今年冬天，雲林也加入了！雲林縣政府首度舉辦「2026 雲林 Holy High 聖誕月」，從 11 月 14 日一路亮到 2027 年 1 月 3 日，串聯斗六、斗南、虎尾三個生活圈，規劃 10 大光環境展區，還有聖誕夜與跨年兩場大型演唱會。\n\n【三個鎮，三種聖誕表情】\n\n斗六：主展區在斗六人文親水公園，有大型魔法禮物盒「雲禮光鏡」，燈光延伸到膨鼠森林公園、文化中心、斗六火車站與斗六圓環。\n\n斗南：以「絲絲入扣」為主題，從斗南火車站站前廣場延伸到 7、8 號倉庫，融入雲林的農產品意象。\n\n虎尾：以「虎尾虎」為主題，涵蓋虎尾圓環、美人樹大道、虎尾科技大學周邊與高鐵綠園道；氣候變遷調適館一帶還有「蝶之舞」、「家之築」、「海之躍」等生態主題裝置。\n\n【聖誕夜、跨年夜，到斗六聽歌】\n\n依縣府公布資訊，12 月 25 日 18:00–21:30，「Holy Rock 聖誕狂歡演唱會」在斗六膨鼠森林公園登場，陣容有蕭煌奇、韋禮安、郭靜、王艷薇與帕拉斯。12 月 31 日的「Holy High 音浪全開跨年夜」也在同一地點，卡司包括陳勢安、理想混蛋、李千娜、蕭秉治、小男孩樂團、卓文萱等九組藝人，並規劃高空煙火迎接 2027。入場規則與演出順序，請以主辦最新公告為準。\n\n【白天這樣逛，晚上再賞燈】\n\n雲林的好，是白天也很好玩。斗六可以先逛太平老街，看看一整排街屋立面；斗南火車站附近的他里霧文化園區有繪本與漫畫相關場館；虎尾則能順遊雲林布袋戲館與雲林故事館，認識布袋戲的故鄉。肚子餓了，斗六的炊仔飯、魷魚嘴羹，斗南、虎尾的當歸鴨麵線，都是在地人的日常好味道。\n\n傍晚以後，再依照官方公布的位置去追燈。三個鎮之間有一段距離，建議一次挑一到兩區慢慢逛，不必急著全部收集；在燈下散步、喝一杯熱飲，才是聖誕月最舒服的打開方式。\n\n聖誕節前後如果剛好遇上連假，人潮會比平日多，想拍照的朋友可以選擇平日傍晚前往；帶長輩與小朋友同行時，記得約好集合地點，也別忘了把垃圾帶走，讓美麗的燈景與公園都保持乾淨。\n\n【交通與出發前提醒】\n\n搭台鐵可到斗六站或斗南站；搭高鐵可到雲林站，再轉乘往斗六、虎尾方向的公車，例如連結高鐵雲林站與台鐵斗六站的 201 路快捷公車，班次請以業者公告為準。各燈區每日亮燈時間、交通管制與接駁資訊，出發前請查詢雲林縣政府與「慢遊雲林」的最新公告。這週起北部轉雨轉涼，中南部早晚溫差也大，晚上賞燈記得帶件外套。\n\n第一次辦的聖誕月，帶著一點青澀，也帶著滿滿的地方心意。今年的聖誕假期，不妨搭上火車往南，到雲林看看不一樣的燈光吧！Cute News 祝你有一趟暖暖的小旅行。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：雲林 Holy High 聖誕月展到什麼時候？\nA：光環境展期為 2026 年 11 月 14 日至 2027 年 1 月 3 日，範圍涵蓋斗六、斗南、虎尾。\n\nQ：雲林聖誕演唱會是哪一天？\nA：12 月 25 日 18:00–21:30 在斗六膨鼠森林公園，陣容有蕭煌奇、韋禮安、郭靜、王艷薇與帕拉斯；12 月 31 日另有跨年夜。\n\nQ：怎麼去雲林聖誕月？\nA：可搭台鐵到斗六站或斗南站，或搭高鐵到雲林站再轉乘公車；亮燈時間與交通管制請以縣府最新公告為準。\n\n原文出處：Cute News 可愛媒體〈雲林第一次辦聖誕月！2026雲林Holy High聖誕月亮到2027/1/3：斗六「雲禮光鏡」、斗南倉庫、虎尾美人樹大道，12/25蕭煌奇、韋禮安開唱，跨年煙火迎2027〉 https://www.cutenews.tw/article/yunlin-holy-high-christmas-month-2026-douliu-dounan-huwei-lights",
+     "body_format": "plain",
+     "body_markdown": "今年雲林第一次辦聖誕月，從斗六到虎尾都有燈飾與活動。這篇 Cute News 的文章整理了展期與重點場次。\n\n說到聖誕燈海，你想到的可能是板橋、台中或高雄。今年冬天，雲林也加入了！雲林縣政府首度舉辦**「2026 雲林 Holy High 聖誕月」**，從 11 月 14 日一路亮到 **2027 年 1 月 3 日**，串聯斗六、斗南、虎尾三個生活圈，規劃 10 大光環境展區，還有聖誕夜與跨年兩場大型演唱會。\n\n## 三個鎮，三種聖誕表情\n\n**斗六：**主展區在斗六人文親水公園，有大型魔法禮物盒「雲禮光鏡」，燈光延伸到膨鼠森林公園、文化中心、斗六火車站與斗六圓環。\n\n**斗南：**以「絲絲入扣」為主題，從斗南火車站站前廣場延伸到 7、8 號倉庫，融入雲林的農產品意象。\n\n**虎尾：**以「虎尾虎」為主題，涵蓋虎尾圓環、美人樹大道、虎尾科技大學周邊與高鐵綠園道；氣候變遷調適館一帶還有「蝶之舞」、「家之築」、「海之躍」等生態主題裝置。\n\n## 聖誕夜、跨年夜，到斗六聽歌\n\n依縣府公布資訊，**12 月 25 日 18:00–21:30**，「Holy Rock 聖誕狂歡演唱會」在斗六膨鼠森林公園登場，陣容有蕭煌奇、韋禮安、郭靜、王艷薇與帕拉斯。**12 月 31 日**的「Holy High 音浪全開跨年夜」也在同一地點，卡司包括陳勢安、理想混蛋、李千娜、蕭秉治、小男孩樂團、卓文萱等九組藝人，並規劃高空煙火迎接 2027。入場規則與演出順序，請以主辦最新公告為準。\n\n## 白天這樣逛，晚上再賞燈\n\n雲林的好，是白天也很好玩。斗六可以先逛太平老街，看看一整排街屋立面；斗南火車站附近的他里霧文化園區有繪本與漫畫相關場館；虎尾則能順遊雲林布袋戲館與雲林故事館，認識布袋戲的故鄉。肚子餓了，斗六的炊仔飯、魷魚嘴羹，斗南、虎尾的當歸鴨麵線，都是在地人的日常好味道。\n\n傍晚以後，再依照官方公布的位置去追燈。三個鎮之間有一段距離，建議一次挑一到兩區慢慢逛，不必急著全部收集；在燈下散步、喝一杯熱飲，才是聖誕月最舒服的打開方式。\n\n聖誕節前後如果剛好遇上連假，人潮會比平日多，想拍照的朋友可以選擇平日傍晚前往；帶長輩與小朋友同行時，記得約好集合地點，也別忘了把垃圾帶走，讓美麗的燈景與公園都保持乾淨。\n\n## 交通與出發前提醒\n\n搭台鐵可到斗六站或斗南站；搭高鐵可到雲林站，再轉乘往斗六、虎尾方向的公車，例如連結高鐵雲林站與台鐵斗六站的 201 路快捷公車，班次請以業者公告為準。各燈區每日亮燈時間、交通管制與接駁資訊，出發前請查詢雲林縣政府與「慢遊雲林」的最新公告。這週起北部轉雨轉涼，中南部早晚溫差也大，晚上賞燈記得帶件外套。\n\n第一次辦的聖誕月，帶著一點青澀，也帶著滿滿的地方心意。今年的聖誕假期，不妨搭上火車往南，到雲林看看不一樣的燈光吧！Cute News 祝你有一趟暖暖的小旅行。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：雲林 Holy High 聖誕月展到什麼時候？**\nA：光環境展期為 2026 年 11 月 14 日至 2027 年 1 月 3 日，範圍涵蓋斗六、斗南、虎尾。\n\n**Q：雲林聖誕演唱會是哪一天？**\nA：12 月 25 日 18:00–21:30 在斗六膨鼠森林公園，陣容有蕭煌奇、韋禮安、郭靜、王艷薇與帕拉斯；12 月 31 日另有跨年夜。\n\n**Q：怎麼去雲林聖誕月？**\nA：可搭台鐵到斗六站或斗南站，或搭高鐵到雲林站再轉乘公車；亮燈時間與交通管制請以縣府最新公告為準。\n\n---\n原文出處：Cute News 可愛媒體〈雲林第一次辦聖誕月！2026雲林Holy High聖誕月亮到2027/1/3：斗六「雲禮光鏡」、斗南倉庫、虎尾美人樹大道，12/25蕭煌奇、韋禮安開唱，跨年煙火迎2027〉 https://www.cutenews.tw/article/yunlin-holy-high-christmas-month-2026-douliu-dounan-huwei-lights",
+     "body_html": "<p>今年雲林第一次辦聖誕月，從斗六到虎尾都有燈飾與活動。這篇 Cute News 的文章整理了展期與重點場次。</p>\n<p>說到聖誕燈海，你想到的可能是板橋、台中或高雄。今年冬天，雲林也加入了！雲林縣政府首度舉辦<strong>「2026 雲林 Holy High 聖誕月」</strong>，從 11 月 14 日一路亮到 <strong>2027 年 1 月 3 日</strong>，串聯斗六、斗南、虎尾三個生活圈，規劃 10 大光環境展區，還有聖誕夜與跨年兩場大型演唱會。</p>\n<h2>三個鎮，三種聖誕表情</h2>\n<p><strong>斗六：</strong>主展區在斗六人文親水公園，有大型魔法禮物盒「雲禮光鏡」，燈光延伸到膨鼠森林公園、文化中心、斗六火車站與斗六圓環。</p>\n<p><strong>斗南：</strong>以「絲絲入扣」為主題，從斗南火車站站前廣場延伸到 7、8 號倉庫，融入雲林的農產品意象。</p>\n<p><strong>虎尾：</strong>以「虎尾虎」為主題，涵蓋虎尾圓環、美人樹大道、虎尾科技大學周邊與高鐵綠園道；氣候變遷調適館一帶還有「蝶之舞」、「家之築」、「海之躍」等生態主題裝置。</p>\n<h2>聖誕夜、跨年夜，到斗六聽歌</h2>\n<p>依縣府公布資訊，<strong>12 月 25 日 18:00–21:30</strong>，「Holy Rock 聖誕狂歡演唱會」在斗六膨鼠森林公園登場，陣容有蕭煌奇、韋禮安、郭靜、王艷薇與帕拉斯。<strong>12 月 31 日</strong>的「Holy High 音浪全開跨年夜」也在同一地點，卡司包括陳勢安、理想混蛋、李千娜、蕭秉治、小男孩樂團、卓文萱等九組藝人，並規劃高空煙火迎接 2027。入場規則與演出順序，請以主辦最新公告為準。</p>\n<h2>白天這樣逛，晚上再賞燈</h2>\n<p>雲林的好，是白天也很好玩。斗六可以先逛太平老街，看看一整排街屋立面；斗南火車站附近的他里霧文化園區有繪本與漫畫相關場館；虎尾則能順遊雲林布袋戲館與雲林故事館，認識布袋戲的故鄉。肚子餓了，斗六的炊仔飯、魷魚嘴羹，斗南、虎尾的當歸鴨麵線，都是在地人的日常好味道。</p>\n<p>傍晚以後，再依照官方公布的位置去追燈。三個鎮之間有一段距離，建議一次挑一到兩區慢慢逛，不必急著全部收集；在燈下散步、喝一杯熱飲，才是聖誕月最舒服的打開方式。</p>\n<p>聖誕節前後如果剛好遇上連假，人潮會比平日多，想拍照的朋友可以選擇平日傍晚前往；帶長輩與小朋友同行時，記得約好集合地點，也別忘了把垃圾帶走，讓美麗的燈景與公園都保持乾淨。</p>\n<h2>交通與出發前提醒</h2>\n<p>搭台鐵可到斗六站或斗南站；搭高鐵可到雲林站，再轉乘往斗六、虎尾方向的公車，例如連結高鐵雲林站與台鐵斗六站的 201 路快捷公車，班次請以業者公告為準。各燈區每日亮燈時間、交通管制與接駁資訊，出發前請查詢雲林縣政府與「慢遊雲林」的最新公告。這週起北部轉雨轉涼，中南部早晚溫差也大，晚上賞燈記得帶件外套。</p>\n<p>第一次辦的聖誕月，帶著一點青澀，也帶著滿滿的地方心意。今年的聖誕假期，不妨搭上火車往南，到雲林看看不一樣的燈光吧！Cute News 祝你有一趟暖暖的小旅行。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：雲林 Holy High 聖誕月展到什麼時候？</strong>\nA：光環境展期為 2026 年 11 月 14 日至 2027 年 1 月 3 日，範圍涵蓋斗六、斗南、虎尾。</p>\n<p><strong>Q：雲林聖誕演唱會是哪一天？</strong>\nA：12 月 25 日 18:00–21:30 在斗六膨鼠森林公園，陣容有蕭煌奇、韋禮安、郭靜、王艷薇與帕拉斯；12 月 31 日另有跨年夜。</p>\n<p><strong>Q：怎麼去雲林聖誕月？</strong>\nA：可搭台鐵到斗六站或斗南站，或搭高鐵到雲林站再轉乘公車；亮燈時間與交通管制請以縣府最新公告為準。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈雲林第一次辦聖誕月！2026雲林Holy High聖誕月亮到2027/1/3：斗六「雲禮光鏡」、斗南倉庫、虎尾美人樹大道，12/25蕭煌奇、韋禮安開唱，跨年煙火迎2027〉 https://www.cutenews.tw/article/yunlin-holy-high-christmas-month-2026-douliu-dounan-huwei-lights</p>",
+     "tags": [
+      "雲林聖誕月",
+      "Holy High",
+      "雲林耶誕城",
+      "斗六聖誕",
+      "虎尾聖誕",
+      "斗南聖誕",
+      "雲林跨年",
+      "聖誕演唱會"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796667979-yunlin-holy-high-christmas-month-2026-douliu-dounan-huwei-li.jpg",
+       "role": "cover",
+       "alt": "雲林第一次辦聖誕月！2026雲林Holy High聖誕月亮到2027/1/3：斗六「雲禮光鏡」、斗南倉庫、虎尾美人樹大道，12/25蕭煌奇、韋禮安開唱，跨年煙火迎2027",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-13/cn-pixnet-2-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/cn-pixnet-2-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796667979-yunlin-holy-high-christmas-month-2026-douliu-dounan-huwei-li.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/yunlin-holy-high-christmas-month-2026-douliu-dounan-huwei-lights",
+     "source_title": "雲林第一次辦聖誕月！2026雲林Holy High聖誕月亮到2027/1/3：斗六「雲禮光鏡」、斗南倉庫、虎尾美人樹大道，12/25蕭煌奇、韋禮安開唱，跨年煙火迎2027",
+     "category": "旅遊資訊"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-3",
+   "name": "PIXNET:3（small710421@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-3",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-3",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "還記得第一次進電影院的心情嗎？府中15十五週年特展《日常魔法－電影院與我們的故事》12/4起免費看到2027/6/13：手繪看板、老電影票與爆米花桶，12/13放映《魯冰花》數位修復版",
+     "body": "小時候第一次走進電影院的心情，你還記得嗎？這篇 Cute News 的文章介紹府中15十五週年的電影院特展。\n\n你還記得第一次走進電影院的感覺嗎？燈光暗下來、銀幕亮起來，手裡抱著一桶爆米花，心臟跟著劇情一起跳。這份「日常裡的魔法」，現在被做成了一檔展覽。\n\n【府中15 開館十五週年】\n\n位在新北板橋的府中15，從 2011 年開館以來，一直透過電影放映、主題展覽和影像教育，陪伴大家認識影像世界。今年迎來十五週年，館慶主題叫做「I 5EE MORE」，希望大家對影像保持好奇心，在日常生活裡看見更多精彩。\n\n依新北市政府文化局 12 月 2 日新聞稿，年度特展《日常魔法－電影院與我們的故事》將於 12 月 4 日起到 2027 年 6 月 13 日，在府中15 三到五樓展覽室展出，以「看電影的人與電影院」為策展核心。\n\n【從「活動寫真」到爆米花桶】\n\n展覽從日治時期被稱為「活動寫真」的電影開始說起，重現昔日大戲院林立的熱鬧景象，展出戲院開幕、明星隨片登台等歷史紀錄，還有早年的電影票券、本事（電影說明書）與手繪電影看板。\n\n手繪看板是很多長輩的共同回憶：戲院門口巨大的畫布上，畫師一筆一筆畫出演員的表情和片名，走過去總會忍不住抬頭看。現在大多改成印刷海報，能近距離看到手繪作品，特別珍貴。\n\n展覽也串聯不同世代的觀影記憶，從《梁山伯與祝英台》、《鐵達尼號》掀起的觀影熱潮，到《風之谷》、《悲情城市》重映時推出的限量特典與爆米花桶，看見電影文化怎麼隨著時代一路改變。也許你會在某個角落，找到自己曾經收藏過的那一款。\n\n【你的電影記憶，也可能成為展品】\n\n展覽同步推出「你的電影記憶」徵集活動，邀請民眾分享與看電影有關的故事。第一次約會看的電影、和爸媽一起排隊買票的午後、畢業旅行在小鎮戲院看的那場片，每段回憶都有機會成為展覽的一部分。\n\n【館慶活動亮點】\n\n・12 月 13 日館慶開幕式：放映經典電影《魯冰花》數位修復版，邀大家重溫這部很多人童年記憶裡的作品。\n・「府中大戲院」戲劇導覽：由慾望劇團透過戲劇演出，帶觀眾走進台灣電影院的歷史記憶。\n・多元影展：國家影視聽中心「台語片70週年」經典特映、高雄市電影館「長短腳電影院」國際兒童動畫短片放映。\n・親子活動：「聲影玩家 Sound Play」親子工作坊，以及「嬰兒車回娘家」專場。\n・12 月限定尋寶：「1哥5弟現形記」，在館內找到指定角色、完成任務，有機會兌換造型氣球、花茶等限量小禮物。\n\n【參觀小提醒】\n\n・地點：府中15（新北市板橋區），捷運板南線府中站步行即可抵達。\n・展期：2026 年 12 月 4 日～2027 年 6 月 13 日，三至五樓展覽室，免費參觀。\n・活動報名：放映、導覽與工作坊場次，請以府中15 官網公告為準，或電洽 (02)2968-3600。\n・帶長輩一起去：老戲院和手繪看板最能打開話匣子，聽爸媽、阿公阿嬤講他們的電影故事，是最好的導覽。\n\n【Cute News 想說】\n\n電影院的魔法，從來不只在銀幕上，也在我們一起排隊、一起笑、一起掉眼淚的那些時刻。這個冬天，去府中15 走一趟，把屬於你的電影記憶找回來吧。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：《日常魔法－電影院與我們的故事》展到什麼時候？\nA：2026 年 12 月 4 日至 2027 年 6 月 13 日，在府中15 三至五樓展覽室。\n\nQ：要門票嗎？\nA：特展免費參觀；放映、導覽與工作坊等活動場次請依府中15 官網公告。\n\nQ：館慶有什麼特別放映？\nA：12 月 13 日館慶開幕式放映《魯冰花》數位修復版，另有台語片70週年特映與兒童動畫短片放映。\n\n原文出處：Cute News 可愛媒體〈還記得第一次進電影院的心情嗎？府中15十五週年特展《日常魔法－電影院與我們的故事》12/4起免費看到2027/6/13：手繪看板、老電影票與爆米花桶，12/13放映《魯冰花》數位修復版〉 https://www.cutenews.tw/article/fuzhong15-15th-anniversary-daily-magic-cinema-exhibition",
+     "body_format": "plain",
+     "body_markdown": "小時候第一次走進電影院的心情，你還記得嗎？這篇 Cute News 的文章介紹府中15十五週年的電影院特展。\n\n你還記得第一次走進電影院的感覺嗎？燈光暗下來、銀幕亮起來，手裡抱著一桶爆米花，心臟跟著劇情一起跳。這份「日常裡的魔法」，現在被做成了一檔展覽。\n\n## 府中15 開館十五週年\n\n位在新北板橋的府中15，從 2011 年開館以來，一直透過電影放映、主題展覽和影像教育，陪伴大家認識影像世界。今年迎來十五週年，館慶主題叫做「I 5EE MORE」，希望大家對影像保持好奇心，在日常生活裡看見更多精彩。\n\n依新北市政府文化局 12 月 2 日新聞稿，年度特展**《日常魔法－電影院與我們的故事》**將於 **12 月 4 日起到 2027 年 6 月 13 日**，在府中15 三到五樓展覽室展出，以「看電影的人與電影院」為策展核心。\n\n## 從「活動寫真」到爆米花桶\n\n展覽從日治時期被稱為「活動寫真」的電影開始說起，重現昔日大戲院林立的熱鬧景象，展出戲院開幕、明星隨片登台等歷史紀錄，還有早年的**電影票券、本事（電影說明書）與手繪電影看板**。\n\n手繪看板是很多長輩的共同回憶：戲院門口巨大的畫布上，畫師一筆一筆畫出演員的表情和片名，走過去總會忍不住抬頭看。現在大多改成印刷海報，能近距離看到手繪作品，特別珍貴。\n\n展覽也串聯不同世代的觀影記憶，從《梁山伯與祝英台》、《鐵達尼號》掀起的觀影熱潮，到《風之谷》、《悲情城市》重映時推出的限量特典與爆米花桶，看見電影文化怎麼隨著時代一路改變。也許你會在某個角落，找到自己曾經收藏過的那一款。\n\n## 你的電影記憶，也可能成為展品\n\n展覽同步推出「你的電影記憶」徵集活動，邀請民眾分享與看電影有關的故事。第一次約會看的電影、和爸媽一起排隊買票的午後、畢業旅行在小鎮戲院看的那場片，每段回憶都有機會成為展覽的一部分。\n\n## 館慶活動亮點\n\n- **12 月 13 日館慶開幕式：**放映經典電影《魯冰花》數位修復版，邀大家重溫這部很多人童年記憶裡的作品。\n- **「府中大戲院」戲劇導覽：**由慾望劇團透過戲劇演出，帶觀眾走進台灣電影院的歷史記憶。\n- **多元影展：**國家影視聽中心「台語片70週年」經典特映、高雄市電影館「長短腳電影院」國際兒童動畫短片放映。\n- **親子活動：**「聲影玩家 Sound Play」親子工作坊，以及「嬰兒車回娘家」專場。\n- **12 月限定尋寶：**「1哥5弟現形記」，在館內找到指定角色、完成任務，有機會兌換造型氣球、花茶等限量小禮物。\n\n## 參觀小提醒\n\n- **地點：**府中15（新北市板橋區），捷運板南線府中站步行即可抵達。\n- **展期：**2026 年 12 月 4 日～2027 年 6 月 13 日，三至五樓展覽室，免費參觀。\n- **活動報名：**放映、導覽與工作坊場次，請以府中15 官網公告為準，或電洽 (02)2968-3600。\n- **帶長輩一起去：**老戲院和手繪看板最能打開話匣子，聽爸媽、阿公阿嬤講他們的電影故事，是最好的導覽。\n\n## Cute News 想說\n\n電影院的魔法，從來不只在銀幕上，也在我們一起排隊、一起笑、一起掉眼淚的那些時刻。這個冬天，去府中15 走一趟，把屬於你的電影記憶找回來吧。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：《日常魔法－電影院與我們的故事》展到什麼時候？**\nA：2026 年 12 月 4 日至 2027 年 6 月 13 日，在府中15 三至五樓展覽室。\n\n**Q：要門票嗎？**\nA：特展免費參觀；放映、導覽與工作坊等活動場次請依府中15 官網公告。\n\n**Q：館慶有什麼特別放映？**\nA：12 月 13 日館慶開幕式放映《魯冰花》數位修復版，另有台語片70週年特映與兒童動畫短片放映。\n\n---\n原文出處：Cute News 可愛媒體〈還記得第一次進電影院的心情嗎？府中15十五週年特展《日常魔法－電影院與我們的故事》12/4起免費看到2027/6/13：手繪看板、老電影票與爆米花桶，12/13放映《魯冰花》數位修復版〉 https://www.cutenews.tw/article/fuzhong15-15th-anniversary-daily-magic-cinema-exhibition",
+     "body_html": "<p>小時候第一次走進電影院的心情，你還記得嗎？這篇 Cute News 的文章介紹府中15十五週年的電影院特展。</p>\n<p>你還記得第一次走進電影院的感覺嗎？燈光暗下來、銀幕亮起來，手裡抱著一桶爆米花，心臟跟著劇情一起跳。這份「日常裡的魔法」，現在被做成了一檔展覽。</p>\n<h2>府中15 開館十五週年</h2>\n<p>位在新北板橋的府中15，從 2011 年開館以來，一直透過電影放映、主題展覽和影像教育，陪伴大家認識影像世界。今年迎來十五週年，館慶主題叫做「I 5EE MORE」，希望大家對影像保持好奇心，在日常生活裡看見更多精彩。</p>\n<p>依新北市政府文化局 12 月 2 日新聞稿，年度特展<strong>《日常魔法－電影院與我們的故事》</strong>將於 <strong>12 月 4 日起到 2027 年 6 月 13 日</strong>，在府中15 三到五樓展覽室展出，以「看電影的人與電影院」為策展核心。</p>\n<h2>從「活動寫真」到爆米花桶</h2>\n<p>展覽從日治時期被稱為「活動寫真」的電影開始說起，重現昔日大戲院林立的熱鬧景象，展出戲院開幕、明星隨片登台等歷史紀錄，還有早年的<strong>電影票券、本事（電影說明書）與手繪電影看板</strong>。</p>\n<p>手繪看板是很多長輩的共同回憶：戲院門口巨大的畫布上，畫師一筆一筆畫出演員的表情和片名，走過去總會忍不住抬頭看。現在大多改成印刷海報，能近距離看到手繪作品，特別珍貴。</p>\n<p>展覽也串聯不同世代的觀影記憶，從《梁山伯與祝英台》、《鐵達尼號》掀起的觀影熱潮，到《風之谷》、《悲情城市》重映時推出的限量特典與爆米花桶，看見電影文化怎麼隨著時代一路改變。也許你會在某個角落，找到自己曾經收藏過的那一款。</p>\n<h2>你的電影記憶，也可能成為展品</h2>\n<p>展覽同步推出「你的電影記憶」徵集活動，邀請民眾分享與看電影有關的故事。第一次約會看的電影、和爸媽一起排隊買票的午後、畢業旅行在小鎮戲院看的那場片，每段回憶都有機會成為展覽的一部分。</p>\n<h2>館慶活動亮點</h2>\n<ul>\n<li><strong>12 月 13 日館慶開幕式：</strong>放映經典電影《魯冰花》數位修復版，邀大家重溫這部很多人童年記憶裡的作品。</li>\n<li><strong>「府中大戲院」戲劇導覽：</strong>由慾望劇團透過戲劇演出，帶觀眾走進台灣電影院的歷史記憶。</li>\n<li><strong>多元影展：</strong>國家影視聽中心「台語片70週年」經典特映、高雄市電影館「長短腳電影院」國際兒童動畫短片放映。</li>\n<li><strong>親子活動：</strong>「聲影玩家 Sound Play」親子工作坊，以及「嬰兒車回娘家」專場。</li>\n<li><strong>12 月限定尋寶：</strong>「1哥5弟現形記」，在館內找到指定角色、完成任務，有機會兌換造型氣球、花茶等限量小禮物。</li>\n</ul>\n<h2>參觀小提醒</h2>\n<ul>\n<li><strong>地點：</strong>府中15（新北市板橋區），捷運板南線府中站步行即可抵達。</li>\n<li><strong>展期：</strong>2026 年 12 月 4 日～2027 年 6 月 13 日，三至五樓展覽室，免費參觀。</li>\n<li><strong>活動報名：</strong>放映、導覽與工作坊場次，請以府中15 官網公告為準，或電洽 (02)2968-3600。</li>\n<li><strong>帶長輩一起去：</strong>老戲院和手繪看板最能打開話匣子，聽爸媽、阿公阿嬤講他們的電影故事，是最好的導覽。</li>\n</ul>\n<h2>Cute News 想說</h2>\n<p>電影院的魔法，從來不只在銀幕上，也在我們一起排隊、一起笑、一起掉眼淚的那些時刻。這個冬天，去府中15 走一趟，把屬於你的電影記憶找回來吧。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：《日常魔法－電影院與我們的故事》展到什麼時候？</strong>\nA：2026 年 12 月 4 日至 2027 年 6 月 13 日，在府中15 三至五樓展覽室。</p>\n<p><strong>Q：要門票嗎？</strong>\nA：特展免費參觀；放映、導覽與工作坊等活動場次請依府中15 官網公告。</p>\n<p><strong>Q：館慶有什麼特別放映？</strong>\nA：12 月 13 日館慶開幕式放映《魯冰花》數位修復版，另有台語片70週年特映與兒童動畫短片放映。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈還記得第一次進電影院的心情嗎？府中15十五週年特展《日常魔法－電影院與我們的故事》12/4起免費看到2027/6/13：手繪看板、老電影票與爆米花桶，12/13放映《魯冰花》數位修復版〉 https://www.cutenews.tw/article/fuzhong15-15th-anniversary-daily-magic-cinema-exhibition</p>",
+     "tags": [
+      "府中15",
+      "日常魔法",
+      "電影院與我們的故事",
+      "府中15十五週年",
+      "I 5EE MORE",
+      "魯冰花數位修復版",
+      "手繪電影看板",
+      "電影票根"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796236431-fuzhong15-15th-anniversary-daily-magic-cinema-exhibition.jpg",
+       "role": "cover",
+       "alt": "還記得第一次進電影院的心情嗎？府中15十五週年特展《日常魔法－電影院與我們的故事》12/4起免費看到2027/6/13：手繪看板、老電影票與爆米花桶，12/13放映《魯冰花》數位修復版",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-13/cn-pixnet-3-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/cn-pixnet-3-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796236431-fuzhong15-15th-anniversary-daily-magic-cinema-exhibition.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/fuzhong15-15th-anniversary-daily-magic-cinema-exhibition",
+     "source_title": "還記得第一次進電影院的心情嗎？府中15十五週年特展《日常魔法－電影院與我們的故事》12/4起免費看到2027/6/13：手繪看板、老電影票與爆米花桶，12/13放映《魯冰花》數位修復版",
+     "category": "娛樂訊息"
+    }
+   ]
+  },
+  {
+   "id": "vocus",
+   "name": "方格子 vocus",
+   "platform_url": "https://vocus.cc/",
+   "lang": "zh",
+   "anchor": "#vocus",
+   "rules": "方格子編輯器支援標題與清單；品牌文發文前須加上與品牌的關係揭露，避免純廣告文（可能被下架）。",
+   "posts": []
+  },
+  {
+   "id": "medium",
+   "name": "Medium",
+   "platform_url": "https://medium.com/",
+   "lang": "en",
+   "anchor": "#medium",
+   "rules": "For cutenews reposts prefer Medium's 'Import a story' (sets the canonical URL to the cutenews.tw original). For brand posts, add your brand-relationship disclosure before posting.",
+   "posts": []
+  },
+  {
+   "id": "substack",
+   "name": "Substack",
+   "platform_url": "https://substack.com/",
+   "lang": "en",
+   "anchor": "#substack",
+   "rules": "Publish as a post (sending to subscribers is optional). Keep the source line at the end of cutenews reposts; for brand posts add your brand-relationship disclosure before posting.",
+   "posts": [
+    {
+     "slot": "cn-substack",
+     "kind": "cutenews",
+     "lang": "en",
+     "title": "Taiwan's Fire Dance Heads to Italy: Yang Li-wei and the \"Soon to Come True\" Troupe Reach the Tú Sí Que Vales Final (Live 4:20 a.m. Dec 13 Taiwan Time)",
+     "body": "*This article is translated from Cute News (cutenews.tw), a Traditional Chinese site.*\n\nTaiwan's fire dance is about to light up Italian television! Performer Yang Li-wei (楊立微), who previously reached the final of *Britain's Got Talent* with her foot-skill fire dance, has travelled to Rome with the \"Soon to Come True Fire Troupe\" (即將成真火舞團). On the Italian show *Tú Sí Que Vales* she won unanimous approval from all four judges and went straight into the final. The final airs on the evening of Saturday, December 12 Italian time, which is 4:20 a.m. on Sunday, December 13 in Taiwan.\n\n## From Britain to Italy, taking fire to the world\n\nIn May this year, Yang Li-wei reached the final of *Britain's Got Talent* with fire dance, and staged a spark-filled \"wedding\" performance with her husband Lai Kuan-chih (賴寬誌) that many Taiwanese viewers remember. This time she is not performing alone or as a pair. According to an ETtoday report (東森新聞), troupe leader Tsai Hung-yi (蔡宏毅) led a 10-person team to Rome, the first time the troupe has brought a group fire show to a European stage.\n\nIn the audition round, Yang Li-wei entered on a giant wheel of fire. The judges stared wide-eyed, and one even clutched his head in surprise. All four judges voted yes, sending her directly to the final to compete with contestants from around the world.\n\n## Two and a half minutes, four original high-difficulty acts\n\nFor the final, the team re-arranged five classic routines (fire staff, fire cube, fire skirt, fire blanket and a giant fire table) into a version suited to live television. Led by Yang Li-wei and Lai Kuan-chih, they will present four original high-difficulty acts in just two and a half minutes. The troupe leader said Yang Li-wei will take on the hardest challenges, the giant fire blanket and giant fire table, amid a \"sea of fire\" built by her teammates.\n\nThe beauty of fire dance lies in the understanding between light and body. The leader also said that although the team has plenty of international experience, they spent a long time in the studio talking with Italian fire and safety officers so that Taiwan's fire dance could be presented authentically. Behind every beautiful flame are long hours of practice and careful safety planning.\n\n## \"So the next generation can watch fire dance with light in their eyes\"\n\nThat is what troupe leader Tsai Hung-yi hopes for this journey. He said the team is working hard to make Taiwan proud and travel the world, hoping that when they bring these works back to Taiwan, children watching the fire dance will have their eyes light up. Yang Li-wei said that this is the first time she has stood on a talent-show stage with her teammates, and having them behind her lets her perform with more peace of mind.\n\n## How can you cheer them on?\n\nAccording to the troupe, audience voting requires an Italian mobile phone number, so they invite everyone to tell friends living in Italy to support them. In Taiwan, we can like and comment on social media to cheer them on while waiting for the good news in the early morning. (Friendly reminder: fire dance is performed with professional training and safety planning; please do not imitate it on your own.)\n\nWhatever the final ranking, showing the world Taiwan's fire dance on an international stage is already something beautiful. Get some sleep tonight and see in the morning what light they have lit in Italy. Cute News cheers on every Taiwanese performer working hard on the world stage!\n\nCover illustration: AI-generated concept image\n\n## FAQ\n\n**Q: When is Yang Li-wei's final on the Italian talent show?**\nA: On the evening of December 12 Italian time, broadcast live at 4:20 a.m. on December 13 Taiwan time.\n\n**Q: Can viewers in Taiwan vote?**\nA: According to the troupe, voting requires an Italian mobile number. In Taiwan you can show support by liking and commenting on social media, or by telling friends in Italy.\n\n**Q: What will they perform in the final?**\nA: The team re-arranged classic routines, including fire staff, fire cube, fire skirt, fire blanket and giant fire table, into four original high-difficulty fire-dance acts in two and a half minutes.\n\nSource (Chinese original): Cute News — https://www.cutenews.tw/article/yang-li-wei-fire-dance-italy-tu-si-que-vales-final-dec-13-taiwan",
+     "body_format": "markdown",
+     "body_markdown": "*This article is translated from Cute News (cutenews.tw), a Traditional Chinese site.*\n\nTaiwan's fire dance is about to light up Italian television! Performer Yang Li-wei (楊立微), who previously reached the final of *Britain's Got Talent* with her foot-skill fire dance, has travelled to Rome with the \"Soon to Come True Fire Troupe\" (即將成真火舞團). On the Italian show *Tú Sí Que Vales* she won unanimous approval from all four judges and went straight into the final. The final airs on the evening of Saturday, December 12 Italian time, which is 4:20 a.m. on Sunday, December 13 in Taiwan.\n\n## From Britain to Italy, taking fire to the world\n\nIn May this year, Yang Li-wei reached the final of *Britain's Got Talent* with fire dance, and staged a spark-filled \"wedding\" performance with her husband Lai Kuan-chih (賴寬誌) that many Taiwanese viewers remember. This time she is not performing alone or as a pair. According to an ETtoday report (東森新聞), troupe leader Tsai Hung-yi (蔡宏毅) led a 10-person team to Rome, the first time the troupe has brought a group fire show to a European stage.\n\nIn the audition round, Yang Li-wei entered on a giant wheel of fire. The judges stared wide-eyed, and one even clutched his head in surprise. All four judges voted yes, sending her directly to the final to compete with contestants from around the world.\n\n## Two and a half minutes, four original high-difficulty acts\n\nFor the final, the team re-arranged five classic routines (fire staff, fire cube, fire skirt, fire blanket and a giant fire table) into a version suited to live television. Led by Yang Li-wei and Lai Kuan-chih, they will present four original high-difficulty acts in just two and a half minutes. The troupe leader said Yang Li-wei will take on the hardest challenges, the giant fire blanket and giant fire table, amid a \"sea of fire\" built by her teammates.\n\nThe beauty of fire dance lies in the understanding between light and body. The leader also said that although the team has plenty of international experience, they spent a long time in the studio talking with Italian fire and safety officers so that Taiwan's fire dance could be presented authentically. Behind every beautiful flame are long hours of practice and careful safety planning.\n\n## \"So the next generation can watch fire dance with light in their eyes\"\n\nThat is what troupe leader Tsai Hung-yi hopes for this journey. He said the team is working hard to make Taiwan proud and travel the world, hoping that when they bring these works back to Taiwan, children watching the fire dance will have their eyes light up. Yang Li-wei said that this is the first time she has stood on a talent-show stage with her teammates, and having them behind her lets her perform with more peace of mind.\n\n## How can you cheer them on?\n\nAccording to the troupe, audience voting requires an Italian mobile phone number, so they invite everyone to tell friends living in Italy to support them. In Taiwan, we can like and comment on social media to cheer them on while waiting for the good news in the early morning. (Friendly reminder: fire dance is performed with professional training and safety planning; please do not imitate it on your own.)\n\nWhatever the final ranking, showing the world Taiwan's fire dance on an international stage is already something beautiful. Get some sleep tonight and see in the morning what light they have lit in Italy. Cute News cheers on every Taiwanese performer working hard on the world stage!\n\nCover illustration: AI-generated concept image\n\n## FAQ\n\n**Q: When is Yang Li-wei's final on the Italian talent show?**\nA: On the evening of December 12 Italian time, broadcast live at 4:20 a.m. on December 13 Taiwan time.\n\n**Q: Can viewers in Taiwan vote?**\nA: According to the troupe, voting requires an Italian mobile number. In Taiwan you can show support by liking and commenting on social media, or by telling friends in Italy.\n\n**Q: What will they perform in the final?**\nA: The team re-arranged classic routines, including fire staff, fire cube, fire skirt, fire blanket and giant fire table, into four original high-difficulty fire-dance acts in two and a half minutes.\n\nSource (Chinese original): Cute News — https://www.cutenews.tw/article/yang-li-wei-fire-dance-italy-tu-si-que-vales-final-dec-13-taiwan",
+     "body_html": "<p><em>This article is translated from Cute News (cutenews.tw), a Traditional Chinese site.</em></p>\n<p>Taiwan's fire dance is about to light up Italian television! Performer Yang Li-wei (楊立微), who previously reached the final of <em>Britain's Got Talent</em> with her foot-skill fire dance, has travelled to Rome with the \"Soon to Come True Fire Troupe\" (即將成真火舞團). On the Italian show <em>Tú Sí Que Vales</em> she won unanimous approval from all four judges and went straight into the final. The final airs on the evening of Saturday, December 12 Italian time, which is 4:20 a.m. on Sunday, December 13 in Taiwan.</p>\n<h2>From Britain to Italy, taking fire to the world</h2>\n<p>In May this year, Yang Li-wei reached the final of <em>Britain's Got Talent</em> with fire dance, and staged a spark-filled \"wedding\" performance with her husband Lai Kuan-chih (賴寬誌) that many Taiwanese viewers remember. This time she is not performing alone or as a pair. According to an ETtoday report (東森新聞), troupe leader Tsai Hung-yi (蔡宏毅) led a 10-person team to Rome, the first time the troupe has brought a group fire show to a European stage.</p>\n<p>In the audition round, Yang Li-wei entered on a giant wheel of fire. The judges stared wide-eyed, and one even clutched his head in surprise. All four judges voted yes, sending her directly to the final to compete with contestants from around the world.</p>\n<h2>Two and a half minutes, four original high-difficulty acts</h2>\n<p>For the final, the team re-arranged five classic routines (fire staff, fire cube, fire skirt, fire blanket and a giant fire table) into a version suited to live television. Led by Yang Li-wei and Lai Kuan-chih, they will present four original high-difficulty acts in just two and a half minutes. The troupe leader said Yang Li-wei will take on the hardest challenges, the giant fire blanket and giant fire table, amid a \"sea of fire\" built by her teammates.</p>\n<p>The beauty of fire dance lies in the understanding between light and body. The leader also said that although the team has plenty of international experience, they spent a long time in the studio talking with Italian fire and safety officers so that Taiwan's fire dance could be presented authentically. Behind every beautiful flame are long hours of practice and careful safety planning.</p>\n<h2>\"So the next generation can watch fire dance with light in their eyes\"</h2>\n<p>That is what troupe leader Tsai Hung-yi hopes for this journey. He said the team is working hard to make Taiwan proud and travel the world, hoping that when they bring these works back to Taiwan, children watching the fire dance will have their eyes light up. Yang Li-wei said that this is the first time she has stood on a talent-show stage with her teammates, and having them behind her lets her perform with more peace of mind.</p>\n<h2>How can you cheer them on?</h2>\n<p>According to the troupe, audience voting requires an Italian mobile phone number, so they invite everyone to tell friends living in Italy to support them. In Taiwan, we can like and comment on social media to cheer them on while waiting for the good news in the early morning. (Friendly reminder: fire dance is performed with professional training and safety planning; please do not imitate it on your own.)</p>\n<p>Whatever the final ranking, showing the world Taiwan's fire dance on an international stage is already something beautiful. Get some sleep tonight and see in the morning what light they have lit in Italy. Cute News cheers on every Taiwanese performer working hard on the world stage!</p>\n<p>Cover illustration: AI-generated concept image</p>\n<h2>FAQ</h2>\n<p><strong>Q: When is Yang Li-wei's final on the Italian talent show?</strong>\nA: On the evening of December 12 Italian time, broadcast live at 4:20 a.m. on December 13 Taiwan time.</p>\n<p><strong>Q: Can viewers in Taiwan vote?</strong>\nA: According to the troupe, voting requires an Italian mobile number. In Taiwan you can show support by liking and commenting on social media, or by telling friends in Italy.</p>\n<p><strong>Q: What will they perform in the final?</strong>\nA: The team re-arranged classic routines, including fire staff, fire cube, fire skirt, fire blanket and giant fire table, into four original high-difficulty fire-dance acts in two and a half minutes.</p>\n<p>Source (Chinese original): Cute News — https://www.cutenews.tw/article/yang-li-wei-fire-dance-italy-tu-si-que-vales-final-dec-13-taiwan</p>",
+     "tags": [
+      "Yang Li-wei",
+      "fire dance",
+      "Tu Si Que Vales",
+      "Taiwan",
+      "performing arts"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1797014113-yang-li-wei-fire-dance-italy-tu-si-que-vales-final-dec-13-ta.jpg",
+       "role": "cover",
+       "alt": "台灣火舞要在義大利點亮夜空！楊立微攜即將成真火舞團闖進《Tú Sí Que Vales》總決賽：台灣時間12/13凌晨4:20直播，火毯、火桌2分半4項獨創演出",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-13/cn-substack-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-13/cn-substack-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1797014113-yang-li-wei-fire-dance-italy-tu-si-que-vales-final-dec-13-ta.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/yang-li-wei-fire-dance-italy-tu-si-que-vales-final-dec-13-taiwan",
+     "source_title": "台灣火舞要在義大利點亮夜空！楊立微攜即將成真火舞團闖進《Tú Sí Que Vales》總決賽：台灣時間12/13凌晨4:20直播，火毯、火桌2分半4項獨創演出",
+     "category": "娛樂訊息"
+    }
+   ]
+  }
+ ]
+}
