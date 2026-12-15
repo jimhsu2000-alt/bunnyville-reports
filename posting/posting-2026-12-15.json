@@ -1,0 +1,430 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T08:24:34+08:00",
+ "page": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/2026-12-15.html",
+ "week": [
+  "2026-12-14",
+  "2026-12-20"
+ ],
+ "weekly_cutenews_counts_after_today": {
+  "dcard": 1,
+  "reddit": 1,
+  "matters": 1,
+  "mobile01": 1,
+  "pixnet": 1,
+  "pixnet-2": 1,
+  "pixnet-3": 1,
+  "vocus": 1,
+  "medium": 1,
+  "substack": 1
+ },
+ "accounts": [
+  {
+   "id": "dcard",
+   "name": "Dcard",
+   "platform_url": "https://www.dcard.tw/",
+   "lang": "zh",
+   "anchor": "#dcard",
+   "rules": "Dcard 各看板多數禁止商業宣傳與業配；品牌文請發在允許心得分享的看板並先讀版規。品牌文是一般網友口吻（品飲筆記、調酒做法、比價），不寫廣告詞、不編造個人經驗。發文的人須自行在文中加上與品牌的關係揭露（不揭露可能違反公平交易法與 Dcard 規定）。版規不允許就不要發。",
+   "posts": []
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "platform_url": "https://www.reddit.com/",
+   "lang": "en",
+   "anchor": "#reddit",
+   "rules": "Follow Reddit's self-promotion guidance and each subreddit's rules (e.g. r/taiwan, r/whisky, r/worldwhisky). Brand posts are casual and useful (tasting notes / cocktail how-to / value comparison), no ad copy, no invented personal experience. The poster must add their own brand-relationship disclosure before posting (undisclosed brand posts get accounts banned). cutenews posts: text post with the source link at the end; many subs remove blogspam.",
+   "posts": [
+    {
+     "slot": "cn-reddit",
+     "kind": "cutenews",
+     "lang": "en",
+     "title": "Red Bean Wheel Cake or Wheel Cake? What Do You Call This Winter Street Snack? From Edo's Imagawayaki to Taiwan's Street Corners",
+     "body": "Translated from Cute News (cutenews.tw), a Taiwanese lifestyle site. As the cold northeast monsoon arrives, here is a look at a snack Taiwanese people argue about: what to call it.\n\nOnce the northeast monsoon arrives, the line in front of that little street-corner cart probably gets longer again. Round iron molds sit in neat rows; the vendor pours in batter, adds the filling, covers it, flips it, and soon a batch of little golden cakes comes out.\n\nThe question is: **what do you call it?** \"Wheel cake\" (車輪餅)? \"Red bean cake\" (紅豆餅)? Or \"guan-a-kué\" (管仔粿), as grandma says in Taiwanese?\n\n## One cake, many names\n\nIn recent years Threads has often had discussions about whether it should be called wheel cake or red bean cake. A vendor who has run a red bean cake stand for more than 30 years shared his front-line observation in a media interview: customers in the south more often say \"red bean cake\", people in the north mostly say \"wheel cake\", and some older folks use the Taiwanese name \"guan-a-kué\". He has called it red bean cake since he opened, but he understands it however the customer says it.\n\nDifferent names carry different local memories. **Whatever you call it is the flavor of your own childhood**, so there is no need to argue about who is right.\n\n## Starting from Edo's \"imagawayaki\"\n\nThe ancestor of this cake is generally believed to be the Japanese Edo-period confection **\"imagawayaki\" (今川燒)**. It was reportedly first sold near Imagawa Bridge in Kanda, Edo, hence the name; later, because its shape resembles a small drum, it was also called \"taikoyaki\" or \"taiko manju\". Even today, there are countless names for it across Japan.\n\nDuring the Japanese colonial period the snack came to Taiwan and gradually became local. Because it is round like a wheel, it was called wheel cake; because the classic filling is red bean, it was called red bean cake. This small cake got its Taiwanese names that way.\n\n## A Taiwanese flavor list\n\n- **Red bean:** the eternal classic; good red bean paste has distinct beans and just the right sweetness.\n- **Cream (custard):** many people's childhood favorite; the best bite is the one that oozes out.\n- **Taro:** smooth and sweet; some stalls add small pieces of taro.\n- **Shredded radish, cabbage:** favorites of the savory camp; some add a quail egg or a little black pepper.\n- **Creative flavors:** chocolate, peanut, cheese, matcha red bean... every stall has its own surprises.\n\n## Watching the vendor work is soothing too\n\nWhile you wait in line, watch the vendor's hands. Batter goes into a whole row of round iron molds, fillings are placed one mold at a time, then the other half of the batter is covered and flipped, quick and tidy, like playing a familiar song. Many stalls have run for decades; young owners become the \"uncle\" or \"auntie\" to regulars, and kids grow up and come back with their own kids.\n\n## Tips for buying red bean cakes\n\n- **Check the crust:** fresh out of the mold, the crust is slightly crisp and has a thin crunchy \"skirt\" around the edge, which means the heat was right.\n- **Best eaten on the spot:** don't seal the paper bag tightly at first; let the steam escape so the crust doesn't turn soft.\n- **Reheating at home:** use an oven or air fryer at medium-low heat for a few minutes and the crust will crisp up again.\n- **The joy of sharing:** a cake usually costs only a few coins; a bag for the office or the family is the simplest winter treat.\n\n## The warmth of one cake\n\nThe lovable thing about red bean cakes is that they never need a special reason. You are hungry after school, tired after work, the weather suddenly turns cold, or you just happen to pass by and see that familiar cart, and you stop.\n\nThis winter, go to the stall near your home, order one red bean and one cream, and ask the vendor: \"What do you call it?\" You may hear a story warmer than the cake.\n\nCover illustration: AI-generated illustration.\n\n## FAQ\n\n**Q: What is the difference between wheel cake and red bean cake?**\nA: They refer to the same snack; only regional habits differ. Wheel cake is more common in the north, red bean cake in the south, and some people say \"guan-a-kué\" in Taiwanese.\n\n**Q: Where does red bean cake come from?**\nA: It is generally believed to come from imagawayaki of Japan's Edo period, reportedly named after Imagawa Bridge in Kanda, Edo, where it was sold. It arrived in Taiwan during the Japanese colonial period and became localized.\n\n**Q: What is the best way to reheat red bean cake at home?**\nA: Use an oven or air fryer at medium-low heat for a few minutes to make the crust crisp again; a microwave tends to make it soft.\n\n---\nSource (Chinese original): Cute News — https://www.cutenews.tw/article/taiwan-red-bean-wheel-cake-names-winter",
+     "body_format": "markdown",
+     "body_markdown": "Translated from Cute News (cutenews.tw), a Taiwanese lifestyle site. As the cold northeast monsoon arrives, here is a look at a snack Taiwanese people argue about: what to call it.\n\nOnce the northeast monsoon arrives, the line in front of that little street-corner cart probably gets longer again. Round iron molds sit in neat rows; the vendor pours in batter, adds the filling, covers it, flips it, and soon a batch of little golden cakes comes out.\n\nThe question is: **what do you call it?** \"Wheel cake\" (車輪餅)? \"Red bean cake\" (紅豆餅)? Or \"guan-a-kué\" (管仔粿), as grandma says in Taiwanese?\n\n## One cake, many names\n\nIn recent years Threads has often had discussions about whether it should be called wheel cake or red bean cake. A vendor who has run a red bean cake stand for more than 30 years shared his front-line observation in a media interview: customers in the south more often say \"red bean cake\", people in the north mostly say \"wheel cake\", and some older folks use the Taiwanese name \"guan-a-kué\". He has called it red bean cake since he opened, but he understands it however the customer says it.\n\nDifferent names carry different local memories. **Whatever you call it is the flavor of your own childhood**, so there is no need to argue about who is right.\n\n## Starting from Edo's \"imagawayaki\"\n\nThe ancestor of this cake is generally believed to be the Japanese Edo-period confection **\"imagawayaki\" (今川燒)**. It was reportedly first sold near Imagawa Bridge in Kanda, Edo, hence the name; later, because its shape resembles a small drum, it was also called \"taikoyaki\" or \"taiko manju\". Even today, there are countless names for it across Japan.\n\nDuring the Japanese colonial period the snack came to Taiwan and gradually became local. Because it is round like a wheel, it was called wheel cake; because the classic filling is red bean, it was called red bean cake. This small cake got its Taiwanese names that way.\n\n## A Taiwanese flavor list\n\n- **Red bean:** the eternal classic; good red bean paste has distinct beans and just the right sweetness.\n- **Cream (custard):** many people's childhood favorite; the best bite is the one that oozes out.\n- **Taro:** smooth and sweet; some stalls add small pieces of taro.\n- **Shredded radish, cabbage:** favorites of the savory camp; some add a quail egg or a little black pepper.\n- **Creative flavors:** chocolate, peanut, cheese, matcha red bean... every stall has its own surprises.\n\n## Watching the vendor work is soothing too\n\nWhile you wait in line, watch the vendor's hands. Batter goes into a whole row of round iron molds, fillings are placed one mold at a time, then the other half of the batter is covered and flipped, quick and tidy, like playing a familiar song. Many stalls have run for decades; young owners become the \"uncle\" or \"auntie\" to regulars, and kids grow up and come back with their own kids.\n\n## Tips for buying red bean cakes\n\n- **Check the crust:** fresh out of the mold, the crust is slightly crisp and has a thin crunchy \"skirt\" around the edge, which means the heat was right.\n- **Best eaten on the spot:** don't seal the paper bag tightly at first; let the steam escape so the crust doesn't turn soft.\n- **Reheating at home:** use an oven or air fryer at medium-low heat for a few minutes and the crust will crisp up again.\n- **The joy of sharing:** a cake usually costs only a few coins; a bag for the office or the family is the simplest winter treat.\n\n## The warmth of one cake\n\nThe lovable thing about red bean cakes is that they never need a special reason. You are hungry after school, tired after work, the weather suddenly turns cold, or you just happen to pass by and see that familiar cart, and you stop.\n\nThis winter, go to the stall near your home, order one red bean and one cream, and ask the vendor: \"What do you call it?\" You may hear a story warmer than the cake.\n\nCover illustration: AI-generated illustration.\n\n## FAQ\n\n**Q: What is the difference between wheel cake and red bean cake?**\nA: They refer to the same snack; only regional habits differ. Wheel cake is more common in the north, red bean cake in the south, and some people say \"guan-a-kué\" in Taiwanese.\n\n**Q: Where does red bean cake come from?**\nA: It is generally believed to come from imagawayaki of Japan's Edo period, reportedly named after Imagawa Bridge in Kanda, Edo, where it was sold. It arrived in Taiwan during the Japanese colonial period and became localized.\n\n**Q: What is the best way to reheat red bean cake at home?**\nA: Use an oven or air fryer at medium-low heat for a few minutes to make the crust crisp again; a microwave tends to make it soft.\n\n---\nSource (Chinese original): Cute News — https://www.cutenews.tw/article/taiwan-red-bean-wheel-cake-names-winter",
+     "body_html": "<p>Translated from Cute News (cutenews.tw), a Taiwanese lifestyle site. As the cold northeast monsoon arrives, here is a look at a snack Taiwanese people argue about: what to call it.</p>\n<p>Once the northeast monsoon arrives, the line in front of that little street-corner cart probably gets longer again. Round iron molds sit in neat rows; the vendor pours in batter, adds the filling, covers it, flips it, and soon a batch of little golden cakes comes out.</p>\n<p>The question is: <strong>what do you call it?</strong> \"Wheel cake\" (車輪餅)? \"Red bean cake\" (紅豆餅)? Or \"guan-a-kué\" (管仔粿), as grandma says in Taiwanese?</p>\n<h2>One cake, many names</h2>\n<p>In recent years Threads has often had discussions about whether it should be called wheel cake or red bean cake. A vendor who has run a red bean cake stand for more than 30 years shared his front-line observation in a media interview: customers in the south more often say \"red bean cake\", people in the north mostly say \"wheel cake\", and some older folks use the Taiwanese name \"guan-a-kué\". He has called it red bean cake since he opened, but he understands it however the customer says it.</p>\n<p>Different names carry different local memories. <strong>Whatever you call it is the flavor of your own childhood</strong>, so there is no need to argue about who is right.</p>\n<h2>Starting from Edo's \"imagawayaki\"</h2>\n<p>The ancestor of this cake is generally believed to be the Japanese Edo-period confection <strong>\"imagawayaki\" (今川燒)</strong>. It was reportedly first sold near Imagawa Bridge in Kanda, Edo, hence the name; later, because its shape resembles a small drum, it was also called \"taikoyaki\" or \"taiko manju\". Even today, there are countless names for it across Japan.</p>\n<p>During the Japanese colonial period the snack came to Taiwan and gradually became local. Because it is round like a wheel, it was called wheel cake; because the classic filling is red bean, it was called red bean cake. This small cake got its Taiwanese names that way.</p>\n<h2>A Taiwanese flavor list</h2>\n<ul>\n<li><strong>Red bean:</strong> the eternal classic; good red bean paste has distinct beans and just the right sweetness.</li>\n<li><strong>Cream (custard):</strong> many people's childhood favorite; the best bite is the one that oozes out.</li>\n<li><strong>Taro:</strong> smooth and sweet; some stalls add small pieces of taro.</li>\n<li><strong>Shredded radish, cabbage:</strong> favorites of the savory camp; some add a quail egg or a little black pepper.</li>\n<li><strong>Creative flavors:</strong> chocolate, peanut, cheese, matcha red bean... every stall has its own surprises.</li>\n</ul>\n<h2>Watching the vendor work is soothing too</h2>\n<p>While you wait in line, watch the vendor's hands. Batter goes into a whole row of round iron molds, fillings are placed one mold at a time, then the other half of the batter is covered and flipped, quick and tidy, like playing a familiar song. Many stalls have run for decades; young owners become the \"uncle\" or \"auntie\" to regulars, and kids grow up and come back with their own kids.</p>\n<h2>Tips for buying red bean cakes</h2>\n<ul>\n<li><strong>Check the crust:</strong> fresh out of the mold, the crust is slightly crisp and has a thin crunchy \"skirt\" around the edge, which means the heat was right.</li>\n<li><strong>Best eaten on the spot:</strong> don't seal the paper bag tightly at first; let the steam escape so the crust doesn't turn soft.</li>\n<li><strong>Reheating at home:</strong> use an oven or air fryer at medium-low heat for a few minutes and the crust will crisp up again.</li>\n<li><strong>The joy of sharing:</strong> a cake usually costs only a few coins; a bag for the office or the family is the simplest winter treat.</li>\n</ul>\n<h2>The warmth of one cake</h2>\n<p>The lovable thing about red bean cakes is that they never need a special reason. You are hungry after school, tired after work, the weather suddenly turns cold, or you just happen to pass by and see that familiar cart, and you stop.</p>\n<p>This winter, go to the stall near your home, order one red bean and one cream, and ask the vendor: \"What do you call it?\" You may hear a story warmer than the cake.</p>\n<p>Cover illustration: AI-generated illustration.</p>\n<h2>FAQ</h2>\n<p><strong>Q: What is the difference between wheel cake and red bean cake?</strong>\nA: They refer to the same snack; only regional habits differ. Wheel cake is more common in the north, red bean cake in the south, and some people say \"guan-a-kué\" in Taiwanese.</p>\n<p><strong>Q: Where does red bean cake come from?</strong>\nA: It is generally believed to come from imagawayaki of Japan's Edo period, reportedly named after Imagawa Bridge in Kanda, Edo, where it was sold. It arrived in Taiwan during the Japanese colonial period and became localized.</p>\n<p><strong>Q: What is the best way to reheat red bean cake at home?</strong>\nA: Use an oven or air fryer at medium-low heat for a few minutes to make the crust crisp again; a microwave tends to make it soft.</p>\n<hr />\n<p>Source (Chinese original): Cute News — https://www.cutenews.tw/article/taiwan-red-bean-wheel-cake-names-winter</p>",
+     "tags": [
+      "Taiwan food",
+      "red bean cake",
+      "wheel cake",
+      "imagawayaki",
+      "street food",
+      "winter snacks"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796409220-taiwan-red-bean-wheel-cake-names-winter.jpg",
+       "role": "cover",
+       "alt": "Red bean wheel cakes (Cute News cover illustration)",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-15/cn-reddit-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/cn-reddit-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796409220-taiwan-red-bean-wheel-cake-names-winter.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/taiwan-red-bean-wheel-cake-names-winter",
+     "source_title": "你都叫它「車輪餅」還是「紅豆餅」？天冷就想買一顆的國民點心：從江戶「今川燒」到台灣街角，奶油、芋頭、蘿蔔絲口味一次聊",
+     "category": "美食趨勢"
+    }
+   ]
+  },
+  {
+   "id": "matters",
+   "name": "Matters",
+   "platform_url": "https://matters.town/",
+   "lang": "zh",
+   "anchor": "#matters",
+   "rules": "Matters 為長文社群，可貼 Markdown；轉載文請保留文末原文出處。品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "cn-matters",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "高雄港邊長出17公尺粉紅聖誕樹！2026高流聖誕趴「粉勾TREE」亮到2027/1/3：每半小時燈光音樂秀、旋轉木馬，聖誕連假15組音樂人免費開唱",
+     "body": "高雄港邊的冬夜，忽然多了一棵粉紅色的大聖誕樹。如果這個聖誕假期想找個地方走走，這篇整理了活動時間、燈光秀與免費演出，出門前可以先看一看。\n\n高雄的港邊，今年冬天變成粉紅色了！為了呼應**高雄流行音樂中心（高流）**五週年，**「2026 高流聖誕趴 KMC XMAS」**從 11 月 14 日一路亮到 **2027 年 1 月 3 日**，在珊瑚礁群與鯨魚堤岸一帶，豎起一棵 17 公尺高、又「粉」又「勾錐」的巨型聖誕樹**「粉勾 TREE」**，海景第一排就是最浪漫的冬日散步路線。\n\n## 17 公尺粉勾 TREE：每半小時一場燈光音樂秀\n\n據報導，粉勾 TREE 妝點超過 6 萬顆燈泡，搭配大量粉紅與銀色聖誕球，每天傍晚 17:30 亮燈，每半小時有一場約 3 分鐘的燈光音樂展演，主辦公告首場 18:00、末場 22:00（觀光局活動頁標示末場 22:30，實際以現場與主辦最新公告為準）。燈光倒映在港灣水面上，風一吹，整片海都在閃閃發亮。\n\n## 旋轉木馬、金色雪橇與聖誕特燈\n\n今年現場還新增了一座夢幻**旋轉木馬**和象徵祝福的**金色雪橇**，不過主辦特別提醒：聖誕佈置**僅供拍照，無法乘坐**。11 月 23 日起的「聖誕特燈」每天 17:30–23:00 點亮，礁群靠海側的路樹也一起換上節日造型。\n\n## 週末金光糖果市，聖誕連假還有 15 組音樂人\n\n**港灣聖誕趴．金光糖果市：**12 月 27 日前的每週六、日，以及 12/25–27，15:00–21:00，有品牌市集與街頭藝人互動快閃。\n\n**高流聖誕趴 × 聖誕市集：**12 月 25 日到 27 日，16:00–21:00（演出預計至 20:30），現場有「麋鹿造型帳篷」市集，並由麋先生、魏嘉瑩、洪佩瑜、鼓鼓 呂思緯、小男孩樂團、打倒三明治等 15 組音樂人接力演出，戶外賞燈與公告演出可免費參與，市集消費另計。\n\n主辦單位也分享，去年高流聖誕趴三日演出吸引超過 15 萬人次觀演，整個系列活動與市集期間超過 35 萬人次參與。今年點燈期間拉長到 51 天，平日晚上去人比較少，更能慢慢欣賞燈光倒映在海面上的樣子，也比較好拍出乾淨的照片。\n\n## 一日散步路線這樣排\n\n下午先到駁二藝術特區或鹽埕老街吃點心、逛小店，傍晚走到高流海音館一帶看夕陽，17:30 亮燈後等第一場燈光秀；接著沿著鯨魚堤岸散步，拍完旋轉木馬，再找個面海的位置聽音樂。高流位在鹽埕區，搭高雄輕軌在真愛碼頭站一帶下車就很方便，聖誕連假人多，建議多利用大眾運輸。\n\n如果是第一次來高流，也可以白天先逛逛海音館周邊的公共空間與港邊步道，看看建築像珊瑚礁一樣的造型，等天色慢慢暗下來，再迎接粉紅色的燈光。\n\n## 溫柔小提醒\n\n港邊入夜風大，記得帶件防風外套；場地禁菸，也請把垃圾帶走，讓海邊一直漂漂亮亮。燈光秀前後人潮較多，帶小朋友的家庭可以提早抵達找位置，別在最後一分鐘擠進人群。\n\n一棵粉紅色的聖誕樹、一片會發光的海，再加上一首喜歡的歌，就是港都最可愛的冬天。趁著年底，和重要的人一起去高流看海、看燈吧！Cute News 祝你聖誕快樂。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：2026 高流聖誕樹亮到什麼時候？**\nA：粉勾 TREE 從 2026 年 11 月 14 日亮到 2027 年 1 月 3 日，每天 17:30 亮燈。\n\n**Q：粉勾 TREE 燈光秀幾點？**\nA：每半小時一場、約 3 分鐘，主辦公告首場 18:00、末場 22:00；觀光局標示末場 22:30，以現場公告為準。\n\n**Q：高流聖誕趴要門票嗎？**\nA：戶外賞燈、市集與公告的音樂演出可免費參與，市集消費另計。\n\n---\n原文出處：Cute News 可愛媒體〈高雄港邊長出17公尺粉紅聖誕樹！2026高流聖誕趴「粉勾TREE」亮到2027/1/3：每半小時燈光音樂秀、旋轉木馬，聖誕連假15組音樂人免費開唱〉 https://www.cutenews.tw/article/kaohsiung-music-center-kmc-xmas-2026-pink-christmas-tree-harbor",
+     "body_format": "markdown",
+     "body_markdown": "高雄港邊的冬夜，忽然多了一棵粉紅色的大聖誕樹。如果這個聖誕假期想找個地方走走，這篇整理了活動時間、燈光秀與免費演出，出門前可以先看一看。\n\n高雄的港邊，今年冬天變成粉紅色了！為了呼應**高雄流行音樂中心（高流）**五週年，**「2026 高流聖誕趴 KMC XMAS」**從 11 月 14 日一路亮到 **2027 年 1 月 3 日**，在珊瑚礁群與鯨魚堤岸一帶，豎起一棵 17 公尺高、又「粉」又「勾錐」的巨型聖誕樹**「粉勾 TREE」**，海景第一排就是最浪漫的冬日散步路線。\n\n## 17 公尺粉勾 TREE：每半小時一場燈光音樂秀\n\n據報導，粉勾 TREE 妝點超過 6 萬顆燈泡，搭配大量粉紅與銀色聖誕球，每天傍晚 17:30 亮燈，每半小時有一場約 3 分鐘的燈光音樂展演，主辦公告首場 18:00、末場 22:00（觀光局活動頁標示末場 22:30，實際以現場與主辦最新公告為準）。燈光倒映在港灣水面上，風一吹，整片海都在閃閃發亮。\n\n## 旋轉木馬、金色雪橇與聖誕特燈\n\n今年現場還新增了一座夢幻**旋轉木馬**和象徵祝福的**金色雪橇**，不過主辦特別提醒：聖誕佈置**僅供拍照，無法乘坐**。11 月 23 日起的「聖誕特燈」每天 17:30–23:00 點亮，礁群靠海側的路樹也一起換上節日造型。\n\n## 週末金光糖果市，聖誕連假還有 15 組音樂人\n\n**港灣聖誕趴．金光糖果市：**12 月 27 日前的每週六、日，以及 12/25–27，15:00–21:00，有品牌市集與街頭藝人互動快閃。\n\n**高流聖誕趴 × 聖誕市集：**12 月 25 日到 27 日，16:00–21:00（演出預計至 20:30），現場有「麋鹿造型帳篷」市集，並由麋先生、魏嘉瑩、洪佩瑜、鼓鼓 呂思緯、小男孩樂團、打倒三明治等 15 組音樂人接力演出，戶外賞燈與公告演出可免費參與，市集消費另計。\n\n主辦單位也分享，去年高流聖誕趴三日演出吸引超過 15 萬人次觀演，整個系列活動與市集期間超過 35 萬人次參與。今年點燈期間拉長到 51 天，平日晚上去人比較少，更能慢慢欣賞燈光倒映在海面上的樣子，也比較好拍出乾淨的照片。\n\n## 一日散步路線這樣排\n\n下午先到駁二藝術特區或鹽埕老街吃點心、逛小店，傍晚走到高流海音館一帶看夕陽，17:30 亮燈後等第一場燈光秀；接著沿著鯨魚堤岸散步，拍完旋轉木馬，再找個面海的位置聽音樂。高流位在鹽埕區，搭高雄輕軌在真愛碼頭站一帶下車就很方便，聖誕連假人多，建議多利用大眾運輸。\n\n如果是第一次來高流，也可以白天先逛逛海音館周邊的公共空間與港邊步道，看看建築像珊瑚礁一樣的造型，等天色慢慢暗下來，再迎接粉紅色的燈光。\n\n## 溫柔小提醒\n\n港邊入夜風大，記得帶件防風外套；場地禁菸，也請把垃圾帶走，讓海邊一直漂漂亮亮。燈光秀前後人潮較多，帶小朋友的家庭可以提早抵達找位置，別在最後一分鐘擠進人群。\n\n一棵粉紅色的聖誕樹、一片會發光的海，再加上一首喜歡的歌，就是港都最可愛的冬天。趁著年底，和重要的人一起去高流看海、看燈吧！Cute News 祝你聖誕快樂。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：2026 高流聖誕樹亮到什麼時候？**\nA：粉勾 TREE 從 2026 年 11 月 14 日亮到 2027 年 1 月 3 日，每天 17:30 亮燈。\n\n**Q：粉勾 TREE 燈光秀幾點？**\nA：每半小時一場、約 3 分鐘，主辦公告首場 18:00、末場 22:00；觀光局標示末場 22:30，以現場公告為準。\n\n**Q：高流聖誕趴要門票嗎？**\nA：戶外賞燈、市集與公告的音樂演出可免費參與，市集消費另計。\n\n---\n原文出處：Cute News 可愛媒體〈高雄港邊長出17公尺粉紅聖誕樹！2026高流聖誕趴「粉勾TREE」亮到2027/1/3：每半小時燈光音樂秀、旋轉木馬，聖誕連假15組音樂人免費開唱〉 https://www.cutenews.tw/article/kaohsiung-music-center-kmc-xmas-2026-pink-christmas-tree-harbor",
+     "body_html": "<p>高雄港邊的冬夜，忽然多了一棵粉紅色的大聖誕樹。如果這個聖誕假期想找個地方走走，這篇整理了活動時間、燈光秀與免費演出，出門前可以先看一看。</p>\n<p>高雄的港邊，今年冬天變成粉紅色了！為了呼應<strong>高雄流行音樂中心（高流）</strong>五週年，<strong>「2026 高流聖誕趴 KMC XMAS」</strong>從 11 月 14 日一路亮到 <strong>2027 年 1 月 3 日</strong>，在珊瑚礁群與鯨魚堤岸一帶，豎起一棵 17 公尺高、又「粉」又「勾錐」的巨型聖誕樹<strong>「粉勾 TREE」</strong>，海景第一排就是最浪漫的冬日散步路線。</p>\n<h2>17 公尺粉勾 TREE：每半小時一場燈光音樂秀</h2>\n<p>據報導，粉勾 TREE 妝點超過 6 萬顆燈泡，搭配大量粉紅與銀色聖誕球，每天傍晚 17:30 亮燈，每半小時有一場約 3 分鐘的燈光音樂展演，主辦公告首場 18:00、末場 22:00（觀光局活動頁標示末場 22:30，實際以現場與主辦最新公告為準）。燈光倒映在港灣水面上，風一吹，整片海都在閃閃發亮。</p>\n<h2>旋轉木馬、金色雪橇與聖誕特燈</h2>\n<p>今年現場還新增了一座夢幻<strong>旋轉木馬</strong>和象徵祝福的<strong>金色雪橇</strong>，不過主辦特別提醒：聖誕佈置<strong>僅供拍照，無法乘坐</strong>。11 月 23 日起的「聖誕特燈」每天 17:30–23:00 點亮，礁群靠海側的路樹也一起換上節日造型。</p>\n<h2>週末金光糖果市，聖誕連假還有 15 組音樂人</h2>\n<p><strong>港灣聖誕趴．金光糖果市：</strong>12 月 27 日前的每週六、日，以及 12/25–27，15:00–21:00，有品牌市集與街頭藝人互動快閃。</p>\n<p><strong>高流聖誕趴 × 聖誕市集：</strong>12 月 25 日到 27 日，16:00–21:00（演出預計至 20:30），現場有「麋鹿造型帳篷」市集，並由麋先生、魏嘉瑩、洪佩瑜、鼓鼓 呂思緯、小男孩樂團、打倒三明治等 15 組音樂人接力演出，戶外賞燈與公告演出可免費參與，市集消費另計。</p>\n<p>主辦單位也分享，去年高流聖誕趴三日演出吸引超過 15 萬人次觀演，整個系列活動與市集期間超過 35 萬人次參與。今年點燈期間拉長到 51 天，平日晚上去人比較少，更能慢慢欣賞燈光倒映在海面上的樣子，也比較好拍出乾淨的照片。</p>\n<h2>一日散步路線這樣排</h2>\n<p>下午先到駁二藝術特區或鹽埕老街吃點心、逛小店，傍晚走到高流海音館一帶看夕陽，17:30 亮燈後等第一場燈光秀；接著沿著鯨魚堤岸散步，拍完旋轉木馬，再找個面海的位置聽音樂。高流位在鹽埕區，搭高雄輕軌在真愛碼頭站一帶下車就很方便，聖誕連假人多，建議多利用大眾運輸。</p>\n<p>如果是第一次來高流，也可以白天先逛逛海音館周邊的公共空間與港邊步道，看看建築像珊瑚礁一樣的造型，等天色慢慢暗下來，再迎接粉紅色的燈光。</p>\n<h2>溫柔小提醒</h2>\n<p>港邊入夜風大，記得帶件防風外套；場地禁菸，也請把垃圾帶走，讓海邊一直漂漂亮亮。燈光秀前後人潮較多，帶小朋友的家庭可以提早抵達找位置，別在最後一分鐘擠進人群。</p>\n<p>一棵粉紅色的聖誕樹、一片會發光的海，再加上一首喜歡的歌，就是港都最可愛的冬天。趁著年底，和重要的人一起去高流看海、看燈吧！Cute News 祝你聖誕快樂。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：2026 高流聖誕樹亮到什麼時候？</strong>\nA：粉勾 TREE 從 2026 年 11 月 14 日亮到 2027 年 1 月 3 日，每天 17:30 亮燈。</p>\n<p><strong>Q：粉勾 TREE 燈光秀幾點？</strong>\nA：每半小時一場、約 3 分鐘，主辦公告首場 18:00、末場 22:00；觀光局標示末場 22:30，以現場公告為準。</p>\n<p><strong>Q：高流聖誕趴要門票嗎？</strong>\nA：戶外賞燈、市集與公告的音樂演出可免費參與，市集消費另計。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈高雄港邊長出17公尺粉紅聖誕樹！2026高流聖誕趴「粉勾TREE」亮到2027/1/3：每半小時燈光音樂秀、旋轉木馬，聖誕連假15組音樂人免費開唱〉 https://www.cutenews.tw/article/kaohsiung-music-center-kmc-xmas-2026-pink-christmas-tree-harbor</p>",
+     "tags": [
+      "高流聖誕趴",
+      "粉勾TREE",
+      "高雄聖誕樹",
+      "高雄流行音樂中心",
+      "KMC XMAS",
+      "高雄聖誕節",
+      "港灣聖誕趴",
+      "金光糖果市"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796754543-kaohsiung-music-center-kmc-xmas-2026-pink-christmas-tree-har.jpg",
+       "role": "cover",
+       "alt": "高雄港邊長出17公尺粉紅聖誕樹！2026高流聖誕趴「粉勾TREE」亮到2027/1/3：每半小時燈光音樂秀、旋轉木馬，聖誕連假15組音樂人免費開唱",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-15/cn-matters-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/cn-matters-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796754543-kaohsiung-music-center-kmc-xmas-2026-pink-christmas-tree-har.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/kaohsiung-music-center-kmc-xmas-2026-pink-christmas-tree-harbor",
+     "source_title": "高雄港邊長出17公尺粉紅聖誕樹！2026高流聖誕趴「粉勾TREE」亮到2027/1/3：每半小時燈光音樂秀、旋轉木馬，聖誕連假15組音樂人免費開唱",
+     "category": "旅遊資訊"
+    }
+   ]
+  },
+  {
+   "id": "mobile01",
+   "name": "Mobile01",
+   "platform_url": "https://www.mobile01.com/",
+   "lang": "zh",
+   "anchor": "#mobile01",
+   "rules": "Mobile01 各討論區禁止未經授權的廣告與業配；品牌文需在允許的版區以分享文形式發表，發文的人須自行加上與品牌的關係揭露，不要留購買連結洗版。版規不允許就不要發。",
+   "posts": [
+    {
+     "slot": "cn-mobile01",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "聲音也能「看見」！北美館《坂本龍一｜觀音．聽時》展到2027/3/14：7組裝置、水與霧的聲音，週六傍晚3個時段可預約0元票",
+     "body": "有些展覽不只是用眼睛看，還要用耳朵、用身體去感受。這篇整理了北美館坂本龍一展的展期、展出內容與預約方式，想安排週末行程的朋友可以參考。\n\n如果聲音可以「被看見」，會是什麼樣子？臺北市立美術館正在展出的《坂本龍一｜觀音．聽時》，把音樂從耳朵搬進了展場空間，讓人用整個身體去聽。展期從 2026 年 10 月 31 日到 2027 年 3 月 14 日，是年底很適合放慢腳步的一檔展覽。\n\n【這檔展覽看什麼？】\n\n坂本龍一 1952 年生於東京，音樂橫跨電子、古典、電影配樂與歌劇。這次展覽由日本策展人難波祐子策劃，聚焦他 2000 年代之後的「裝置音樂」，集結 7 組大型裝置與精選文獻，用聲音、影像、水、霧、氣象數據和電磁波等素材，探索人如何感受環境與時間。展覽也呈現他與高谷史郎、真鍋大度、阿比查邦・韋拉斯塔古等創作者的合作，讓音樂延伸成一種空間體驗。\n\n【展名「觀音．聽時」是什麼意思？】\n\n對照英文副標「seeing sound, hearing time」，「觀音」可以理解為「看見聲音」，「聽時」則是「聆聽時間」。坂本龍一 1978 年發表首張個人專輯《千刀》，同年和夥伴組成 Yellow Magic Orchestra；多年後，他把創作重心之一放在「聲音如何與空間、自然和時間相遇」，也持續關注環境與共生的議題。這檔展覽，就像是邀請觀眾走進他思考的現場。\n\n【怎麼預約？有免費時段嗎？】\n\n本展採網路預約制，使用 OPENTIX 電子票，並保留少量現場候補名額。票價依北美館公告：一般民眾 30 元，六歲以上學生與臺北市民等 15 元，符合資格者免費；另外每週六 17:00、18:00、19:00 三個入場時段，所有觀眾都可預約 0 元票，免費入場也必須先預約。每個帳號同一時段最多預約 4 張，不分年齡每人一票。\n\n預約場次會分批開放：北美館公告 2027/1/5 至 2/14 場次已於 12/3 開放，2/16 至 3/14 場次則預計在 2027/1/5 上午 10:00 開放。開放時間為週二至週五、週日 09:30–17:30，週六延長到 20:30，週一休館；逾時報到須改排現場候補。\n\n【看展前的小提醒】\n\n一、不提供導覽服務，可先下載導覽手冊或使用語音導覽（需自備耳機）。\n\n二、展場不能飲食，大型包包與雙肩背包需寄物，也請勿使用閃光燈、三腳架或自拍棒。\n\n三、票券限入場一次，離場後再進場須重新候補。\n\n【可以怎麼安排這一天？】\n\n如果你想避開人潮，可以挑平日上午的場次；如果想邊看展邊享受傍晚的氛圍，週六晚間的免費時段是不錯的選擇，但名額熱門，記得提早上 OPENTIX 查看。北美館位在中山北路三段、圓山一帶，看完展後可以順路到附近散步，讓耳朵與眼睛都休息一下。看展時請把手機調成靜音，這樣你會更容易聽見作品本身的聲音。\n\n【聽見安靜，也是一種美學】\n\n這樣的展覽不需要懂太多藝術史。你只要放慢呼吸，聽水滴落下的聲音，看霧氣在光裡漂浮，就已經是在欣賞。年底忙碌，找一個週六的傍晚，去聽一場不太吵的展覽吧。Cute News 相信，美有時不是看見了什麼，而是終於安靜下來。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：坂本龍一展覽到什麼時候？\nA：《坂本龍一｜觀音．聽時》展期為 2026 年 10 月 31 日至 2027 年 3 月 14 日，地點在臺北市立美術館一樓 1A、1B 展覽室。\n\nQ：要怎麼預約？有免費票嗎？\nA：本展採 OPENTIX 網路預約制，並保留少量現場候補；每週六 17:00、18:00、19:00 三個入場時段，所有觀眾皆可預約 0 元票，其他免費資格請依北美館官網公告。\n\nQ：可以現場購票嗎？\nA：可以，但現場候補名額有限且不保證入場，建議先完成網路預約；實際規定請以北美館最新公告為準。\n\n原文出處：Cute News 可愛媒體〈聲音也能「看見」！北美館《坂本龍一｜觀音．聽時》展到2027/3/14：7組裝置、水與霧的聲音，週六傍晚3個時段可預約0元票〉 https://www.cutenews.tw/article/ryuichi-sakamoto-seeing-sound-hearing-time-tfam-2026",
+     "body_format": "plain",
+     "body_markdown": "有些展覽不只是用眼睛看，還要用耳朵、用身體去感受。這篇整理了北美館坂本龍一展的展期、展出內容與預約方式，想安排週末行程的朋友可以參考。\n\n如果聲音可以「被看見」，會是什麼樣子？臺北市立美術館正在展出的《坂本龍一｜觀音．聽時》，把音樂從耳朵搬進了展場空間，讓人用整個身體去聽。展期從 2026 年 10 月 31 日到 **2027 年 3 月 14 日**，是年底很適合放慢腳步的一檔展覽。\n\n## 這檔展覽看什麼？\n\n坂本龍一 1952 年生於東京，音樂橫跨電子、古典、電影配樂與歌劇。這次展覽由日本策展人難波祐子策劃，聚焦他 2000 年代之後的「裝置音樂」，集結 **7 組大型裝置**與精選文獻，用聲音、影像、水、霧、氣象數據和電磁波等素材，探索人如何感受環境與時間。展覽也呈現他與高谷史郎、真鍋大度、阿比查邦・韋拉斯塔古等創作者的合作，讓音樂延伸成一種空間體驗。\n\n## 展名「觀音．聽時」是什麼意思？\n\n對照英文副標「seeing sound, hearing time」，「觀音」可以理解為「看見聲音」，「聽時」則是「聆聽時間」。坂本龍一 1978 年發表首張個人專輯《千刀》，同年和夥伴組成 Yellow Magic Orchestra；多年後，他把創作重心之一放在「聲音如何與空間、自然和時間相遇」，也持續關注環境與共生的議題。這檔展覽，就像是邀請觀眾走進他思考的現場。\n\n## 怎麼預約？有免費時段嗎？\n\n本展採**網路預約制**，使用 OPENTIX 電子票，並保留少量現場候補名額。票價依北美館公告：一般民眾 30 元，六歲以上學生與臺北市民等 15 元，符合資格者免費；另外**每週六 17:00、18:00、19:00 三個入場時段，所有觀眾都可預約 0 元票**，免費入場也必須先預約。每個帳號同一時段最多預約 4 張，不分年齡每人一票。\n\n預約場次會分批開放：北美館公告 2027/1/5 至 2/14 場次已於 12/3 開放，2/16 至 3/14 場次則預計在 2027/1/5 上午 10:00 開放。開放時間為週二至週五、週日 09:30–17:30，週六延長到 20:30，週一休館；逾時報到須改排現場候補。\n\n## 看展前的小提醒\n\n一、不提供導覽服務，可先下載導覽手冊或使用語音導覽（需自備耳機）。\n\n二、展場不能飲食，大型包包與雙肩背包需寄物，也請勿使用閃光燈、三腳架或自拍棒。\n\n三、票券限入場一次，離場後再進場須重新候補。\n\n## 可以怎麼安排這一天？\n\n如果你想避開人潮，可以挑平日上午的場次；如果想邊看展邊享受傍晚的氛圍，週六晚間的免費時段是不錯的選擇，但名額熱門，記得提早上 OPENTIX 查看。北美館位在中山北路三段、圓山一帶，看完展後可以順路到附近散步，讓耳朵與眼睛都休息一下。看展時請把手機調成靜音，這樣你會更容易聽見作品本身的聲音。\n\n## 聽見安靜，也是一種美學\n\n這樣的展覽不需要懂太多藝術史。你只要放慢呼吸，聽水滴落下的聲音，看霧氣在光裡漂浮，就已經是在欣賞。年底忙碌，找一個週六的傍晚，去聽一場不太吵的展覽吧。Cute News 相信，美有時不是看見了什麼，而是終於安靜下來。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：坂本龍一展覽到什麼時候？**\nA：《坂本龍一｜觀音．聽時》展期為 2026 年 10 月 31 日至 2027 年 3 月 14 日，地點在臺北市立美術館一樓 1A、1B 展覽室。\n\n**Q：要怎麼預約？有免費票嗎？**\nA：本展採 OPENTIX 網路預約制，並保留少量現場候補；每週六 17:00、18:00、19:00 三個入場時段，所有觀眾皆可預約 0 元票，其他免費資格請依北美館官網公告。\n\n**Q：可以現場購票嗎？**\nA：可以，但現場候補名額有限且不保證入場，建議先完成網路預約；實際規定請以北美館最新公告為準。\n\n---\n原文出處：Cute News 可愛媒體〈聲音也能「看見」！北美館《坂本龍一｜觀音．聽時》展到2027/3/14：7組裝置、水與霧的聲音，週六傍晚3個時段可預約0元票〉 https://www.cutenews.tw/article/ryuichi-sakamoto-seeing-sound-hearing-time-tfam-2026",
+     "body_html": "<p>有些展覽不只是用眼睛看，還要用耳朵、用身體去感受。這篇整理了北美館坂本龍一展的展期、展出內容與預約方式，想安排週末行程的朋友可以參考。</p>\n<p>如果聲音可以「被看見」，會是什麼樣子？臺北市立美術館正在展出的《坂本龍一｜觀音．聽時》，把音樂從耳朵搬進了展場空間，讓人用整個身體去聽。展期從 2026 年 10 月 31 日到 <strong>2027 年 3 月 14 日</strong>，是年底很適合放慢腳步的一檔展覽。</p>\n<h2>這檔展覽看什麼？</h2>\n<p>坂本龍一 1952 年生於東京，音樂橫跨電子、古典、電影配樂與歌劇。這次展覽由日本策展人難波祐子策劃，聚焦他 2000 年代之後的「裝置音樂」，集結 <strong>7 組大型裝置</strong>與精選文獻，用聲音、影像、水、霧、氣象數據和電磁波等素材，探索人如何感受環境與時間。展覽也呈現他與高谷史郎、真鍋大度、阿比查邦・韋拉斯塔古等創作者的合作，讓音樂延伸成一種空間體驗。</p>\n<h2>展名「觀音．聽時」是什麼意思？</h2>\n<p>對照英文副標「seeing sound, hearing time」，「觀音」可以理解為「看見聲音」，「聽時」則是「聆聽時間」。坂本龍一 1978 年發表首張個人專輯《千刀》，同年和夥伴組成 Yellow Magic Orchestra；多年後，他把創作重心之一放在「聲音如何與空間、自然和時間相遇」，也持續關注環境與共生的議題。這檔展覽，就像是邀請觀眾走進他思考的現場。</p>\n<h2>怎麼預約？有免費時段嗎？</h2>\n<p>本展採<strong>網路預約制</strong>，使用 OPENTIX 電子票，並保留少量現場候補名額。票價依北美館公告：一般民眾 30 元，六歲以上學生與臺北市民等 15 元，符合資格者免費；另外<strong>每週六 17:00、18:00、19:00 三個入場時段，所有觀眾都可預約 0 元票</strong>，免費入場也必須先預約。每個帳號同一時段最多預約 4 張，不分年齡每人一票。</p>\n<p>預約場次會分批開放：北美館公告 2027/1/5 至 2/14 場次已於 12/3 開放，2/16 至 3/14 場次則預計在 2027/1/5 上午 10:00 開放。開放時間為週二至週五、週日 09:30–17:30，週六延長到 20:30，週一休館；逾時報到須改排現場候補。</p>\n<h2>看展前的小提醒</h2>\n<p>一、不提供導覽服務，可先下載導覽手冊或使用語音導覽（需自備耳機）。</p>\n<p>二、展場不能飲食，大型包包與雙肩背包需寄物，也請勿使用閃光燈、三腳架或自拍棒。</p>\n<p>三、票券限入場一次，離場後再進場須重新候補。</p>\n<h2>可以怎麼安排這一天？</h2>\n<p>如果你想避開人潮，可以挑平日上午的場次；如果想邊看展邊享受傍晚的氛圍，週六晚間的免費時段是不錯的選擇，但名額熱門，記得提早上 OPENTIX 查看。北美館位在中山北路三段、圓山一帶，看完展後可以順路到附近散步，讓耳朵與眼睛都休息一下。看展時請把手機調成靜音，這樣你會更容易聽見作品本身的聲音。</p>\n<h2>聽見安靜，也是一種美學</h2>\n<p>這樣的展覽不需要懂太多藝術史。你只要放慢呼吸，聽水滴落下的聲音，看霧氣在光裡漂浮，就已經是在欣賞。年底忙碌，找一個週六的傍晚，去聽一場不太吵的展覽吧。Cute News 相信，美有時不是看見了什麼，而是終於安靜下來。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：坂本龍一展覽到什麼時候？</strong>\nA：《坂本龍一｜觀音．聽時》展期為 2026 年 10 月 31 日至 2027 年 3 月 14 日，地點在臺北市立美術館一樓 1A、1B 展覽室。</p>\n<p><strong>Q：要怎麼預約？有免費票嗎？</strong>\nA：本展採 OPENTIX 網路預約制，並保留少量現場候補；每週六 17:00、18:00、19:00 三個入場時段，所有觀眾皆可預約 0 元票，其他免費資格請依北美館官網公告。</p>\n<p><strong>Q：可以現場購票嗎？</strong>\nA：可以，但現場候補名額有限且不保證入場，建議先完成網路預約；實際規定請以北美館最新公告為準。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈聲音也能「看見」！北美館《坂本龍一｜觀音．聽時》展到2027/3/14：7組裝置、水與霧的聲音，週六傍晚3個時段可預約0元票〉 https://www.cutenews.tw/article/ryuichi-sakamoto-seeing-sound-hearing-time-tfam-2026</p>",
+     "tags": [
+      "坂本龍一展",
+      "觀音聽時",
+      "北美館展覽",
+      "臺北市立美術館",
+      "裝置音樂",
+      "台北看展",
+      "免費展覽",
+      "OPENTIX預約"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796495250-ryuichi-sakamoto-seeing-sound-hearing-time-tfam-2026.jpg",
+       "role": "cover",
+       "alt": "聲音也能「看見」！北美館《坂本龍一｜觀音．聽時》展到2027/3/14：7組裝置、水與霧的聲音，週六傍晚3個時段可預約0元票",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-15/cn-mobile01-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/cn-mobile01-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796495250-ryuichi-sakamoto-seeing-sound-hearing-time-tfam-2026.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/ryuichi-sakamoto-seeing-sound-hearing-time-tfam-2026",
+     "source_title": "聲音也能「看見」！北美館《坂本龍一｜觀音．聽時》展到2027/3/14：7組裝置、水與霧的聲音，週六傍晚3個時段可預約0元票",
+     "category": "美學養成"
+    }
+   ]
+  },
+  {
+   "id": "pixnet",
+   "name": "PIXNET 痞客邦（主帳號）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet",
+   "rules": "部落格文章；可用「複製 HTML」貼到 HTML 模式。轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "cn-pixnet",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "常玉的粉紅色只看到12/31！富邦美術館「富邦典藏展-常玉」最後倒數：〈白蓮〉〈一帆風順〉等粉紅時期油畫，3個小方法看懂留白與線條，預約提醒一次整理",
+     "body": "喜歡畫作裡那一抹粉紅的朋友，這篇整理了富邦美術館常玉展的最後展期與看展小方法，提醒你在年底前把這場展覽排進行程。\n\n如果你喜歡溫柔的粉紅色、簡單的線條和安靜的畫面，那這個名字一定要認識：常玉（Sanyu，1895–1966）。位在台北信義區的富邦美術館，從 2025 年 12 月 24 日起在 3 樓星光展廳推出「富邦典藏展-常玉」，展期到 2026 年 12 月 31 日——也就是說，只剩下最後不到三週了。年底前想替自己安排一場美感約會，這裡是很好的選擇。\n\n【常玉是誰？】\n\n常玉是 20 世紀初重要的華人藝術家，出生於四川，年輕時遠赴巴黎，在那裡生活、創作直到晚年。富邦美術館的展覽介紹寫道，常玉以簡約而深邃的筆觸捕捉自然的靜謐，透過形式與色彩探索內在的力量，作品跨越文化藩籬，兼具美學與歷史的詩意。他的畫常常只有幾條線、幾塊顏色，卻讓人越看越安靜。\n\n【這次可以看什麼？「粉紅時期」的溫柔】\n\n依 ARTTAIWAN 引用富邦 2025 年 11 月的新聞稿，這個展廳聚焦常玉最具辨識度的「粉紅時期」，集中公開 1929 年到 1930 年代鮮少露面的 10 多件早期油畫，其中包括大家比較熟悉的〈白蓮〉和〈一帆風順〉，也有他風格鮮明的花卉靜物與動物系列。\n\n看常玉的畫，有三個小小的欣賞方法：\n\n1. 看留白：畫面上大片的粉紅或米色不是「空」，而是讓主角呼吸的空間，很像東方水墨的留白。\n\n2. 看線條：花瓶、花枝、動物的輪廓常常一筆帶過，簡單卻有力量，試著用眼睛跟著線條走一遍。\n\n3. 看小與大：常玉很愛把小小的動物放在廣闊的背景裡，站遠一點看，會感受到一種孤單又自在的詩意。\n\n欣賞的時候不用急著看說明牌，先讓眼睛停在畫面上一分鐘，問問自己：這幅畫讓我想到什麼季節、什麼心情？等心裡有了答案，再去讀作品名稱和年代，常常會有「原來如此」的驚喜。看完之後，也可以在手機記事本寫下一句最喜歡的畫和原因，這就是屬於你的小小觀展筆記。\n\n【一張票，看兩個展廳】\n\n富邦典藏展的紀念收藏全票以常玉〈嬉戲的雙馬〉為靈感設計，一張票分成日光、星光兩個入場聯，所以同一張票也能看隔壁日光展廳的「富邦典藏展-共鳴：光、愛與色彩的交響」（同樣展到 12/31）。富邦美術館 12 月 12 日也剛推出《現代藝術百年：莫內到馬諦斯》，可以排在同一天慢慢逛。\n\n【參觀資訊與預約提醒】\n\n富邦美術館位於台北市信義區松高路 79 號，從捷運市政府站 3 號出口步行約 9 分鐘；開放時間每天 11:00–18:00，17:30 最後入場。富邦典藏展進場採預約制，請先用官網展頁的 QR Code 連到預約平台完成預約。依 ARTTAIWAN 整理，典藏展全票 500 元，另有台北市民優惠票、愛心票與 12 年國教票，優惠票種限現場購買。展期最後幾週週末人潮可能較多，建議提早預約，實際票價與規定以館方公告為準。\n\n年底總是忙忙碌碌，給自己一個下午，站在常玉的粉紅色前發一會兒呆吧。美感不一定要很懂，喜歡就是最好的開始。Cute News 陪你把這一年的最後幾週，過得溫柔一點。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：富邦美術館常玉展展到什麼時候？\nA：「富邦典藏展-常玉」展期到 2026 年 12 月 31 日，地點在富邦美術館 3 樓星光展廳。\n\nQ：需要預約嗎？\nA：需要。富邦典藏展進場採預約制，請用官網展頁 QR Code 連到預約平台完成預約，另須購票。\n\nQ：票價多少？\nA：依 ARTTAIWAN 整理，典藏展全票 500 元，一張票可看日光與星光兩個展廳；另有優惠票種限現場購買，以館方公告為準。\n\n原文出處：Cute News 可愛媒體〈常玉的粉紅色只看到12/31！富邦美術館「富邦典藏展-常玉」最後倒數：〈白蓮〉〈一帆風順〉等粉紅時期油畫，3個小方法看懂留白與線條，預約提醒一次整理〉 https://www.cutenews.tw/article/fubon-art-museum-sanyu-collection-exhibition-final-weeks-dec-31",
+     "body_format": "plain",
+     "body_markdown": "喜歡畫作裡那一抹粉紅的朋友，這篇整理了富邦美術館常玉展的最後展期與看展小方法，提醒你在年底前把這場展覽排進行程。\n\n如果你喜歡溫柔的粉紅色、簡單的線條和安靜的畫面，那這個名字一定要認識：常玉（Sanyu，1895–1966）。位在台北信義區的富邦美術館，從 2025 年 12 月 24 日起在 3 樓星光展廳推出「富邦典藏展-常玉」，展期到 2026 年 12 月 31 日——也就是說，只剩下最後不到三週了。年底前想替自己安排一場美感約會，這裡是很好的選擇。\n\n## 常玉是誰？\n\n常玉是 20 世紀初重要的華人藝術家，出生於四川，年輕時遠赴巴黎，在那裡生活、創作直到晚年。富邦美術館的展覽介紹寫道，常玉以簡約而深邃的筆觸捕捉自然的靜謐，透過形式與色彩探索內在的力量，作品跨越文化藩籬，兼具美學與歷史的詩意。他的畫常常只有幾條線、幾塊顏色，卻讓人越看越安靜。\n\n## 這次可以看什麼？「粉紅時期」的溫柔\n\n依 ARTTAIWAN 引用富邦 2025 年 11 月的新聞稿，這個展廳聚焦常玉最具辨識度的「粉紅時期」，集中公開 1929 年到 1930 年代鮮少露面的 10 多件早期油畫，其中包括大家比較熟悉的〈白蓮〉和〈一帆風順〉，也有他風格鮮明的花卉靜物與動物系列。\n\n看常玉的畫，有三個小小的欣賞方法：\n\n**1. 看留白：**畫面上大片的粉紅或米色不是「空」，而是讓主角呼吸的空間，很像東方水墨的留白。\n\n**2. 看線條：**花瓶、花枝、動物的輪廓常常一筆帶過，簡單卻有力量，試著用眼睛跟著線條走一遍。\n\n**3. 看小與大：**常玉很愛把小小的動物放在廣闊的背景裡，站遠一點看，會感受到一種孤單又自在的詩意。\n\n欣賞的時候不用急著看說明牌，先讓眼睛停在畫面上一分鐘，問問自己：這幅畫讓我想到什麼季節、什麼心情？等心裡有了答案，再去讀作品名稱和年代，常常會有「原來如此」的驚喜。看完之後，也可以在手機記事本寫下一句最喜歡的畫和原因，這就是屬於你的小小觀展筆記。\n\n## 一張票，看兩個展廳\n\n富邦典藏展的紀念收藏全票以常玉〈嬉戲的雙馬〉為靈感設計，一張票分成日光、星光兩個入場聯，所以同一張票也能看隔壁日光展廳的「富邦典藏展-共鳴：光、愛與色彩的交響」（同樣展到 12/31）。富邦美術館 12 月 12 日也剛推出《現代藝術百年：莫內到馬諦斯》，可以排在同一天慢慢逛。\n\n## 參觀資訊與預約提醒\n\n富邦美術館位於台北市信義區松高路 79 號，從捷運市政府站 3 號出口步行約 9 分鐘；開放時間每天 11:00–18:00，17:30 最後入場。富邦典藏展進場採預約制，請先用官網展頁的 QR Code 連到預約平台完成預約。依 ARTTAIWAN 整理，典藏展全票 500 元，另有台北市民優惠票、愛心票與 12 年國教票，優惠票種限現場購買。展期最後幾週週末人潮可能較多，建議提早預約，實際票價與規定以館方公告為準。\n\n年底總是忙忙碌碌，給自己一個下午，站在常玉的粉紅色前發一會兒呆吧。美感不一定要很懂，喜歡就是最好的開始。Cute News 陪你把這一年的最後幾週，過得溫柔一點。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：富邦美術館常玉展展到什麼時候？**\nA：「富邦典藏展-常玉」展期到 2026 年 12 月 31 日，地點在富邦美術館 3 樓星光展廳。\n\n**Q：需要預約嗎？**\nA：需要。富邦典藏展進場採預約制，請用官網展頁 QR Code 連到預約平台完成預約，另須購票。\n\n**Q：票價多少？**\nA：依 ARTTAIWAN 整理，典藏展全票 500 元，一張票可看日光與星光兩個展廳；另有優惠票種限現場購買，以館方公告為準。\n\n---\n原文出處：Cute News 可愛媒體〈常玉的粉紅色只看到12/31！富邦美術館「富邦典藏展-常玉」最後倒數：〈白蓮〉〈一帆風順〉等粉紅時期油畫，3個小方法看懂留白與線條，預約提醒一次整理〉 https://www.cutenews.tw/article/fubon-art-museum-sanyu-collection-exhibition-final-weeks-dec-31",
+     "body_html": "<p>喜歡畫作裡那一抹粉紅的朋友，這篇整理了富邦美術館常玉展的最後展期與看展小方法，提醒你在年底前把這場展覽排進行程。</p>\n<p>如果你喜歡溫柔的粉紅色、簡單的線條和安靜的畫面，那這個名字一定要認識：常玉（Sanyu，1895–1966）。位在台北信義區的富邦美術館，從 2025 年 12 月 24 日起在 3 樓星光展廳推出「富邦典藏展-常玉」，展期到 2026 年 12 月 31 日——也就是說，只剩下最後不到三週了。年底前想替自己安排一場美感約會，這裡是很好的選擇。</p>\n<h2>常玉是誰？</h2>\n<p>常玉是 20 世紀初重要的華人藝術家，出生於四川，年輕時遠赴巴黎，在那裡生活、創作直到晚年。富邦美術館的展覽介紹寫道，常玉以簡約而深邃的筆觸捕捉自然的靜謐，透過形式與色彩探索內在的力量，作品跨越文化藩籬，兼具美學與歷史的詩意。他的畫常常只有幾條線、幾塊顏色，卻讓人越看越安靜。</p>\n<h2>這次可以看什麼？「粉紅時期」的溫柔</h2>\n<p>依 ARTTAIWAN 引用富邦 2025 年 11 月的新聞稿，這個展廳聚焦常玉最具辨識度的「粉紅時期」，集中公開 1929 年到 1930 年代鮮少露面的 10 多件早期油畫，其中包括大家比較熟悉的〈白蓮〉和〈一帆風順〉，也有他風格鮮明的花卉靜物與動物系列。</p>\n<p>看常玉的畫，有三個小小的欣賞方法：</p>\n<p><strong>1. 看留白：</strong>畫面上大片的粉紅或米色不是「空」，而是讓主角呼吸的空間，很像東方水墨的留白。</p>\n<p><strong>2. 看線條：</strong>花瓶、花枝、動物的輪廓常常一筆帶過，簡單卻有力量，試著用眼睛跟著線條走一遍。</p>\n<p><strong>3. 看小與大：</strong>常玉很愛把小小的動物放在廣闊的背景裡，站遠一點看，會感受到一種孤單又自在的詩意。</p>\n<p>欣賞的時候不用急著看說明牌，先讓眼睛停在畫面上一分鐘，問問自己：這幅畫讓我想到什麼季節、什麼心情？等心裡有了答案，再去讀作品名稱和年代，常常會有「原來如此」的驚喜。看完之後，也可以在手機記事本寫下一句最喜歡的畫和原因，這就是屬於你的小小觀展筆記。</p>\n<h2>一張票，看兩個展廳</h2>\n<p>富邦典藏展的紀念收藏全票以常玉〈嬉戲的雙馬〉為靈感設計，一張票分成日光、星光兩個入場聯，所以同一張票也能看隔壁日光展廳的「富邦典藏展-共鳴：光、愛與色彩的交響」（同樣展到 12/31）。富邦美術館 12 月 12 日也剛推出《現代藝術百年：莫內到馬諦斯》，可以排在同一天慢慢逛。</p>\n<h2>參觀資訊與預約提醒</h2>\n<p>富邦美術館位於台北市信義區松高路 79 號，從捷運市政府站 3 號出口步行約 9 分鐘；開放時間每天 11:00–18:00，17:30 最後入場。富邦典藏展進場採預約制，請先用官網展頁的 QR Code 連到預約平台完成預約。依 ARTTAIWAN 整理，典藏展全票 500 元，另有台北市民優惠票、愛心票與 12 年國教票，優惠票種限現場購買。展期最後幾週週末人潮可能較多，建議提早預約，實際票價與規定以館方公告為準。</p>\n<p>年底總是忙忙碌碌，給自己一個下午，站在常玉的粉紅色前發一會兒呆吧。美感不一定要很懂，喜歡就是最好的開始。Cute News 陪你把這一年的最後幾週，過得溫柔一點。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：富邦美術館常玉展展到什麼時候？</strong>\nA：「富邦典藏展-常玉」展期到 2026 年 12 月 31 日，地點在富邦美術館 3 樓星光展廳。</p>\n<p><strong>Q：需要預約嗎？</strong>\nA：需要。富邦典藏展進場採預約制，請用官網展頁 QR Code 連到預約平台完成預約，另須購票。</p>\n<p><strong>Q：票價多少？</strong>\nA：依 ARTTAIWAN 整理，典藏展全票 500 元，一張票可看日光與星光兩個展廳；另有優惠票種限現場購買，以館方公告為準。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈常玉的粉紅色只看到12/31！富邦美術館「富邦典藏展-常玉」最後倒數：〈白蓮〉〈一帆風順〉等粉紅時期油畫，3個小方法看懂留白與線條，預約提醒一次整理〉 https://www.cutenews.tw/article/fubon-art-museum-sanyu-collection-exhibition-final-weeks-dec-31</p>",
+     "tags": [
+      "常玉",
+      "富邦美術館",
+      "富邦典藏展常玉",
+      "常玉粉紅時期",
+      "白蓮",
+      "一帆風順",
+      "台北看展",
+      "信義區展覽"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1797100480-fubon-art-museum-sanyu-collection-exhibition-final-weeks-dec.jpg",
+       "role": "cover",
+       "alt": "常玉的粉紅色只看到12/31！富邦美術館「富邦典藏展-常玉」最後倒數：〈白蓮〉〈一帆風順〉等粉紅時期油畫，3個小方法看懂留白與線條，預約提醒一次整理",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-15/cn-pixnet-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/cn-pixnet-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1797100480-fubon-art-museum-sanyu-collection-exhibition-final-weeks-dec.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/fubon-art-museum-sanyu-collection-exhibition-final-weeks-dec-31",
+     "source_title": "常玉的粉紅色只看到12/31！富邦美術館「富邦典藏展-常玉」最後倒數：〈白蓮〉〈一帆風順〉等粉紅時期油畫，3個小方法看懂留白與線條，預約提醒一次整理",
+     "category": "美學養成"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-2",
+   "name": "PIXNET:2（hsinyuisme@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-2",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-2",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "用了32年還是「一尾活龍」的吸塵器：從脆上的老家電故事，學會台灣人的惜物生活",
+     "body": "在這個什麼都追求「新款」的時代，一台用了三十多年的吸塵器，反而讓人特別有感觸。這篇故事從老家電出發，聊聊台灣人的惜物生活。\n\n你家是不是也有一台「怎麼用都用不壞」的老家電？可能是阿嬤廚房裡那台大同電鍋，也可能是客廳角落那台吹了十幾年還在轉的電風扇。最近在脆（Threads）上，就有一則關於老吸塵器的貼文，讓很多人看了會心一笑，也想起自己家裡那些默默陪伴多年的好夥伴。\n\n【32年前買的吸塵器，現在還是一尾活龍】\n\n根據聯合新聞網《科技玩家》在2026年11月4日的報導，一位網友在 Threads 分享，家裡有一台吸塵器已經用了32年，形容它「還是一尾活龍」、「真的世界好用」。這台吸塵器是家人在32年前以約4萬元購入，唯一的煩惱是年代太久遠，不知道去哪裡買替換用的集塵袋，只好上網求救。報導指出，從照片可看出品牌標示為「Lux ROYAL」，是瑞典品牌 Lux 的 Royal 系列。\n\n貼文一出，留言區瞬間變成大型「我家也有」現場。有人說老家也有一台差不多的，「除了重，沒有其他缺點」；也有人說媽媽堅持「再新再智慧的都比不上這台好用」。還有熱心網友提醒，可以拍下集塵器對接口的樣式、量好尺寸，再去找相容的集塵袋。看著大家你一言我一語，好像也看見了無數個台灣家庭打掃日的畫面。\n\n【惜物，是一種很台灣的溫柔】\n\n台灣人對「東西能修就修、能用就用」這件事，總有一份特別的感情。長輩常說「物件愛惜，才會長久」，一台電器用了三十年，背後其實是一個家庭三十年的日常：週末的大掃除、過年前的除舊布新、孩子長大搬出去又回來。老家電之所以讓人捨不得，不只是因為它好用，而是因為它裝著回憶。\n\nCute News 覺得，這就是台灣生活裡很可愛的地方。我們不一定追求最新、最潮，但會好好珍惜身邊陪伴我們的人事物。\n\n【讓老家電多陪你幾年的小撇步】\n\n・耗材先確認型號再買：集塵袋、濾網等耗材規格因機型而異，購買前先拍下機身型號與接口、量好尺寸，比較不容易買錯。\n・定期清潔濾網與刷頭：頭髮、灰塵卡在刷頭或濾網，會讓吸力變弱、馬達更吃力，養成每次用完簡單清理的習慣。\n・集塵袋別塞太滿：集塵袋太滿會影響吸力，看到變薄、破損或接縫鬆脫就該更換，避免灰塵跑進機身。\n・收納避開潮濕：台灣秋冬東北季風一來，北部濕氣重，電器盡量放在通風乾燥的地方。\n・找原廠或專業維修：老機器有異音、異味時先停用，請原廠或合格的維修師傅檢查，安全最重要。\n\n很多長輩也會分享自己的惜物心法：電扇入秋前先擦乾淨、套上防塵袋收好；電鍋外鍋用完就擦乾，不讓水垢堆積。這些看似瑣碎的小動作，正是家電能陪伴一家人好多年的祕密。\n\n【今天就去看看家裡的「老戰友」吧】\n\n下次打掃的時候，不妨多看那台老吸塵器、老電鍋一眼，跟它說聲辛苦了。也可以問問爸媽：「這台是什麼時候買的？」說不定會聽到一段你從來不知道的家庭小故事。惜物不只是省錢，更是一種把日子過得踏實又溫暖的方式。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：Threads 上那台用了32年的吸塵器是什麼品牌？\nA：依聯合新聞網《科技玩家》報導，照片中品牌標示為 Lux ROYAL，是瑞典品牌 Lux 的 Royal 系列，該系列已停產。\n\nQ：老吸塵器找不到集塵袋怎麼辦？\nA：可先拍下機型與對接口、量好尺寸，再尋找二手原廠品或副廠相容集塵袋；不同機型規格不一，購買前務必確認。\n\nQ：怎麼讓家電用得更久？\nA：定期清潔濾網與刷頭、耗材及時更換、存放在乾燥通風處，出現異音或異味時先停用並送專業維修。\n\n原文出處：Cute News 可愛媒體〈用了32年還是「一尾活龍」的吸塵器：從脆上的老家電故事，學會台灣人的惜物生活〉 https://www.cutenews.tw/article/lux-32-year-vacuum-cleaner-taiwan-cherish-things",
+     "body_format": "plain",
+     "body_markdown": "在這個什麼都追求「新款」的時代，一台用了三十多年的吸塵器，反而讓人特別有感觸。這篇故事從老家電出發，聊聊台灣人的惜物生活。\n\n你家是不是也有一台「怎麼用都用不壞」的老家電？可能是阿嬤廚房裡那台大同電鍋，也可能是客廳角落那台吹了十幾年還在轉的電風扇。最近在脆（Threads）上，就有一則關於老吸塵器的貼文，讓很多人看了會心一笑，也想起自己家裡那些默默陪伴多年的好夥伴。\n\n## 32年前買的吸塵器，現在還是一尾活龍\n\n根據聯合新聞網《科技玩家》在2026年11月4日的報導，一位網友在 Threads 分享，家裡有一台吸塵器已經用了32年，形容它「還是一尾活龍」、「真的世界好用」。這台吸塵器是家人在32年前以約4萬元購入，唯一的煩惱是年代太久遠，不知道去哪裡買替換用的集塵袋，只好上網求救。報導指出，從照片可看出品牌標示為「Lux ROYAL」，是瑞典品牌 Lux 的 Royal 系列。\n\n貼文一出，留言區瞬間變成大型「我家也有」現場。有人說老家也有一台差不多的，「除了重，沒有其他缺點」；也有人說媽媽堅持「再新再智慧的都比不上這台好用」。還有熱心網友提醒，可以拍下集塵器對接口的樣式、量好尺寸，再去找相容的集塵袋。看著大家你一言我一語，好像也看見了無數個台灣家庭打掃日的畫面。\n\n## 惜物，是一種很台灣的溫柔\n\n台灣人對「東西能修就修、能用就用」這件事，總有一份特別的感情。長輩常說「物件愛惜，才會長久」，一台電器用了三十年，背後其實是一個家庭三十年的日常：週末的大掃除、過年前的除舊布新、孩子長大搬出去又回來。老家電之所以讓人捨不得，不只是因為它好用，而是因為它裝著回憶。\n\nCute News 覺得，這就是台灣生活裡很可愛的地方。我們不一定追求最新、最潮，但會好好珍惜身邊陪伴我們的人事物。\n\n## 讓老家電多陪你幾年的小撇步\n\n- **耗材先確認型號再買：**集塵袋、濾網等耗材規格因機型而異，購買前先拍下機身型號與接口、量好尺寸，比較不容易買錯。\n- **定期清潔濾網與刷頭：**頭髮、灰塵卡在刷頭或濾網，會讓吸力變弱、馬達更吃力，養成每次用完簡單清理的習慣。\n- **集塵袋別塞太滿：**集塵袋太滿會影響吸力，看到變薄、破損或接縫鬆脫就該更換，避免灰塵跑進機身。\n- **收納避開潮濕：**台灣秋冬東北季風一來，北部濕氣重，電器盡量放在通風乾燥的地方。\n- **找原廠或專業維修：**老機器有異音、異味時先停用，請原廠或合格的維修師傅檢查，安全最重要。\n\n很多長輩也會分享自己的惜物心法：電扇入秋前先擦乾淨、套上防塵袋收好；電鍋外鍋用完就擦乾，不讓水垢堆積。這些看似瑣碎的小動作，正是家電能陪伴一家人好多年的祕密。\n\n## 今天就去看看家裡的「老戰友」吧\n\n下次打掃的時候，不妨多看那台老吸塵器、老電鍋一眼，跟它說聲辛苦了。也可以問問爸媽：「這台是什麼時候買的？」說不定會聽到一段你從來不知道的家庭小故事。惜物不只是省錢，更是一種把日子過得踏實又溫暖的方式。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：Threads 上那台用了32年的吸塵器是什麼品牌？**\nA：依聯合新聞網《科技玩家》報導，照片中品牌標示為 Lux ROYAL，是瑞典品牌 Lux 的 Royal 系列，該系列已停產。\n\n**Q：老吸塵器找不到集塵袋怎麼辦？**\nA：可先拍下機型與對接口、量好尺寸，再尋找二手原廠品或副廠相容集塵袋；不同機型規格不一，購買前務必確認。\n\n**Q：怎麼讓家電用得更久？**\nA：定期清潔濾網與刷頭、耗材及時更換、存放在乾燥通風處，出現異音或異味時先停用並送專業維修。\n\n---\n原文出處：Cute News 可愛媒體〈用了32年還是「一尾活龍」的吸塵器：從脆上的老家電故事，學會台灣人的惜物生活〉 https://www.cutenews.tw/article/lux-32-year-vacuum-cleaner-taiwan-cherish-things",
+     "body_html": "<p>在這個什麼都追求「新款」的時代，一台用了三十多年的吸塵器，反而讓人特別有感觸。這篇故事從老家電出發，聊聊台灣人的惜物生活。</p>\n<p>你家是不是也有一台「怎麼用都用不壞」的老家電？可能是阿嬤廚房裡那台大同電鍋，也可能是客廳角落那台吹了十幾年還在轉的電風扇。最近在脆（Threads）上，就有一則關於老吸塵器的貼文，讓很多人看了會心一笑，也想起自己家裡那些默默陪伴多年的好夥伴。</p>\n<h2>32年前買的吸塵器，現在還是一尾活龍</h2>\n<p>根據聯合新聞網《科技玩家》在2026年11月4日的報導，一位網友在 Threads 分享，家裡有一台吸塵器已經用了32年，形容它「還是一尾活龍」、「真的世界好用」。這台吸塵器是家人在32年前以約4萬元購入，唯一的煩惱是年代太久遠，不知道去哪裡買替換用的集塵袋，只好上網求救。報導指出，從照片可看出品牌標示為「Lux ROYAL」，是瑞典品牌 Lux 的 Royal 系列。</p>\n<p>貼文一出，留言區瞬間變成大型「我家也有」現場。有人說老家也有一台差不多的，「除了重，沒有其他缺點」；也有人說媽媽堅持「再新再智慧的都比不上這台好用」。還有熱心網友提醒，可以拍下集塵器對接口的樣式、量好尺寸，再去找相容的集塵袋。看著大家你一言我一語，好像也看見了無數個台灣家庭打掃日的畫面。</p>\n<h2>惜物，是一種很台灣的溫柔</h2>\n<p>台灣人對「東西能修就修、能用就用」這件事，總有一份特別的感情。長輩常說「物件愛惜，才會長久」，一台電器用了三十年，背後其實是一個家庭三十年的日常：週末的大掃除、過年前的除舊布新、孩子長大搬出去又回來。老家電之所以讓人捨不得，不只是因為它好用，而是因為它裝著回憶。</p>\n<p>Cute News 覺得，這就是台灣生活裡很可愛的地方。我們不一定追求最新、最潮，但會好好珍惜身邊陪伴我們的人事物。</p>\n<h2>讓老家電多陪你幾年的小撇步</h2>\n<ul>\n<li><strong>耗材先確認型號再買：</strong>集塵袋、濾網等耗材規格因機型而異，購買前先拍下機身型號與接口、量好尺寸，比較不容易買錯。</li>\n<li><strong>定期清潔濾網與刷頭：</strong>頭髮、灰塵卡在刷頭或濾網，會讓吸力變弱、馬達更吃力，養成每次用完簡單清理的習慣。</li>\n<li><strong>集塵袋別塞太滿：</strong>集塵袋太滿會影響吸力，看到變薄、破損或接縫鬆脫就該更換，避免灰塵跑進機身。</li>\n<li><strong>收納避開潮濕：</strong>台灣秋冬東北季風一來，北部濕氣重，電器盡量放在通風乾燥的地方。</li>\n<li><strong>找原廠或專業維修：</strong>老機器有異音、異味時先停用，請原廠或合格的維修師傅檢查，安全最重要。</li>\n</ul>\n<p>很多長輩也會分享自己的惜物心法：電扇入秋前先擦乾淨、套上防塵袋收好；電鍋外鍋用完就擦乾，不讓水垢堆積。這些看似瑣碎的小動作，正是家電能陪伴一家人好多年的祕密。</p>\n<h2>今天就去看看家裡的「老戰友」吧</h2>\n<p>下次打掃的時候，不妨多看那台老吸塵器、老電鍋一眼，跟它說聲辛苦了。也可以問問爸媽：「這台是什麼時候買的？」說不定會聽到一段你從來不知道的家庭小故事。惜物不只是省錢，更是一種把日子過得踏實又溫暖的方式。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：Threads 上那台用了32年的吸塵器是什麼品牌？</strong>\nA：依聯合新聞網《科技玩家》報導，照片中品牌標示為 Lux ROYAL，是瑞典品牌 Lux 的 Royal 系列，該系列已停產。</p>\n<p><strong>Q：老吸塵器找不到集塵袋怎麼辦？</strong>\nA：可先拍下機型與對接口、量好尺寸，再尋找二手原廠品或副廠相容集塵袋；不同機型規格不一，購買前務必確認。</p>\n<p><strong>Q：怎麼讓家電用得更久？</strong>\nA：定期清潔濾網與刷頭、耗材及時更換、存放在乾燥通風處，出現異音或異味時先停用並送專業維修。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈用了32年還是「一尾活龍」的吸塵器：從脆上的老家電故事，學會台灣人的惜物生活〉 https://www.cutenews.tw/article/lux-32-year-vacuum-cleaner-taiwan-cherish-things</p>",
+     "tags": [
+      "惜物生活",
+      "老家電",
+      "吸塵器保養",
+      "集塵袋",
+      "Threads熱議",
+      "台灣家庭日常",
+      "居家清潔"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1795174067-lux-32-year-vacuum-cleaner-taiwan-cherish-things.jpg",
+       "role": "cover",
+       "alt": "用了32年還是「一尾活龍」的吸塵器：從脆上的老家電故事，學會台灣人的惜物生活",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-15/cn-pixnet-2-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/cn-pixnet-2-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1795174067-lux-32-year-vacuum-cleaner-taiwan-cherish-things.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/lux-32-year-vacuum-cleaner-taiwan-cherish-things",
+     "source_title": "用了32年還是「一尾活龍」的吸塵器：從脆上的老家電故事，學會台灣人的惜物生活",
+     "category": "生活風格"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-3",
+   "name": "PIXNET:3（small710421@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-3",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "bv1-pixnet-3",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "玫瑰酒怎麼喝？龐尼維爾「利口酒-玫瑰酒 20% 100毫升」官方規格、玫瑰花香與三種簡單喝法",
+     "body": "說到花香系的利口酒，玫瑰酒大概是最有畫面的一款：粉紅色的酒液、優雅的花香，光是擺在桌上就很有氣氛。這篇整理龐尼維爾（Bunnyville）官網公布的「利口酒-玫瑰酒 20% 100毫升」資料，並依照官方的風味描述，整理三種簡單的喝法。\n\n【先看官方規格】\n\n根據龐尼維爾官方產品頁，這款玫瑰酒的資料如下：\n\n・酒精度：20%\n・容量：100ml（小瓶裝，官網售價 NT$272）\n・基底：冷泉伏特加基底，搭配天然風味原料\n・原料描述：屏東有機玫瑰花瓣萃取，粉紅寶石色澤\n・獎項紀錄：2019 SFWSC 銅牌（龐尼維爾玫瑰酒）\n\n官網的品飲筆記寫的是：天然玫瑰花香、蜜桃微甜、浪漫花韻。官方也提到它的瓶身像香水瓶，很適合當作送禮的選擇。\n\n[圖片 1]\n\n【為什麼是 100ml 小瓶？】\n\n100ml 的容量，對第一次接觸花香利口酒的人來說負擔比較小。玫瑰的香氣很個人，有人愛、有人覺得太像香水，先用小瓶試試，比直接買 700ml 更安心。想要多一點的人，官方也有其他容量的玫瑰酒可以洽詢門市。\n\n【三種簡單喝法】\n\n以下是以 20% 的酒精度與官方風味描述為基礎的建議，口味比例請依自己喜好調整：\n\n1. 加冰直飲（小酌）\n倒入小杯，加幾顆冰塊，慢慢喝。20% 的酒精度不算低，加冰可以讓玫瑰香氣更清爽，也比較容易感受到官網描述的蜜桃微甜。\n\n2. 氣泡水長飲\n利口酒約 1 份，搭配 3 到 4 份氣泡水，再擠幾滴檸檬汁，杯中加冰。氣泡會把花香帶上來，喝起來輕盈，適合不習慣甜味太重的人。\n\n3. 加進茶或牛奶裡\n冷的無糖綠茶或白茶加一點玫瑰酒，花香和茶香很好搭；喜歡甜一點的人，也可以試試加進冰牛奶，做成簡單的玫瑰奶酒。\n\n【買之前可以想想】\n\n・玫瑰香氣屬於偏個人口味，建議先從小容量開始。\n・開瓶後請蓋緊、避免陽光直射，儘早飲用完畢。\n・官網頁面僅列出經驗證的規格與獎項，所以品飲感受仍以實際為準。\n\n【哪裡可以買到？】\n\n龐尼維爾的直營門市在台北市大安區永康街 13 巷 1 號，也可以透過官方 LINE（@tutu9）諮詢。龐尼維爾酒廠於 2004 年取得酒廠執照，屬於第一代民營酒廠，年產能為一年 100 萬瓶，酒廠位於桃園龜山的「兔子坑」。\n\n請適量飲用，禁止酒駕；飲酒過量，有害健康。",
+     "body_format": "plain",
+     "body_markdown": "說到花香系的利口酒，玫瑰酒大概是最有畫面的一款：粉紅色的酒液、優雅的花香，光是擺在桌上就很有氣氛。這篇整理龐尼維爾（Bunnyville）官網公布的「利口酒-玫瑰酒 20% 100毫升」資料，並依照官方的風味描述，整理三種簡單的喝法。\n\n## 先看官方規格\n\n根據龐尼維爾官方產品頁，這款玫瑰酒的資料如下：\n\n- **酒精度：**20%\n- **容量：**100ml（小瓶裝，官網售價 NT$272）\n- **基底：**冷泉伏特加基底，搭配天然風味原料\n- **原料描述：**屏東有機玫瑰花瓣萃取，粉紅寶石色澤\n- **獎項紀錄：**2019 SFWSC 銅牌（龐尼維爾玫瑰酒）\n\n官網的品飲筆記寫的是：天然玫瑰花香、蜜桃微甜、浪漫花韻。官方也提到它的瓶身像香水瓶，很適合當作送禮的選擇。\n\n[圖片 1]\n\n## 為什麼是 100ml 小瓶？\n\n100ml 的容量，對第一次接觸花香利口酒的人來說負擔比較小。玫瑰的香氣很個人，有人愛、有人覺得太像香水，先用小瓶試試，比直接買 700ml 更安心。想要多一點的人，官方也有其他容量的玫瑰酒可以洽詢門市。\n\n## 三種簡單喝法\n\n以下是以 20% 的酒精度與官方風味描述為基礎的建議，口味比例請依自己喜好調整：\n\n**1. 加冰直飲（小酌）**\n倒入小杯，加幾顆冰塊，慢慢喝。20% 的酒精度不算低，加冰可以讓玫瑰香氣更清爽，也比較容易感受到官網描述的蜜桃微甜。\n\n**2. 氣泡水長飲**\n利口酒約 1 份，搭配 3 到 4 份氣泡水，再擠幾滴檸檬汁，杯中加冰。氣泡會把花香帶上來，喝起來輕盈，適合不習慣甜味太重的人。\n\n**3. 加進茶或牛奶裡**\n冷的無糖綠茶或白茶加一點玫瑰酒，花香和茶香很好搭；喜歡甜一點的人，也可以試試加進冰牛奶，做成簡單的玫瑰奶酒。\n\n## 買之前可以想想\n\n- 玫瑰香氣屬於偏個人口味，建議先從小容量開始。\n- 開瓶後請蓋緊、避免陽光直射，儘早飲用完畢。\n- 官網頁面僅列出經驗證的規格與獎項，所以品飲感受仍以實際為準。\n\n## 哪裡可以買到？\n\n龐尼維爾的直營門市在台北市大安區永康街 13 巷 1 號，也可以透過官方 LINE（@tutu9）諮詢。龐尼維爾酒廠於 2004 年取得酒廠執照，屬於第一代民營酒廠，年產能為一年 100 萬瓶，酒廠位於桃園龜山的「兔子坑」。\n\n請適量飲用，禁止酒駕；飲酒過量，有害健康。",
+     "body_html": "<p>說到花香系的利口酒，玫瑰酒大概是最有畫面的一款：粉紅色的酒液、優雅的花香，光是擺在桌上就很有氣氛。這篇整理龐尼維爾（Bunnyville）官網公布的「利口酒-玫瑰酒 20% 100毫升」資料，並依照官方的風味描述，整理三種簡單的喝法。</p>\n<h2>先看官方規格</h2>\n<p>根據龐尼維爾官方產品頁，這款玫瑰酒的資料如下：</p>\n<ul>\n<li><strong>酒精度：</strong>20%</li>\n<li><strong>容量：</strong>100ml（小瓶裝，官網售價 NT$272）</li>\n<li><strong>基底：</strong>冷泉伏特加基底，搭配天然風味原料</li>\n<li><strong>原料描述：</strong>屏東有機玫瑰花瓣萃取，粉紅寶石色澤</li>\n<li><strong>獎項紀錄：</strong>2019 SFWSC 銅牌（龐尼維爾玫瑰酒）</li>\n</ul>\n<p>官網的品飲筆記寫的是：天然玫瑰花香、蜜桃微甜、浪漫花韻。官方也提到它的瓶身像香水瓶，很適合當作送禮的選擇。</p>\n<p>[圖片 1]</p>\n<h2>為什麼是 100ml 小瓶？</h2>\n<p>100ml 的容量，對第一次接觸花香利口酒的人來說負擔比較小。玫瑰的香氣很個人，有人愛、有人覺得太像香水，先用小瓶試試，比直接買 700ml 更安心。想要多一點的人，官方也有其他容量的玫瑰酒可以洽詢門市。</p>\n<h2>三種簡單喝法</h2>\n<p>以下是以 20% 的酒精度與官方風味描述為基礎的建議，口味比例請依自己喜好調整：</p>\n<p><strong>1. 加冰直飲（小酌）</strong>\n倒入小杯，加幾顆冰塊，慢慢喝。20% 的酒精度不算低，加冰可以讓玫瑰香氣更清爽，也比較容易感受到官網描述的蜜桃微甜。</p>\n<p><strong>2. 氣泡水長飲</strong>\n利口酒約 1 份，搭配 3 到 4 份氣泡水，再擠幾滴檸檬汁，杯中加冰。氣泡會把花香帶上來，喝起來輕盈，適合不習慣甜味太重的人。</p>\n<p><strong>3. 加進茶或牛奶裡</strong>\n冷的無糖綠茶或白茶加一點玫瑰酒，花香和茶香很好搭；喜歡甜一點的人，也可以試試加進冰牛奶，做成簡單的玫瑰奶酒。</p>\n<h2>買之前可以想想</h2>\n<ul>\n<li>玫瑰香氣屬於偏個人口味，建議先從小容量開始。</li>\n<li>開瓶後請蓋緊、避免陽光直射，儘早飲用完畢。</li>\n<li>官網頁面僅列出經驗證的規格與獎項，所以品飲感受仍以實際為準。</li>\n</ul>\n<h2>哪裡可以買到？</h2>\n<p>龐尼維爾的直營門市在台北市大安區永康街 13 巷 1 號，也可以透過官方 LINE（@tutu9）諮詢。龐尼維爾酒廠於 2004 年取得酒廠執照，屬於第一代民營酒廠，年產能為一年 100 萬瓶，酒廠位於桃園龜山的「兔子坑」。</p>\n<p>請適量飲用，禁止酒駕；飲酒過量，有害健康。</p>",
+     "tags": [
+      "玫瑰酒",
+      "利口酒",
+      "龐尼維爾",
+      "屏東玫瑰",
+      "調酒入門"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-rose-100ml.jpg",
+       "role": "cover",
+       "alt": "龐尼維爾 利口酒-玫瑰酒 20% 100毫升",
+       "caption": "官方產品圖：利口酒-玫瑰酒 20% 100ml（bunnyville.co）",
+       "file": "img/2026-12-15/bv1-pixnet-3-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/bv1-pixnet-3-1.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-rose-100ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "rose-liqueur-20-100ml-pingtung-rose-zh",
+     "sources": [
+      "https://bunnyville.co/products/liqueur-rose-100ml.html",
+      "https://bunnyville.co/"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "vocus",
+   "name": "方格子 vocus",
+   "platform_url": "https://vocus.cc/",
+   "lang": "zh",
+   "anchor": "#vocus",
+   "rules": "方格子編輯器支援標題與清單；品牌文發文前須加上與品牌的關係揭露，避免純廣告文（可能被下架）。",
+   "posts": [
+    {
+     "slot": "bv2-vocus",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "桑葚酒是什麼味道？龐尼維爾「SFWSC 金獎 利口酒-桑葚 20% 700毫升」官方規格、莓果酸甜與三種喝法",
+     "body": "桑葚是台灣很有代表性的春季水果，深紫色、酸甜帶一點澀感。把它做成利口酒，會是什麼味道？這篇依照龐尼維爾（Bunnyville）官網公布的資料，整理「SFWSC 金獎 利口酒-桑葚 20% 700毫升」的規格、風味與喝法。\n\n## 官方規格一覽\n\n- **酒精度：**20%\n- **容量：**700ml\n- **官網售價：**NT$550\n- **基底：**冷泉伏特加基底，搭配天然風味原料\n- **獎項紀錄：**2018 SFWSC 金牌（龐尼維爾桑椹酒）\n\n官網的產品描述為：台灣在地鮮採黑桑葚，深邃莓果酸甜與冷泉伏特加融合，酸甜馥郁。品飲筆記列出的香氣是「新鮮黑桑葚、紫葡萄、莓果酸甜」，口感與尾韻也以紫葡萄、莓果酸甜為主。\n\n[圖片 1]\n\n## SFWSC 是什麼？\n\nSFWSC 是舊金山世界烈酒競賽（San Francisco World Spirits Competition）的縮寫，是國際上知名的烈酒賽事。龐尼維爾桑椹酒在 2018 年獲得金牌，官網以此標示。本文只引用官網上經驗證的單一獎項紀錄，不另外延伸其他獎項說法。\n\n## 風味怎麼讀\n\n從官方的描述可以抓到幾個重點：\n\n1. **莓果酸甜：**桑葚本身有明顯的果酸，所以不會是只有甜的利口酒。\n2. **紫葡萄感：**深色水果常見的風味，帶一點厚度。\n3. **冷泉伏特加基底：**酒體比較乾淨，讓水果香氣站在前面。\n\n## 三種簡單喝法\n\n這些是依酒精度 20% 與官方風味描述所做的建議，比例可依口味調整。\n\n**1. 冰鎮純飲**\n冰過再倒，小杯慢慢喝。低溫會讓酸甜更俐落，適合餐後。\n\n**2. 氣泡水或蘇打水**\n桑葚酒 1 份、氣泡水 3 份，加冰塊與一片檸檬。莓果香氣加上氣泡，是最容易上手的長飲。\n\n**3. 優格或牛奶**\n紫色水果和乳製品很合。把桑葚酒淋在原味優格上，或加進冰牛奶，顏色很漂亮，酸甜也會變得圓潤。\n\n## 小提醒\n\n- 開瓶後請冷藏、蓋緊並儘早飲用。\n- 官網頁面僅列經驗證之規格與獎項，風味感受仍以實際品飲為準。\n- 想購買可到直營門市（台北市大安區永康街 13 巷 1 號），或透過官方 LINE（@tutu9）詢問。\n\n## 關於龐尼維爾\n\n龐尼維爾酒廠於 2004 年取得酒廠執照，屬於第一代民營酒廠；年產能為一年 100 萬瓶，位於桃園龜山的「兔子坑」。酒廠擁有 6 座壺式蒸餾器與 2 座連續式蒸餾塔，產品線涵蓋威士忌、伏特加、琴酒、蘭姆酒與利口酒。\n\n請適量飲用，禁止酒駕；飲酒過量，有害健康。",
+     "body_format": "markdown",
+     "body_markdown": "桑葚是台灣很有代表性的春季水果，深紫色、酸甜帶一點澀感。把它做成利口酒，會是什麼味道？這篇依照龐尼維爾（Bunnyville）官網公布的資料，整理「SFWSC 金獎 利口酒-桑葚 20% 700毫升」的規格、風味與喝法。\n\n## 官方規格一覽\n\n- **酒精度：**20%\n- **容量：**700ml\n- **官網售價：**NT$550\n- **基底：**冷泉伏特加基底，搭配天然風味原料\n- **獎項紀錄：**2018 SFWSC 金牌（龐尼維爾桑椹酒）\n\n官網的產品描述為：台灣在地鮮採黑桑葚，深邃莓果酸甜與冷泉伏特加融合，酸甜馥郁。品飲筆記列出的香氣是「新鮮黑桑葚、紫葡萄、莓果酸甜」，口感與尾韻也以紫葡萄、莓果酸甜為主。\n\n[圖片 1]\n\n## SFWSC 是什麼？\n\nSFWSC 是舊金山世界烈酒競賽（San Francisco World Spirits Competition）的縮寫，是國際上知名的烈酒賽事。龐尼維爾桑椹酒在 2018 年獲得金牌，官網以此標示。本文只引用官網上經驗證的單一獎項紀錄，不另外延伸其他獎項說法。\n\n## 風味怎麼讀\n\n從官方的描述可以抓到幾個重點：\n\n1. **莓果酸甜：**桑葚本身有明顯的果酸，所以不會是只有甜的利口酒。\n2. **紫葡萄感：**深色水果常見的風味，帶一點厚度。\n3. **冷泉伏特加基底：**酒體比較乾淨，讓水果香氣站在前面。\n\n## 三種簡單喝法\n\n這些是依酒精度 20% 與官方風味描述所做的建議，比例可依口味調整。\n\n**1. 冰鎮純飲**\n冰過再倒，小杯慢慢喝。低溫會讓酸甜更俐落，適合餐後。\n\n**2. 氣泡水或蘇打水**\n桑葚酒 1 份、氣泡水 3 份，加冰塊與一片檸檬。莓果香氣加上氣泡，是最容易上手的長飲。\n\n**3. 優格或牛奶**\n紫色水果和乳製品很合。把桑葚酒淋在原味優格上，或加進冰牛奶，顏色很漂亮，酸甜也會變得圓潤。\n\n## 小提醒\n\n- 開瓶後請冷藏、蓋緊並儘早飲用。\n- 官網頁面僅列經驗證之規格與獎項，風味感受仍以實際品飲為準。\n- 想購買可到直營門市（台北市大安區永康街 13 巷 1 號），或透過官方 LINE（@tutu9）詢問。\n\n## 關於龐尼維爾\n\n龐尼維爾酒廠於 2004 年取得酒廠執照，屬於第一代民營酒廠；年產能為一年 100 萬瓶，位於桃園龜山的「兔子坑」。酒廠擁有 6 座壺式蒸餾器與 2 座連續式蒸餾塔，產品線涵蓋威士忌、伏特加、琴酒、蘭姆酒與利口酒。\n\n請適量飲用，禁止酒駕；飲酒過量，有害健康。",
+     "body_html": "<p>桑葚是台灣很有代表性的春季水果，深紫色、酸甜帶一點澀感。把它做成利口酒，會是什麼味道？這篇依照龐尼維爾（Bunnyville）官網公布的資料，整理「SFWSC 金獎 利口酒-桑葚 20% 700毫升」的規格、風味與喝法。</p>\n<h2>官方規格一覽</h2>\n<ul>\n<li><strong>酒精度：</strong>20%</li>\n<li><strong>容量：</strong>700ml</li>\n<li><strong>官網售價：</strong>NT$550</li>\n<li><strong>基底：</strong>冷泉伏特加基底，搭配天然風味原料</li>\n<li><strong>獎項紀錄：</strong>2018 SFWSC 金牌（龐尼維爾桑椹酒）</li>\n</ul>\n<p>官網的產品描述為：台灣在地鮮採黑桑葚，深邃莓果酸甜與冷泉伏特加融合，酸甜馥郁。品飲筆記列出的香氣是「新鮮黑桑葚、紫葡萄、莓果酸甜」，口感與尾韻也以紫葡萄、莓果酸甜為主。</p>\n<p>[圖片 1]</p>\n<h2>SFWSC 是什麼？</h2>\n<p>SFWSC 是舊金山世界烈酒競賽（San Francisco World Spirits Competition）的縮寫，是國際上知名的烈酒賽事。龐尼維爾桑椹酒在 2018 年獲得金牌，官網以此標示。本文只引用官網上經驗證的單一獎項紀錄，不另外延伸其他獎項說法。</p>\n<h2>風味怎麼讀</h2>\n<p>從官方的描述可以抓到幾個重點：</p>\n<ol>\n<li><strong>莓果酸甜：</strong>桑葚本身有明顯的果酸，所以不會是只有甜的利口酒。</li>\n<li><strong>紫葡萄感：</strong>深色水果常見的風味，帶一點厚度。</li>\n<li><strong>冷泉伏特加基底：</strong>酒體比較乾淨，讓水果香氣站在前面。</li>\n</ol>\n<h2>三種簡單喝法</h2>\n<p>這些是依酒精度 20% 與官方風味描述所做的建議，比例可依口味調整。</p>\n<p><strong>1. 冰鎮純飲</strong>\n冰過再倒，小杯慢慢喝。低溫會讓酸甜更俐落，適合餐後。</p>\n<p><strong>2. 氣泡水或蘇打水</strong>\n桑葚酒 1 份、氣泡水 3 份，加冰塊與一片檸檬。莓果香氣加上氣泡，是最容易上手的長飲。</p>\n<p><strong>3. 優格或牛奶</strong>\n紫色水果和乳製品很合。把桑葚酒淋在原味優格上，或加進冰牛奶，顏色很漂亮，酸甜也會變得圓潤。</p>\n<h2>小提醒</h2>\n<ul>\n<li>開瓶後請冷藏、蓋緊並儘早飲用。</li>\n<li>官網頁面僅列經驗證之規格與獎項，風味感受仍以實際品飲為準。</li>\n<li>想購買可到直營門市（台北市大安區永康街 13 巷 1 號），或透過官方 LINE（@tutu9）詢問。</li>\n</ul>\n<h2>關於龐尼維爾</h2>\n<p>龐尼維爾酒廠於 2004 年取得酒廠執照，屬於第一代民營酒廠；年產能為一年 100 萬瓶，位於桃園龜山的「兔子坑」。酒廠擁有 6 座壺式蒸餾器與 2 座連續式蒸餾塔，產品線涵蓋威士忌、伏特加、琴酒、蘭姆酒與利口酒。</p>\n<p>請適量飲用，禁止酒駕；飲酒過量，有害健康。</p>",
+     "tags": [
+      "桑葚酒",
+      "利口酒",
+      "SFWSC",
+      "龐尼維爾",
+      "台灣水果酒"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-mulberry-700ml.jpg",
+       "role": "cover",
+       "alt": "龐尼維爾 SFWSC 金獎 利口酒-桑葚 20% 700毫升",
+       "caption": "官方產品圖：利口酒-桑葚 20% 700ml（bunnyville.co）",
+       "file": "img/2026-12-15/bv2-vocus-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/bv2-vocus-1.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-mulberry-700ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "mulberry-liqueur-20-sfwsc-gold-zh",
+     "sources": [
+      "https://bunnyville.co/products/liqueur-mulberry-700ml.html",
+      "https://bunnyville.co/"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "medium",
+   "name": "Medium",
+   "platform_url": "https://medium.com/",
+   "lang": "en",
+   "anchor": "#medium",
+   "rules": "For cutenews reposts prefer Medium's 'Import a story' (sets the canonical URL to the cutenews.tw original). For brand posts, add your brand-relationship disclosure before posting.",
+   "posts": [
+    {
+     "slot": "bv3-medium",
+     "kind": "bunnyville",
+     "lang": "en",
+     "title": "What Does Kumquat Liqueur Taste Like? Bunnyville’s 20% Yilan Kumquat Liqueur: Official Specs and Three Easy Ways to Serve It",
+     "body": "Kumquats are a familiar winter fruit in Taiwan, eaten whole, with the peel, and often used in tea or home remedies for a sore throat. What happens when the whole fruit goes into a liqueur? This article summarizes what Bunnyville Distillery publishes on its official product page for its **Kumquat Liqueur 20% 700ml**, plus three simple serving ideas.\n\n## Official specs\n\n- **ABV:** 20%\n- **Volume:** 700 ml\n- **Listed price:** NT$550 on the official page\n- **Base:** cold-spring vodka base with natural flavor ingredients\n- **Recorded award:** 2018 SFWSC Bronze Medal (Bunnyville kumquat liqueur)\n\nThe official description says the liqueur is made from Yilan kumquats, cold-extracted whole, preserving the natural peel oils and juice. The page lists the aroma as tart-sweet kumquat and dried-tangerine-peel (chenpi) aroma, and describes a mouth-watering finish that cuts through rich food.\n\nSFWSC stands for the San Francisco World Spirits Competition. This article cites only the single award record listed on the product page.\n\n[Image 1]\n\n## How to read the flavor\n\nGoing by the official notes, three things stand out:\n\n1. **Citrus peel character.** Whole-fruit extraction keeps the oils from the peel, so expect a more aromatic, slightly bitter-sweet profile than a juice-only citrus liqueur.\n2. **Chenpi aroma.** The \"dried tangerine peel\" note suggests a warm, herbal, tea-like edge.\n3. **Clean base.** A cold-spring vodka base is neutral, which lets the fruit lead.\n\nActual impressions will vary, and the product page itself asks readers to treat tasting notes as a guide rather than a guarantee.\n\n## Three easy ways to serve it\n\nThese are suggestions based on the 20% ABV and the official flavor notes; adjust ratios to taste.\n\n**1. On the rocks.** Pour a small measure over ice and sip slowly. Cold temperature tightens the citrus and makes the peel aroma easier to notice. It works well after a meal.\n\n**2. Kumquat highball.** One part liqueur to three parts soda water, lots of ice, and a thin slice of lemon or a lightly pressed kumquat. Bubbles lift the peel oils and keep it light.\n\n**3. Warm tea pairing.** Add a small splash to hot oolong or plain green tea, in the spirit of the traditional kumquat drinks served in winter. Keep the pour small; the liqueur is 20% ABV.\n\n## Practical notes\n\n- After opening, keep the bottle sealed and out of direct sunlight, and finish it reasonably soon.\n- The official page only lists verified specs and awards, so treat flavor descriptions as the producer's.\n- Bunnyville's flagship store is at 1 Yongkang Street, Lane 13, Da'an District, Taipei; you can also ask via the official LINE account @tutu9.\n\n## About the distillery\n\nBunnyville Distillery was licensed in 2004, making it a first-generation private distillery in Taiwan. Its annual capacity is 1,000,000 bottles, and it sits in Guishan, Taoyuan, in a spot known locally as \"Rabbit Pit\" (兔子坑). It operates six pot stills and two column stills, and its range spans whisky, vodka, gin, rum and liqueurs.\n\nPlease drink responsibly. Do not drink and drive.",
+     "body_format": "markdown",
+     "body_markdown": "Kumquats are a familiar winter fruit in Taiwan, eaten whole, with the peel, and often used in tea or home remedies for a sore throat. What happens when the whole fruit goes into a liqueur? This article summarizes what Bunnyville Distillery publishes on its official product page for its **Kumquat Liqueur 20% 700ml**, plus three simple serving ideas.\n\n## Official specs\n\n- **ABV:** 20%\n- **Volume:** 700 ml\n- **Listed price:** NT$550 on the official page\n- **Base:** cold-spring vodka base with natural flavor ingredients\n- **Recorded award:** 2018 SFWSC Bronze Medal (Bunnyville kumquat liqueur)\n\nThe official description says the liqueur is made from Yilan kumquats, cold-extracted whole, preserving the natural peel oils and juice. The page lists the aroma as tart-sweet kumquat and dried-tangerine-peel (chenpi) aroma, and describes a mouth-watering finish that cuts through rich food.\n\nSFWSC stands for the San Francisco World Spirits Competition. This article cites only the single award record listed on the product page.\n\n[Image 1]\n\n## How to read the flavor\n\nGoing by the official notes, three things stand out:\n\n1. **Citrus peel character.** Whole-fruit extraction keeps the oils from the peel, so expect a more aromatic, slightly bitter-sweet profile than a juice-only citrus liqueur.\n2. **Chenpi aroma.** The \"dried tangerine peel\" note suggests a warm, herbal, tea-like edge.\n3. **Clean base.** A cold-spring vodka base is neutral, which lets the fruit lead.\n\nActual impressions will vary, and the product page itself asks readers to treat tasting notes as a guide rather than a guarantee.\n\n## Three easy ways to serve it\n\nThese are suggestions based on the 20% ABV and the official flavor notes; adjust ratios to taste.\n\n**1. On the rocks.** Pour a small measure over ice and sip slowly. Cold temperature tightens the citrus and makes the peel aroma easier to notice. It works well after a meal.\n\n**2. Kumquat highball.** One part liqueur to three parts soda water, lots of ice, and a thin slice of lemon or a lightly pressed kumquat. Bubbles lift the peel oils and keep it light.\n\n**3. Warm tea pairing.** Add a small splash to hot oolong or plain green tea, in the spirit of the traditional kumquat drinks served in winter. Keep the pour small; the liqueur is 20% ABV.\n\n## Practical notes\n\n- After opening, keep the bottle sealed and out of direct sunlight, and finish it reasonably soon.\n- The official page only lists verified specs and awards, so treat flavor descriptions as the producer's.\n- Bunnyville's flagship store is at 1 Yongkang Street, Lane 13, Da'an District, Taipei; you can also ask via the official LINE account @tutu9.\n\n## About the distillery\n\nBunnyville Distillery was licensed in 2004, making it a first-generation private distillery in Taiwan. Its annual capacity is 1,000,000 bottles, and it sits in Guishan, Taoyuan, in a spot known locally as \"Rabbit Pit\" (兔子坑). It operates six pot stills and two column stills, and its range spans whisky, vodka, gin, rum and liqueurs.\n\nPlease drink responsibly. Do not drink and drive.",
+     "body_html": "<p>Kumquats are a familiar winter fruit in Taiwan, eaten whole, with the peel, and often used in tea or home remedies for a sore throat. What happens when the whole fruit goes into a liqueur? This article summarizes what Bunnyville Distillery publishes on its official product page for its <strong>Kumquat Liqueur 20% 700ml</strong>, plus three simple serving ideas.</p>\n<h2>Official specs</h2>\n<ul>\n<li><strong>ABV:</strong> 20%</li>\n<li><strong>Volume:</strong> 700 ml</li>\n<li><strong>Listed price:</strong> NT$550 on the official page</li>\n<li><strong>Base:</strong> cold-spring vodka base with natural flavor ingredients</li>\n<li><strong>Recorded award:</strong> 2018 SFWSC Bronze Medal (Bunnyville kumquat liqueur)</li>\n</ul>\n<p>The official description says the liqueur is made from Yilan kumquats, cold-extracted whole, preserving the natural peel oils and juice. The page lists the aroma as tart-sweet kumquat and dried-tangerine-peel (chenpi) aroma, and describes a mouth-watering finish that cuts through rich food.</p>\n<p>SFWSC stands for the San Francisco World Spirits Competition. This article cites only the single award record listed on the product page.</p>\n<p>[Image 1]</p>\n<h2>How to read the flavor</h2>\n<p>Going by the official notes, three things stand out:</p>\n<ol>\n<li><strong>Citrus peel character.</strong> Whole-fruit extraction keeps the oils from the peel, so expect a more aromatic, slightly bitter-sweet profile than a juice-only citrus liqueur.</li>\n<li><strong>Chenpi aroma.</strong> The \"dried tangerine peel\" note suggests a warm, herbal, tea-like edge.</li>\n<li><strong>Clean base.</strong> A cold-spring vodka base is neutral, which lets the fruit lead.</li>\n</ol>\n<p>Actual impressions will vary, and the product page itself asks readers to treat tasting notes as a guide rather than a guarantee.</p>\n<h2>Three easy ways to serve it</h2>\n<p>These are suggestions based on the 20% ABV and the official flavor notes; adjust ratios to taste.</p>\n<p><strong>1. On the rocks.</strong> Pour a small measure over ice and sip slowly. Cold temperature tightens the citrus and makes the peel aroma easier to notice. It works well after a meal.</p>\n<p><strong>2. Kumquat highball.</strong> One part liqueur to three parts soda water, lots of ice, and a thin slice of lemon or a lightly pressed kumquat. Bubbles lift the peel oils and keep it light.</p>\n<p><strong>3. Warm tea pairing.</strong> Add a small splash to hot oolong or plain green tea, in the spirit of the traditional kumquat drinks served in winter. Keep the pour small; the liqueur is 20% ABV.</p>\n<h2>Practical notes</h2>\n<ul>\n<li>After opening, keep the bottle sealed and out of direct sunlight, and finish it reasonably soon.</li>\n<li>The official page only lists verified specs and awards, so treat flavor descriptions as the producer's.</li>\n<li>Bunnyville's flagship store is at 1 Yongkang Street, Lane 13, Da'an District, Taipei; you can also ask via the official LINE account @tutu9.</li>\n</ul>\n<h2>About the distillery</h2>\n<p>Bunnyville Distillery was licensed in 2004, making it a first-generation private distillery in Taiwan. Its annual capacity is 1,000,000 bottles, and it sits in Guishan, Taoyuan, in a spot known locally as \"Rabbit Pit\" (兔子坑). It operates six pot stills and two column stills, and its range spans whisky, vodka, gin, rum and liqueurs.</p>\n<p>Please drink responsibly. Do not drink and drive.</p>",
+     "tags": [
+      "kumquat liqueur",
+      "Taiwan spirits",
+      "Bunnyville",
+      "SFWSC",
+      "cocktails"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/liqueur-kumquat-700ml.jpg",
+       "role": "cover",
+       "alt": "Bunnyville Kumquat Liqueur 20% 700ml",
+       "caption": "Official product photo: Kumquat Liqueur 20% 700ml (bunnyville.co)",
+       "file": "img/2026-12-15/bv3-medium-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-15/bv3-medium-1.jpg",
+       "original": "https://bunnyville.co/images/products/liqueur-kumquat-700ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "kumquat-liqueur-20-yilan-sfwsc-bronze-en",
+     "sources": [
+      "https://bunnyville.co/products/liqueur-kumquat-700ml.html",
+      "https://bunnyville.co/"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "substack",
+   "name": "Substack",
+   "platform_url": "https://substack.com/",
+   "lang": "en",
+   "anchor": "#substack",
+   "rules": "Publish as a post (sending to subscribers is optional). Keep the source line at the end of cutenews reposts; for brand posts add your brand-relationship disclosure before posting.",
+   "posts": []
+  }
+ ]
+}
