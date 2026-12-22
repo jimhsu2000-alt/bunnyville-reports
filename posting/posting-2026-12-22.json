@@ -1,0 +1,485 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T08:35:26+08:00",
+ "page": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/2026-12-22.html",
+ "week": [
+  "2026-12-21",
+  "2026-12-27"
+ ],
+ "weekly_cutenews_counts_after_today": {
+  "dcard": 0,
+  "reddit": 0,
+  "matters": 0,
+  "mobile01": 0,
+  "pixnet": 1,
+  "pixnet-2": 1,
+  "pixnet-3": 1,
+  "vocus": 1,
+  "medium": 1,
+  "substack": 0
+ },
+ "accounts": [
+  {
+   "id": "dcard",
+   "name": "Dcard",
+   "platform_url": "https://www.dcard.tw/",
+   "lang": "zh",
+   "anchor": "#dcard",
+   "rules": "Dcard 各看板多數禁止商業宣傳與業配；品牌文請發在允許心得分享的看板並先讀版規。品牌文是一般網友口吻（品飲筆記、調酒做法、比價），不寫廣告詞、不編造個人經驗。發文的人須自行在文中加上與品牌的關係揭露（不揭露可能違反公平交易法與 Dcard 規定）。版規不允許就不要發。",
+   "posts": []
+  },
+  {
+   "id": "reddit",
+   "name": "Reddit",
+   "platform_url": "https://www.reddit.com/",
+   "lang": "en",
+   "anchor": "#reddit",
+   "rules": "Follow Reddit's self-promotion guidance and each subreddit's rules (e.g. r/taiwan, r/whisky, r/worldwhisky). Brand posts are casual and useful (tasting notes / cocktail how-to / value comparison), no ad copy, no invented personal experience. The poster must add their own brand-relationship disclosure before posting (undisclosed brand posts get accounts banned). cutenews posts: text post with the source link at the end; many subs remove blogspam.",
+   "posts": [
+    {
+     "slot": "bv1-reddit",
+     "kind": "bunnyville",
+     "lang": "en",
+     "title": "Vodka infusion: what it actually is, why vodka works as the base, and how the finished jar gets used",
+     "body": "Vodka has a reputation for being the neutral one. Clear, mostly flavourless, easy to mix, and not something people usually talk about beyond cocktails. Vodka infusion is the other side of that: instead of mixing vodka into a drink at the last minute, you leave fruit, herbs, tea or other ingredients sitting in it for days or months, and let the spirit take on their flavour and colour.\n\nI went through the articles on the Bunnyville (龐尼維爾) website about vodka infusion to see how a Taiwanese distillery describes the idea. Bunnyville is the Taoyuan distillery behind Spring Vodka (冷泉伏特加), so this is written from a producer's point of view, but the explanation itself is pretty general. Here's a summary.\n\n## What \"vodka infusion\" means\n\nThe short version from Bunnyville's article \"獨一無二的風味生活 vodka infusion\" (A One-of-a-Kind Flavoured Life): there is no fixed recipe and no single method. Fruit, flowers, tea leaves, even coffee beans can be soaked in vodka, and the natural flavour and colour of those ingredients blend into the spirit. The result keeps the aroma of the ingredient while adding the character of the alcohol, and the article's point is that no two jars taste exactly the same.\n\nThe same article connects this to older traditions. It mentions the Chinese custom of brewing a jar of wine in the year a baby is born and keeping it: for a boy, to open when he returns home after success in the imperial examinations (狀元紅, \"zhuangyuan hong\"), and for a girl, to serve guests at her wedding (女兒紅, \"nü'er hong\"). It also notes a downside of traditional grain ferments made without distillation: if conditions aren't controlled well they can go mouldy, which makes the quality unstable. Modern home infusion avoids that problem by starting from a finished, distilled spirit bought off the shelf.\n\n[Image 2]\n\n## Why vodka, and not rice wine or kaoliang?\n\nThis is the part I found most useful. Bunnyville writes that a common modern DIY approach is to buy a high-proof spirit such as rice wine (米酒) or kaoliang (高粱) and soak ingredients in it, but those spirits tend to be harsh and pungent, so younger drinkers aren't especially keen on the result. In Europe and America, vodka is the usual base for flavoured infusions, because it is the most neutral spirit: it pairs with almost any ingredient and doesn't overpower the flavour of what you're infusing.\n\nSo the neutrality that makes vodka seem \"boring\" in a tasting is exactly what makes it a good blank canvas for infusion.\n\nA second Bunnyville article, \"全球正在瘋狂的 Vodka 新喝法 Vodka Infusion\" (Vodka Infusion, the New Way of Drinking Vodka Sweeping the World), adds some context on flavoured vodka in general. It says that concerns about chemical flavour additives in commercial flavoured vodkas, and labelling rules requiring flavoured spirits to state where the flavouring comes from, are part of why homemade \"vodka infusion\" quietly spread: fresh fruit, vegetables, tea and herbs combined with vodka and left for a few days or a few months.\n\n## What do you do with it once it's ready?\n\nAccording to that second article, the infused spirit doesn't have to be drunk on its own. It can be turned into a cocktail by adding sparkling water, fresh juice or tea, a little more vodka and ice. The article also suggests a use for the leftovers: once the alcohol in the jar has been used up, keep the fruit, because it can be used in cooking.\n\nThe first article focuses more on the waiting and the look of it: after days or months of soaking, opening the jar and tasting it is described as the fun part, and jars of fruit and fresh herbs lined up on a shelf are compared to art pieces.\n\n## Where Spring Vodka fits in\n\nSince infusion depends on a neutral base, it's worth knowing what the base is. Bunnyville's product page describes Spring Vodka (40%, 700 ml) as being saccharified and fermented in Taiwan and purified by continuous column distillation, with a clean, smooth taste. The distillery's process article says it is made from a single grain, wheat, fermented and first distilled in a pot still, then passed through a continuous reflux column still, and finally filtered through Japanese activated charcoal. It also says the vodka is made with natural spring water and has a sweet spring-water note on the finish. Whether that matters much once fruit has been sitting in it for weeks is a fair question, but neutrality is the quality the infusion articles emphasise.\n\n## Quick summary\n\n- **Vodka infusion** = soaking fruit, flowers, tea, herbs or similar ingredients in vodka for days to months.\n- **No fixed recipe**: the ingredient decides the flavour and colour.\n- **Why vodka**: it's neutral, so it doesn't cover up the ingredient, unlike harsher bases such as rice wine or kaoliang.\n- **How to drink it**: on its own, or mixed with sparkling water, juice or tea and ice as a cocktail.\n- **Leftover fruit**: can go into cooking once the alcohol is gone.\n\nOne practical note that the articles don't spell out: infusion times and food-safety details vary a lot by ingredient, so if you try it, look up guidance for the specific fruit or herb you plan to use.\n\nAnyone here into home infusions? Curious what combinations people have found work best, especially with tea or local fruit.\n",
+     "body_format": "markdown",
+     "body_markdown": "Vodka has a reputation for being the neutral one. Clear, mostly flavourless, easy to mix, and not something people usually talk about beyond cocktails. Vodka infusion is the other side of that: instead of mixing vodka into a drink at the last minute, you leave fruit, herbs, tea or other ingredients sitting in it for days or months, and let the spirit take on their flavour and colour.\n\nI went through the articles on the Bunnyville (龐尼維爾) website about vodka infusion to see how a Taiwanese distillery describes the idea. Bunnyville is the Taoyuan distillery behind Spring Vodka (冷泉伏特加), so this is written from a producer's point of view, but the explanation itself is pretty general. Here's a summary.\n\n## What \"vodka infusion\" means\n\nThe short version from Bunnyville's article \"獨一無二的風味生活 vodka infusion\" (A One-of-a-Kind Flavoured Life): there is no fixed recipe and no single method. Fruit, flowers, tea leaves, even coffee beans can be soaked in vodka, and the natural flavour and colour of those ingredients blend into the spirit. The result keeps the aroma of the ingredient while adding the character of the alcohol, and the article's point is that no two jars taste exactly the same.\n\nThe same article connects this to older traditions. It mentions the Chinese custom of brewing a jar of wine in the year a baby is born and keeping it: for a boy, to open when he returns home after success in the imperial examinations (狀元紅, \"zhuangyuan hong\"), and for a girl, to serve guests at her wedding (女兒紅, \"nü'er hong\"). It also notes a downside of traditional grain ferments made without distillation: if conditions aren't controlled well they can go mouldy, which makes the quality unstable. Modern home infusion avoids that problem by starting from a finished, distilled spirit bought off the shelf.\n\n[Image 2]\n\n## Why vodka, and not rice wine or kaoliang?\n\nThis is the part I found most useful. Bunnyville writes that a common modern DIY approach is to buy a high-proof spirit such as rice wine (米酒) or kaoliang (高粱) and soak ingredients in it, but those spirits tend to be harsh and pungent, so younger drinkers aren't especially keen on the result. In Europe and America, vodka is the usual base for flavoured infusions, because it is the most neutral spirit: it pairs with almost any ingredient and doesn't overpower the flavour of what you're infusing.\n\nSo the neutrality that makes vodka seem \"boring\" in a tasting is exactly what makes it a good blank canvas for infusion.\n\nA second Bunnyville article, \"全球正在瘋狂的 Vodka 新喝法 Vodka Infusion\" (Vodka Infusion, the New Way of Drinking Vodka Sweeping the World), adds some context on flavoured vodka in general. It says that concerns about chemical flavour additives in commercial flavoured vodkas, and labelling rules requiring flavoured spirits to state where the flavouring comes from, are part of why homemade \"vodka infusion\" quietly spread: fresh fruit, vegetables, tea and herbs combined with vodka and left for a few days or a few months.\n\n## What do you do with it once it's ready?\n\nAccording to that second article, the infused spirit doesn't have to be drunk on its own. It can be turned into a cocktail by adding sparkling water, fresh juice or tea, a little more vodka and ice. The article also suggests a use for the leftovers: once the alcohol in the jar has been used up, keep the fruit, because it can be used in cooking.\n\nThe first article focuses more on the waiting and the look of it: after days or months of soaking, opening the jar and tasting it is described as the fun part, and jars of fruit and fresh herbs lined up on a shelf are compared to art pieces.\n\n## Where Spring Vodka fits in\n\nSince infusion depends on a neutral base, it's worth knowing what the base is. Bunnyville's product page describes Spring Vodka (40%, 700 ml) as being saccharified and fermented in Taiwan and purified by continuous column distillation, with a clean, smooth taste. The distillery's process article says it is made from a single grain, wheat, fermented and first distilled in a pot still, then passed through a continuous reflux column still, and finally filtered through Japanese activated charcoal. It also says the vodka is made with natural spring water and has a sweet spring-water note on the finish. Whether that matters much once fruit has been sitting in it for weeks is a fair question, but neutrality is the quality the infusion articles emphasise.\n\n## Quick summary\n\n- **Vodka infusion** = soaking fruit, flowers, tea, herbs or similar ingredients in vodka for days to months.\n- **No fixed recipe**: the ingredient decides the flavour and colour.\n- **Why vodka**: it's neutral, so it doesn't cover up the ingredient, unlike harsher bases such as rice wine or kaoliang.\n- **How to drink it**: on its own, or mixed with sparkling water, juice or tea and ice as a cocktail.\n- **Leftover fruit**: can go into cooking once the alcohol is gone.\n\nOne practical note that the articles don't spell out: infusion times and food-safety details vary a lot by ingredient, so if you try it, look up guidance for the specific fruit or herb you plan to use.\n\nAnyone here into home infusions? Curious what combinations people have found work best, especially with tea or local fruit.\n",
+     "body_html": "<p>Vodka has a reputation for being the neutral one. Clear, mostly flavourless, easy to mix, and not something people usually talk about beyond cocktails. Vodka infusion is the other side of that: instead of mixing vodka into a drink at the last minute, you leave fruit, herbs, tea or other ingredients sitting in it for days or months, and let the spirit take on their flavour and colour.</p>\n<p>I went through the articles on the Bunnyville (龐尼維爾) website about vodka infusion to see how a Taiwanese distillery describes the idea. Bunnyville is the Taoyuan distillery behind Spring Vodka (冷泉伏特加), so this is written from a producer's point of view, but the explanation itself is pretty general. Here's a summary.</p>\n<h2>What \"vodka infusion\" means</h2>\n<p>The short version from Bunnyville's article \"獨一無二的風味生活 vodka infusion\" (A One-of-a-Kind Flavoured Life): there is no fixed recipe and no single method. Fruit, flowers, tea leaves, even coffee beans can be soaked in vodka, and the natural flavour and colour of those ingredients blend into the spirit. The result keeps the aroma of the ingredient while adding the character of the alcohol, and the article's point is that no two jars taste exactly the same.</p>\n<p>The same article connects this to older traditions. It mentions the Chinese custom of brewing a jar of wine in the year a baby is born and keeping it: for a boy, to open when he returns home after success in the imperial examinations (狀元紅, \"zhuangyuan hong\"), and for a girl, to serve guests at her wedding (女兒紅, \"nü'er hong\"). It also notes a downside of traditional grain ferments made without distillation: if conditions aren't controlled well they can go mouldy, which makes the quality unstable. Modern home infusion avoids that problem by starting from a finished, distilled spirit bought off the shelf.</p>\n<p>[Image 2]</p>\n<h2>Why vodka, and not rice wine or kaoliang?</h2>\n<p>This is the part I found most useful. Bunnyville writes that a common modern DIY approach is to buy a high-proof spirit such as rice wine (米酒) or kaoliang (高粱) and soak ingredients in it, but those spirits tend to be harsh and pungent, so younger drinkers aren't especially keen on the result. In Europe and America, vodka is the usual base for flavoured infusions, because it is the most neutral spirit: it pairs with almost any ingredient and doesn't overpower the flavour of what you're infusing.</p>\n<p>So the neutrality that makes vodka seem \"boring\" in a tasting is exactly what makes it a good blank canvas for infusion.</p>\n<p>A second Bunnyville article, \"全球正在瘋狂的 Vodka 新喝法 Vodka Infusion\" (Vodka Infusion, the New Way of Drinking Vodka Sweeping the World), adds some context on flavoured vodka in general. It says that concerns about chemical flavour additives in commercial flavoured vodkas, and labelling rules requiring flavoured spirits to state where the flavouring comes from, are part of why homemade \"vodka infusion\" quietly spread: fresh fruit, vegetables, tea and herbs combined with vodka and left for a few days or a few months.</p>\n<h2>What do you do with it once it's ready?</h2>\n<p>According to that second article, the infused spirit doesn't have to be drunk on its own. It can be turned into a cocktail by adding sparkling water, fresh juice or tea, a little more vodka and ice. The article also suggests a use for the leftovers: once the alcohol in the jar has been used up, keep the fruit, because it can be used in cooking.</p>\n<p>The first article focuses more on the waiting and the look of it: after days or months of soaking, opening the jar and tasting it is described as the fun part, and jars of fruit and fresh herbs lined up on a shelf are compared to art pieces.</p>\n<h2>Where Spring Vodka fits in</h2>\n<p>Since infusion depends on a neutral base, it's worth knowing what the base is. Bunnyville's product page describes Spring Vodka (40%, 700 ml) as being saccharified and fermented in Taiwan and purified by continuous column distillation, with a clean, smooth taste. The distillery's process article says it is made from a single grain, wheat, fermented and first distilled in a pot still, then passed through a continuous reflux column still, and finally filtered through Japanese activated charcoal. It also says the vodka is made with natural spring water and has a sweet spring-water note on the finish. Whether that matters much once fruit has been sitting in it for weeks is a fair question, but neutrality is the quality the infusion articles emphasise.</p>\n<h2>Quick summary</h2>\n<ul>\n<li><strong>Vodka infusion</strong> = soaking fruit, flowers, tea, herbs or similar ingredients in vodka for days to months.</li>\n<li><strong>No fixed recipe</strong>: the ingredient decides the flavour and colour.</li>\n<li><strong>Why vodka</strong>: it's neutral, so it doesn't cover up the ingredient, unlike harsher bases such as rice wine or kaoliang.</li>\n<li><strong>How to drink it</strong>: on its own, or mixed with sparkling water, juice or tea and ice as a cocktail.</li>\n<li><strong>Leftover fruit</strong>: can go into cooking once the alcohol is gone.</li>\n</ul>\n<p>One practical note that the articles don't spell out: infusion times and food-safety details vary a lot by ingredient, so if you try it, look up guidance for the specific fruit or herb you plan to use.</p>\n<p>Anyone here into home infusions? Curious what combinations people have found work best, especially with tea or local fruit.</p>",
+     "tags": [
+      "vodka infusion",
+      "infused vodka",
+      "flavoured spirits",
+      "Taiwan spirits",
+      "Bunnyville",
+      "Spring Vodka",
+      "home infusion",
+      "cocktails"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/posts/infusionPic0.jpg",
+       "role": "cover",
+       "alt": "GQ Taiwan article page \"獨一無二的風味生活\" with fruit, mint and infused drinks",
+       "caption": "Official image from bunnyville.co: a GQ Taiwan feature titled \"獨一無二的風味生活\" (A One-of-a-Kind Flavoured Life), showing fruit, herbs and infused drinks.",
+       "file": "img/2026-12-22/bv1-reddit-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/bv1-reddit-1.jpg",
+       "original": "https://bunnyville.co/images/posts/infusionPic0.jpg",
+       "size": [
+        800,
+        850
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/springvodka_o2.jpg",
+       "role": "inline",
+       "alt": "Bunnyville Spring Vodka bottle",
+       "caption": "Official image: close-up of a frosted Bunnyville Spring Vodka (冷泉伏特加) bottle, bunnyville.co.",
+       "file": "img/2026-12-22/bv1-reddit-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/bv1-reddit-2.jpg",
+       "original": "https://bunnyville.co/images/springvodka_o2.jpg",
+       "size": [
+        720,
+        720
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "vodka-infusion-diy-flavoured-spirits-explained-en",
+     "sources": [
+      "https://bunnyville.co/posts/894.html",
+      "https://bunnyville.co/posts/983.html",
+      "https://bunnyville.co/products/spring-vodka-40-700ml.html",
+      "https://bunnyville.co/posts/wp_192.html"
+     ],
+     "voice": "casual"
+    }
+   ]
+  },
+  {
+   "id": "matters",
+   "name": "Matters",
+   "platform_url": "https://matters.town/",
+   "lang": "zh",
+   "anchor": "#matters",
+   "rules": "Matters 為長文社群，可貼 Markdown；轉載文請保留文末原文出處。品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "bv2-matters",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "80% 的「生命之泉」是什麼？從龐尼維爾官方資料看高酒精度冷泉烈酒的規格、飲用提醒與 15 款居家調飲",
+     "body": "在烈酒店的架上，看到一瓶標示 80% 的酒，很多人的第一個反應是：這要怎麼喝？龐尼維爾（Bunnyville）的「生命之泉 80%」（Spring of Life 80%）就是這樣一款高酒精度的冷泉烈酒。本文整理龐尼維爾官網產品頁、首頁與官方酒譜文章中關於生命之泉的公開資料，說明它的規格、官方的飲用提醒，以及官網列出的居家調飲做法，提供想了解這類高度數烈酒的讀者參考。\n\n## 生命之泉 80% 的基本規格\n\n依龐尼維爾官網產品頁，生命之泉的主要規格如下：\n\n- **品名：**生命之泉 80% 500ml\n- **原料：**冷泉精餾烈酒\n- **酒精度：**80%\n- **容量：**500ml\n- **售價：**NT$959\n- **分類：**伏特加\n\n產品頁的說明寫道，這是高酒精度的「生命之泉」規格，適合調酒基底或需高度數場合，並提醒請務必適量稀釋品飲。\n\n首頁的產品介紹則用「全台最高蒸餾塔工藝極限！高達 80% ABV 極致純度冷泉烈酒，全在地發酵分餾排除雜質，燃燒調酒與浸泡首選」來描述它，並列出的風味關鍵字是「極致純淨、甘冽冷泉、無雜質酒精張力」。\n\n## 官方品飲筆記怎麼說\n\n產品頁的品飲筆記分成三部分：\n\n- **香氣：**強烈潔淨酒精與穀物感。\n- **口感：**高度數需加水／調飲。\n- **尾韻：**強烈餘韻。\n\n可以看出，官方並不建議直接純飲，而是強調加水或調飲。這也和產品頁「請務必適量稀釋品飲」的提醒一致。80% 的酒精濃度是一般 40% 伏特加的兩倍，少量就能提供明顯的酒感，因此官方酒譜中的用量也多半只有 10 到 20cc。\n\n## 和冷泉伏特加的關係\n\n生命之泉和龐尼維爾的「冷泉伏特加」（Spring Vodka）屬於同一個伏特加分類。生命之泉是其中酒精度更高的版本，產品頁標示原料為「冷泉精餾烈酒」；從官方的定位來看，它偏向作為調酒基底、浸泡或需要高度數的用途。\n\n[圖片 2]\n\n## 官方列出的 15 款居家調飲\n\n龐尼維爾官網有一篇〈兔兔生命之泉80% 15個居家安心酒譜〉，列出 15 種以生命之泉為基底的調飲。以下依原文整理其中幾款，用量都照官方酒譜：\n\n**1. 可樂檸檬**\n生命之泉 20cc 放入加了冰塊的酒杯，再倒入一罐可樂，最後加入檸檬片。\n\n**2. 螺絲起子（柳橙汁）**\n生命之泉 20cc 放入加了冰塊的酒杯，倒入一罐柳橙汁，最後加入檸檬片。官方稱這就是最有名的調酒「螺絲起子」。\n\n**3. 桑葚酒氣泡飲**\n生命之泉 10cc 和 50cc 的兔兔桑葚酒放入加了冰塊的酒杯，再加入氣泡水或葡萄汁。\n\n**4. 梅子綠茶養樂多**\n生命之泉 20cc 放入加了冰塊的酒杯，倒入 100cc 梅子酒，再加入 100cc 綠茶和 50cc 養樂多，最後可加檸檬片。\n\n**5. 蜂蜜雪碧**\n生命之泉 20cc 放入加了冰塊的酒杯，倒入 100cc 蜂蜜水和 100cc 雪碧，最後加入檸檬片。\n\n**6. 海鹽檸檬通寧**\n生命之泉 20cc 放入加了冰塊的酒杯，加入 200cc 海鹽檸檬飲，最後倒入氣泡水或通寧水。\n\n**7. 綠茶養樂多**\n生命之泉 20cc 放入加了冰塊的酒杯，加入 200cc 綠茶和 50cc 養樂多。\n\n**8. 生薑紅茶（可熱飲）**\n生命之泉 20cc 和紅茶 200cc、幾片生薑一起煮熱，可以熱熱喝，想喝冰的可以加冰塊。這是 15 款中少數的熱飲做法。\n\n**9. 荔枝紅茶**\n生命之泉 20cc 倒入加有冰塊的酒杯，再倒入 50cc 兔兔荔枝酒和 200cc 紅茶。\n\n**10. 蔓越莓檸檬**\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 200cc 蔓越莓汁，再加入檸檬片。\n\n**11. 雪碧檸檬**\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 300cc 雪碧，再加入幾片檸檬片。\n\n**12. 芭樂鳳梨**\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 100cc 芭樂汁和 100cc 鳳梨汁。\n\n其餘幾款包括美式咖啡搭配海鹽檸檬飲、綜合果汁，以及一道以生命之泉燉煮的雞湯料理。\n\n## 從酒譜看出的幾個共通點\n\n把這 15 款做法放在一起看，可以整理出幾個共通點：\n\n1. **用量少。**大多數做法只用 10 到 20cc 的生命之泉，再搭配 200 到 300cc 左右的飲料稀釋。\n2. **多半加冰塊。**除了熱飲和料理，多數做法都先在杯中放入冰塊。\n3. **搭配的飲品很日常。**可樂、雪碧、綠茶、紅茶、果汁、養樂多，多是便利商店或家中常見的飲料。\n4. **檸檬片常用來收尾。**不少做法最後會加一片檸檬片。\n\n這些共通點也呼應了產品頁「高度數需加水／調飲」的說明：生命之泉在官方酒譜中扮演的是提供酒感的基底，而不是直接入口的主角。\n\n## 媒體報導中的另一種用途\n\n產品頁收錄了 ETtoday 東森新聞雲 2020 年 2 月 13 日的報導，提到品牌當時示範以生命之泉調製外用酒精液；報導也引述醫師說明，不宜據此宣稱「體內消毒」。這與飲用方式無關，飲用時仍以「適量稀釋品飲」的提醒為準。\n\n## 購買資訊\n\n依產品頁說明，可至龐尼維爾直營門市購買（台北市大安區永康街 13 巷 1 號），或加入官方 LINE @tutu9 諮詢。價格與庫存請以門市現場資訊為準。\n\n## 小結\n\n生命之泉 80% 是龐尼維爾伏特加系列中的高酒精度規格，500ml、NT$959，官方定位為調酒基底或需高度數的場合。官方說明強調需要加水或調飲，15 款居家酒譜也大多以 20cc 左右的生命之泉搭配飲料稀釋。先了解它的濃度與稀釋方式，再依官方酒譜調整比例，會是比較穩妥的做法。\n\n飲酒過量，有害健康；禁止酒駕；未滿十八歲禁止飲酒。\n",
+     "body_format": "markdown",
+     "body_markdown": "在烈酒店的架上，看到一瓶標示 80% 的酒，很多人的第一個反應是：這要怎麼喝？龐尼維爾（Bunnyville）的「生命之泉 80%」（Spring of Life 80%）就是這樣一款高酒精度的冷泉烈酒。本文整理龐尼維爾官網產品頁、首頁與官方酒譜文章中關於生命之泉的公開資料，說明它的規格、官方的飲用提醒，以及官網列出的居家調飲做法，提供想了解這類高度數烈酒的讀者參考。\n\n## 生命之泉 80% 的基本規格\n\n依龐尼維爾官網產品頁，生命之泉的主要規格如下：\n\n- **品名：**生命之泉 80% 500ml\n- **原料：**冷泉精餾烈酒\n- **酒精度：**80%\n- **容量：**500ml\n- **售價：**NT$959\n- **分類：**伏特加\n\n產品頁的說明寫道，這是高酒精度的「生命之泉」規格，適合調酒基底或需高度數場合，並提醒請務必適量稀釋品飲。\n\n首頁的產品介紹則用「全台最高蒸餾塔工藝極限！高達 80% ABV 極致純度冷泉烈酒，全在地發酵分餾排除雜質，燃燒調酒與浸泡首選」來描述它，並列出的風味關鍵字是「極致純淨、甘冽冷泉、無雜質酒精張力」。\n\n## 官方品飲筆記怎麼說\n\n產品頁的品飲筆記分成三部分：\n\n- **香氣：**強烈潔淨酒精與穀物感。\n- **口感：**高度數需加水／調飲。\n- **尾韻：**強烈餘韻。\n\n可以看出，官方並不建議直接純飲，而是強調加水或調飲。這也和產品頁「請務必適量稀釋品飲」的提醒一致。80% 的酒精濃度是一般 40% 伏特加的兩倍，少量就能提供明顯的酒感，因此官方酒譜中的用量也多半只有 10 到 20cc。\n\n## 和冷泉伏特加的關係\n\n生命之泉和龐尼維爾的「冷泉伏特加」（Spring Vodka）屬於同一個伏特加分類。生命之泉是其中酒精度更高的版本，產品頁標示原料為「冷泉精餾烈酒」；從官方的定位來看，它偏向作為調酒基底、浸泡或需要高度數的用途。\n\n[圖片 2]\n\n## 官方列出的 15 款居家調飲\n\n龐尼維爾官網有一篇〈兔兔生命之泉80% 15個居家安心酒譜〉，列出 15 種以生命之泉為基底的調飲。以下依原文整理其中幾款，用量都照官方酒譜：\n\n**1. 可樂檸檬**\n生命之泉 20cc 放入加了冰塊的酒杯，再倒入一罐可樂，最後加入檸檬片。\n\n**2. 螺絲起子（柳橙汁）**\n生命之泉 20cc 放入加了冰塊的酒杯，倒入一罐柳橙汁，最後加入檸檬片。官方稱這就是最有名的調酒「螺絲起子」。\n\n**3. 桑葚酒氣泡飲**\n生命之泉 10cc 和 50cc 的兔兔桑葚酒放入加了冰塊的酒杯，再加入氣泡水或葡萄汁。\n\n**4. 梅子綠茶養樂多**\n生命之泉 20cc 放入加了冰塊的酒杯，倒入 100cc 梅子酒，再加入 100cc 綠茶和 50cc 養樂多，最後可加檸檬片。\n\n**5. 蜂蜜雪碧**\n生命之泉 20cc 放入加了冰塊的酒杯，倒入 100cc 蜂蜜水和 100cc 雪碧，最後加入檸檬片。\n\n**6. 海鹽檸檬通寧**\n生命之泉 20cc 放入加了冰塊的酒杯，加入 200cc 海鹽檸檬飲，最後倒入氣泡水或通寧水。\n\n**7. 綠茶養樂多**\n生命之泉 20cc 放入加了冰塊的酒杯，加入 200cc 綠茶和 50cc 養樂多。\n\n**8. 生薑紅茶（可熱飲）**\n生命之泉 20cc 和紅茶 200cc、幾片生薑一起煮熱，可以熱熱喝，想喝冰的可以加冰塊。這是 15 款中少數的熱飲做法。\n\n**9. 荔枝紅茶**\n生命之泉 20cc 倒入加有冰塊的酒杯，再倒入 50cc 兔兔荔枝酒和 200cc 紅茶。\n\n**10. 蔓越莓檸檬**\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 200cc 蔓越莓汁，再加入檸檬片。\n\n**11. 雪碧檸檬**\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 300cc 雪碧，再加入幾片檸檬片。\n\n**12. 芭樂鳳梨**\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 100cc 芭樂汁和 100cc 鳳梨汁。\n\n其餘幾款包括美式咖啡搭配海鹽檸檬飲、綜合果汁，以及一道以生命之泉燉煮的雞湯料理。\n\n## 從酒譜看出的幾個共通點\n\n把這 15 款做法放在一起看，可以整理出幾個共通點：\n\n1. **用量少。**大多數做法只用 10 到 20cc 的生命之泉，再搭配 200 到 300cc 左右的飲料稀釋。\n2. **多半加冰塊。**除了熱飲和料理，多數做法都先在杯中放入冰塊。\n3. **搭配的飲品很日常。**可樂、雪碧、綠茶、紅茶、果汁、養樂多，多是便利商店或家中常見的飲料。\n4. **檸檬片常用來收尾。**不少做法最後會加一片檸檬片。\n\n這些共通點也呼應了產品頁「高度數需加水／調飲」的說明：生命之泉在官方酒譜中扮演的是提供酒感的基底，而不是直接入口的主角。\n\n## 媒體報導中的另一種用途\n\n產品頁收錄了 ETtoday 東森新聞雲 2020 年 2 月 13 日的報導，提到品牌當時示範以生命之泉調製外用酒精液；報導也引述醫師說明，不宜據此宣稱「體內消毒」。這與飲用方式無關，飲用時仍以「適量稀釋品飲」的提醒為準。\n\n## 購買資訊\n\n依產品頁說明，可至龐尼維爾直營門市購買（台北市大安區永康街 13 巷 1 號），或加入官方 LINE @tutu9 諮詢。價格與庫存請以門市現場資訊為準。\n\n## 小結\n\n生命之泉 80% 是龐尼維爾伏特加系列中的高酒精度規格，500ml、NT$959，官方定位為調酒基底或需高度數的場合。官方說明強調需要加水或調飲，15 款居家酒譜也大多以 20cc 左右的生命之泉搭配飲料稀釋。先了解它的濃度與稀釋方式，再依官方酒譜調整比例，會是比較穩妥的做法。\n\n飲酒過量，有害健康；禁止酒駕；未滿十八歲禁止飲酒。\n",
+     "body_html": "<p>在烈酒店的架上，看到一瓶標示 80% 的酒，很多人的第一個反應是：這要怎麼喝？龐尼維爾（Bunnyville）的「生命之泉 80%」（Spring of Life 80%）就是這樣一款高酒精度的冷泉烈酒。本文整理龐尼維爾官網產品頁、首頁與官方酒譜文章中關於生命之泉的公開資料，說明它的規格、官方的飲用提醒，以及官網列出的居家調飲做法，提供想了解這類高度數烈酒的讀者參考。</p>\n<h2>生命之泉 80% 的基本規格</h2>\n<p>依龐尼維爾官網產品頁，生命之泉的主要規格如下：</p>\n<ul>\n<li><strong>品名：</strong>生命之泉 80% 500ml</li>\n<li><strong>原料：</strong>冷泉精餾烈酒</li>\n<li><strong>酒精度：</strong>80%</li>\n<li><strong>容量：</strong>500ml</li>\n<li><strong>售價：</strong>NT$959</li>\n<li><strong>分類：</strong>伏特加</li>\n</ul>\n<p>產品頁的說明寫道，這是高酒精度的「生命之泉」規格，適合調酒基底或需高度數場合，並提醒請務必適量稀釋品飲。</p>\n<p>首頁的產品介紹則用「全台最高蒸餾塔工藝極限！高達 80% ABV 極致純度冷泉烈酒，全在地發酵分餾排除雜質，燃燒調酒與浸泡首選」來描述它，並列出的風味關鍵字是「極致純淨、甘冽冷泉、無雜質酒精張力」。</p>\n<h2>官方品飲筆記怎麼說</h2>\n<p>產品頁的品飲筆記分成三部分：</p>\n<ul>\n<li><strong>香氣：</strong>強烈潔淨酒精與穀物感。</li>\n<li><strong>口感：</strong>高度數需加水／調飲。</li>\n<li><strong>尾韻：</strong>強烈餘韻。</li>\n</ul>\n<p>可以看出，官方並不建議直接純飲，而是強調加水或調飲。這也和產品頁「請務必適量稀釋品飲」的提醒一致。80% 的酒精濃度是一般 40% 伏特加的兩倍，少量就能提供明顯的酒感，因此官方酒譜中的用量也多半只有 10 到 20cc。</p>\n<h2>和冷泉伏特加的關係</h2>\n<p>生命之泉和龐尼維爾的「冷泉伏特加」（Spring Vodka）屬於同一個伏特加分類。生命之泉是其中酒精度更高的版本，產品頁標示原料為「冷泉精餾烈酒」；從官方的定位來看，它偏向作為調酒基底、浸泡或需要高度數的用途。</p>\n<p>[圖片 2]</p>\n<h2>官方列出的 15 款居家調飲</h2>\n<p>龐尼維爾官網有一篇〈兔兔生命之泉80% 15個居家安心酒譜〉，列出 15 種以生命之泉為基底的調飲。以下依原文整理其中幾款，用量都照官方酒譜：</p>\n<p><strong>1. 可樂檸檬</strong>\n生命之泉 20cc 放入加了冰塊的酒杯，再倒入一罐可樂，最後加入檸檬片。</p>\n<p><strong>2. 螺絲起子（柳橙汁）</strong>\n生命之泉 20cc 放入加了冰塊的酒杯，倒入一罐柳橙汁，最後加入檸檬片。官方稱這就是最有名的調酒「螺絲起子」。</p>\n<p><strong>3. 桑葚酒氣泡飲</strong>\n生命之泉 10cc 和 50cc 的兔兔桑葚酒放入加了冰塊的酒杯，再加入氣泡水或葡萄汁。</p>\n<p><strong>4. 梅子綠茶養樂多</strong>\n生命之泉 20cc 放入加了冰塊的酒杯，倒入 100cc 梅子酒，再加入 100cc 綠茶和 50cc 養樂多，最後可加檸檬片。</p>\n<p><strong>5. 蜂蜜雪碧</strong>\n生命之泉 20cc 放入加了冰塊的酒杯，倒入 100cc 蜂蜜水和 100cc 雪碧，最後加入檸檬片。</p>\n<p><strong>6. 海鹽檸檬通寧</strong>\n生命之泉 20cc 放入加了冰塊的酒杯，加入 200cc 海鹽檸檬飲，最後倒入氣泡水或通寧水。</p>\n<p><strong>7. 綠茶養樂多</strong>\n生命之泉 20cc 放入加了冰塊的酒杯，加入 200cc 綠茶和 50cc 養樂多。</p>\n<p><strong>8. 生薑紅茶（可熱飲）</strong>\n生命之泉 20cc 和紅茶 200cc、幾片生薑一起煮熱，可以熱熱喝，想喝冰的可以加冰塊。這是 15 款中少數的熱飲做法。</p>\n<p><strong>9. 荔枝紅茶</strong>\n生命之泉 20cc 倒入加有冰塊的酒杯，再倒入 50cc 兔兔荔枝酒和 200cc 紅茶。</p>\n<p><strong>10. 蔓越莓檸檬</strong>\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 200cc 蔓越莓汁，再加入檸檬片。</p>\n<p><strong>11. 雪碧檸檬</strong>\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 300cc 雪碧，再加入幾片檸檬片。</p>\n<p><strong>12. 芭樂鳳梨</strong>\n生命之泉 20cc 倒入加有冰塊的酒杯，倒入 100cc 芭樂汁和 100cc 鳳梨汁。</p>\n<p>其餘幾款包括美式咖啡搭配海鹽檸檬飲、綜合果汁，以及一道以生命之泉燉煮的雞湯料理。</p>\n<h2>從酒譜看出的幾個共通點</h2>\n<p>把這 15 款做法放在一起看，可以整理出幾個共通點：</p>\n<ol>\n<li><strong>用量少。</strong>大多數做法只用 10 到 20cc 的生命之泉，再搭配 200 到 300cc 左右的飲料稀釋。</li>\n<li><strong>多半加冰塊。</strong>除了熱飲和料理，多數做法都先在杯中放入冰塊。</li>\n<li><strong>搭配的飲品很日常。</strong>可樂、雪碧、綠茶、紅茶、果汁、養樂多，多是便利商店或家中常見的飲料。</li>\n<li><strong>檸檬片常用來收尾。</strong>不少做法最後會加一片檸檬片。</li>\n</ol>\n<p>這些共通點也呼應了產品頁「高度數需加水／調飲」的說明：生命之泉在官方酒譜中扮演的是提供酒感的基底，而不是直接入口的主角。</p>\n<h2>媒體報導中的另一種用途</h2>\n<p>產品頁收錄了 ETtoday 東森新聞雲 2020 年 2 月 13 日的報導，提到品牌當時示範以生命之泉調製外用酒精液；報導也引述醫師說明，不宜據此宣稱「體內消毒」。這與飲用方式無關，飲用時仍以「適量稀釋品飲」的提醒為準。</p>\n<h2>購買資訊</h2>\n<p>依產品頁說明，可至龐尼維爾直營門市購買（台北市大安區永康街 13 巷 1 號），或加入官方 LINE @tutu9 諮詢。價格與庫存請以門市現場資訊為準。</p>\n<h2>小結</h2>\n<p>生命之泉 80% 是龐尼維爾伏特加系列中的高酒精度規格，500ml、NT$959，官方定位為調酒基底或需高度數的場合。官方說明強調需要加水或調飲，15 款居家酒譜也大多以 20cc 左右的生命之泉搭配飲料稀釋。先了解它的濃度與稀釋方式，再依官方酒譜調整比例，會是比較穩妥的做法。</p>\n<p>飲酒過量，有害健康；禁止酒駕；未滿十八歲禁止飲酒。</p>",
+     "tags": [
+      "生命之泉",
+      "Spring of Life",
+      "80% 烈酒",
+      "龐尼維爾",
+      "冷泉伏特加",
+      "調酒",
+      "居家調飲"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/spring-of-life.jpg",
+       "role": "cover",
+       "alt": "龐尼維爾 生命之泉 80% 瓶身",
+       "caption": "官方產品照：龐尼維爾「生命之泉 80%」（bunnyville.co）",
+       "file": "img/2026-12-22/bv2-matters-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/bv2-matters-1.jpg",
+       "original": "https://bunnyville.co/images/products/spring-of-life.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/__________.jpg",
+       "role": "inline",
+       "alt": "生命之泉 80% 加可樂與檸檬片的調飲示意",
+       "caption": "官方圖片：生命之泉 80% 20cc 搭配可樂 200cc 與檸檬片的調飲示意（bunnyville.co 官方酒譜）",
+       "file": "img/2026-12-22/bv2-matters-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/bv2-matters-2.jpg",
+       "original": "https://bunnyville.co/images/__________.jpg",
+       "size": [
+        1181,
+        1181
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "spring-of-life-80-percent-spirit-specs-and-home-mixes-zh",
+     "sources": [
+      "https://bunnyville.co/products/spring-of-life-80-500ml.html",
+      "https://bunnyville.co/",
+      "https://bunnyville.co/posts/1591.html"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "mobile01",
+   "name": "Mobile01",
+   "platform_url": "https://www.mobile01.com/",
+   "lang": "zh",
+   "anchor": "#mobile01",
+   "rules": "Mobile01 各討論區禁止未經授權的廣告與業配；品牌文需在允許的版區以分享文形式發表，發文的人須自行加上與品牌的關係揭露，不要留購買連結洗版。版規不允許就不要發。",
+   "posts": [
+    {
+     "slot": "bv3-mobile01",
+     "kind": "bunnyville",
+     "lang": "zh",
+     "title": "「百次蒸餾」是什麼意思？從龐尼維爾官方說明看冷泉伏特加的小麥原料、壺式蒸餾、連續回流蒸餾與活性碳過濾",
+     "body": "買伏特加時，常會看到「多次蒸餾」、「五次蒸餾」甚至「百次蒸餾」這類說法。蒸餾次數聽起來越多越純，但實際的製程不一定是把同一批酒重複蒸餾一百次。龐尼維爾（Bunnyville）官網有一篇專門回答「冷泉伏特加經過幾次蒸餾」的文章，本文整理這篇文章、產品頁與首頁的公開資料，說明官方如何解釋冷泉伏特加的製程，以及「等同於百次重複蒸餾」這句話的意思。\n\n【大家最常問的問題：蒸餾幾次？】\n\n龐尼維爾官網文章〈兔兔酒冷泉伏特加製成大公開解答2個專業問題〉開頭就提到，很多人對冷泉伏特加（Spring Vodka）的製成方式很好奇，最常問的問題之一就是經過幾次蒸餾。\n\n官方的回答是：冷泉伏特加由單一穀物（小麥）作為原料，經過糖化、液態發酵後，第一次採用單式蒸餾器（pot still）做第一次蒸餾，萃取出「原酒」；再經過連續回流蒸餾器（Reflux Column Still），讓酒「無限」回流，取出最純淨的酒體。文章接著寫道，此過程已超越傳統的 pot still 的百次蒸餾法。\n\n文章也提到，冷泉伏特加特別之處在於使用天然「泉水」釀製，最後再經過日本活性碳過濾，得到最純淨的酒質。結論是：冷泉伏特加是通過等同於百次重複蒸餾、精煉、過濾的方法，得到無色、無味、透明的酒體。\n\n換句話說，官方所說的「百次」，指的是連續回流蒸餾帶來的純化效果，相當於傳統壺式蒸餾反覆進行很多次，而不是字面上把酒蒸餾一百次。\n\n[圖片 2]\n\n【製程拆成四個步驟】\n\n把官方說明整理成步驟，大致如下：\n\n1. 原料與糖化發酵：以單一穀物小麥為原料，經過糖化與液態發酵。\n2. 第一次蒸餾：使用單式蒸餾器（pot still），萃取出「原酒」。\n3. 連續回流蒸餾：原酒進入連續回流蒸餾器，讓酒反覆回流，取出最純淨的酒體。\n4. 過濾：最後經過日本活性碳過濾。\n\n這四個步驟中，第二步和第三步使用的是不同類型的蒸餾設備：先用壺式蒸餾器取得原酒，再用回流蒸餾器進一步純化。\n\n【回流蒸餾器和壺式蒸餾器差在哪？】\n\n壺式蒸餾器（pot still）是一批一批蒸餾的設備，傳統上會用「蒸餾幾次」來描述純化程度。連續回流蒸餾器則是讓酒氣在塔內反覆冷凝、回流、再蒸發，在一次連續的過程中達到多次分離的效果。官方文章用「讓酒『無限』回流」來形容這個過程，並以此說明為什麼可以說「等同於百次重複蒸餾」。\n\n同一篇文章也回答了第二個問題：酒廠設備和一般酒廠有什麼不同。官方列出三點：\n\n・酒廠採用美國設計、七米高的連續回流蒸餾器（Reflux Column Still）。\n・蒸餾過程採用電腦設備控制，可精準排除天然發酵所產生的甲醇及油脂，去除酒體外「非純淨」的元素。\n・冷泉伏特加顧名思義，是用天然冷泉跟小麥共同釀造出來的酒體，尾韻有山泉水的甘甜味。\n\n文章最後附上一張依照酒廠設備手工繪製的圖表，也就是本文附圖中的製程手繪圖。\n\n【產品頁上的規格與描述】\n\n依冷泉伏特加 40% 700ml 產品頁：\n\n・酒精度：40%\n・容量：700ml\n・售價：NT$459\n・桶型／製程：不適用（伏特加精餾）\n\n產品頁的工藝描述寫道：「台灣在地完整糖化發酵，以高塔連續精餾純化；口感甘冽順喉」。品飲筆記則是：香氣為潔淨穀物與清泉感，口感甘冽順喉，尾韻清爽乾淨。\n\n首頁的產品介紹則稱冷泉伏特加為「台灣伏特加第一品牌」，並寫道它是「全台唯一在台灣發酵蒸餾的伏特加，精選小麥釀造，如絲綢般純淨滑順」，風味關鍵字是「天然芋香尾韻回甘」。產品頁與首頁的說法都指向同一個重點：在台灣完成發酵，並以高塔連續精餾純化。\n\n另外，產品頁列出的獲獎紀錄為「2015–2020 年間多次 SFWSC／ISC 銀牌（冷泉伏特加）」。\n\n【關於原料的一點說明】\n\n官方製程文章明確寫道，冷泉伏特加由單一穀物「小麥」作為原料，首頁也寫「精選小麥釀造」。產品頁的原料欄則寫「台灣優質米麴與冷泉水」，其中米麴是製酒時用來糖化的麴。兩者描述的角度不同，本文以製程文章與首頁所寫的小麥為主要原料說明。\n\n【怎麼理解「蒸餾次數」這類標示】\n\n從官方說明可以看出，蒸餾次數不一定能直接在不同產品之間比較：\n\n・壺式蒸餾是一批一批進行，次數代表重複蒸餾的次數。\n・連續回流蒸餾是在塔內反覆回流，官方以「等同於百次」來描述其純化效果。\n・過濾（例如活性碳過濾）也是純化的一部分，官方把它和蒸餾一起列入「精煉過濾」的方法。\n\n因此，看到「百次蒸餾」這類說法時，可以進一步了解它指的是設備與製程，而不只是一個數字。\n\n【購買資訊】\n\n依產品頁，可至龐尼維爾直營門市購買（台北市大安區永康街 13 巷 1 號），或加入官方 LINE @tutu9 諮詢。價格與庫存請以門市現場資訊為準。\n\n【小結】\n\n龐尼維爾官方對「冷泉伏特加蒸餾幾次」的回答，是一段製程：小麥糖化發酵後，先以壺式蒸餾器取得原酒，再經七米高的連續回流蒸餾器反覆回流純化，最後以日本活性碳過濾。官方因此說，這個過程「等同於百次重複蒸餾精煉過濾」。\n\n飲酒過量，有害健康；禁止酒駕；未滿十八歲禁止飲酒。\n",
+     "body_format": "plain",
+     "body_markdown": "買伏特加時，常會看到「多次蒸餾」、「五次蒸餾」甚至「百次蒸餾」這類說法。蒸餾次數聽起來越多越純，但實際的製程不一定是把同一批酒重複蒸餾一百次。龐尼維爾（Bunnyville）官網有一篇專門回答「冷泉伏特加經過幾次蒸餾」的文章，本文整理這篇文章、產品頁與首頁的公開資料，說明官方如何解釋冷泉伏特加的製程，以及「等同於百次重複蒸餾」這句話的意思。\n\n## 大家最常問的問題：蒸餾幾次？\n\n龐尼維爾官網文章〈兔兔酒冷泉伏特加製成大公開解答2個專業問題〉開頭就提到，很多人對冷泉伏特加（Spring Vodka）的製成方式很好奇，最常問的問題之一就是經過幾次蒸餾。\n\n官方的回答是：冷泉伏特加由單一穀物（小麥）作為原料，經過糖化、液態發酵後，第一次採用單式蒸餾器（pot still）做第一次蒸餾，萃取出「原酒」；再經過連續回流蒸餾器（Reflux Column Still），讓酒「無限」回流，取出最純淨的酒體。文章接著寫道，此過程已超越傳統的 pot still 的百次蒸餾法。\n\n文章也提到，冷泉伏特加特別之處在於使用天然「泉水」釀製，最後再經過日本活性碳過濾，得到最純淨的酒質。結論是：冷泉伏特加是通過等同於百次重複蒸餾、精煉、過濾的方法，得到無色、無味、透明的酒體。\n\n換句話說，官方所說的「百次」，指的是連續回流蒸餾帶來的純化效果，相當於傳統壺式蒸餾反覆進行很多次，而不是字面上把酒蒸餾一百次。\n\n[圖片 2]\n\n## 製程拆成四個步驟\n\n把官方說明整理成步驟，大致如下：\n\n1. **原料與糖化發酵：**以單一穀物小麥為原料，經過糖化與液態發酵。\n2. **第一次蒸餾：**使用單式蒸餾器（pot still），萃取出「原酒」。\n3. **連續回流蒸餾：**原酒進入連續回流蒸餾器，讓酒反覆回流，取出最純淨的酒體。\n4. **過濾：**最後經過日本活性碳過濾。\n\n這四個步驟中，第二步和第三步使用的是不同類型的蒸餾設備：先用壺式蒸餾器取得原酒，再用回流蒸餾器進一步純化。\n\n## 回流蒸餾器和壺式蒸餾器差在哪？\n\n壺式蒸餾器（pot still）是一批一批蒸餾的設備，傳統上會用「蒸餾幾次」來描述純化程度。連續回流蒸餾器則是讓酒氣在塔內反覆冷凝、回流、再蒸發，在一次連續的過程中達到多次分離的效果。官方文章用「讓酒『無限』回流」來形容這個過程，並以此說明為什麼可以說「等同於百次重複蒸餾」。\n\n同一篇文章也回答了第二個問題：酒廠設備和一般酒廠有什麼不同。官方列出三點：\n\n- 酒廠採用美國設計、七米高的連續回流蒸餾器（Reflux Column Still）。\n- 蒸餾過程採用電腦設備控制，可精準排除天然發酵所產生的甲醇及油脂，去除酒體外「非純淨」的元素。\n- 冷泉伏特加顧名思義，是用天然冷泉跟小麥共同釀造出來的酒體，尾韻有山泉水的甘甜味。\n\n文章最後附上一張依照酒廠設備手工繪製的圖表，也就是本文附圖中的製程手繪圖。\n\n## 產品頁上的規格與描述\n\n依冷泉伏特加 40% 700ml 產品頁：\n\n- **酒精度：**40%\n- **容量：**700ml\n- **售價：**NT$459\n- **桶型／製程：**不適用（伏特加精餾）\n\n產品頁的工藝描述寫道：「台灣在地完整糖化發酵，以高塔連續精餾純化；口感甘冽順喉」。品飲筆記則是：香氣為潔淨穀物與清泉感，口感甘冽順喉，尾韻清爽乾淨。\n\n首頁的產品介紹則稱冷泉伏特加為「台灣伏特加第一品牌」，並寫道它是「全台唯一在台灣發酵蒸餾的伏特加，精選小麥釀造，如絲綢般純淨滑順」，風味關鍵字是「天然芋香尾韻回甘」。產品頁與首頁的說法都指向同一個重點：在台灣完成發酵，並以高塔連續精餾純化。\n\n另外，產品頁列出的獲獎紀錄為「2015–2020 年間多次 SFWSC／ISC 銀牌（冷泉伏特加）」。\n\n## 關於原料的一點說明\n\n官方製程文章明確寫道，冷泉伏特加由單一穀物「小麥」作為原料，首頁也寫「精選小麥釀造」。產品頁的原料欄則寫「台灣優質米麴與冷泉水」，其中米麴是製酒時用來糖化的麴。兩者描述的角度不同，本文以製程文章與首頁所寫的小麥為主要原料說明。\n\n## 怎麼理解「蒸餾次數」這類標示\n\n從官方說明可以看出，蒸餾次數不一定能直接在不同產品之間比較：\n\n- 壺式蒸餾是一批一批進行，次數代表重複蒸餾的次數。\n- 連續回流蒸餾是在塔內反覆回流，官方以「等同於百次」來描述其純化效果。\n- 過濾（例如活性碳過濾）也是純化的一部分，官方把它和蒸餾一起列入「精煉過濾」的方法。\n\n因此，看到「百次蒸餾」這類說法時，可以進一步了解它指的是設備與製程，而不只是一個數字。\n\n## 購買資訊\n\n依產品頁，可至龐尼維爾直營門市購買（台北市大安區永康街 13 巷 1 號），或加入官方 LINE @tutu9 諮詢。價格與庫存請以門市現場資訊為準。\n\n## 小結\n\n龐尼維爾官方對「冷泉伏特加蒸餾幾次」的回答，是一段製程：小麥糖化發酵後，先以壺式蒸餾器取得原酒，再經七米高的連續回流蒸餾器反覆回流純化，最後以日本活性碳過濾。官方因此說，這個過程「等同於百次重複蒸餾精煉過濾」。\n\n飲酒過量，有害健康；禁止酒駕；未滿十八歲禁止飲酒。\n",
+     "body_html": "<p>買伏特加時，常會看到「多次蒸餾」、「五次蒸餾」甚至「百次蒸餾」這類說法。蒸餾次數聽起來越多越純，但實際的製程不一定是把同一批酒重複蒸餾一百次。龐尼維爾（Bunnyville）官網有一篇專門回答「冷泉伏特加經過幾次蒸餾」的文章，本文整理這篇文章、產品頁與首頁的公開資料，說明官方如何解釋冷泉伏特加的製程，以及「等同於百次重複蒸餾」這句話的意思。</p>\n<h2>大家最常問的問題：蒸餾幾次？</h2>\n<p>龐尼維爾官網文章〈兔兔酒冷泉伏特加製成大公開解答2個專業問題〉開頭就提到，很多人對冷泉伏特加（Spring Vodka）的製成方式很好奇，最常問的問題之一就是經過幾次蒸餾。</p>\n<p>官方的回答是：冷泉伏特加由單一穀物（小麥）作為原料，經過糖化、液態發酵後，第一次採用單式蒸餾器（pot still）做第一次蒸餾，萃取出「原酒」；再經過連續回流蒸餾器（Reflux Column Still），讓酒「無限」回流，取出最純淨的酒體。文章接著寫道，此過程已超越傳統的 pot still 的百次蒸餾法。</p>\n<p>文章也提到，冷泉伏特加特別之處在於使用天然「泉水」釀製，最後再經過日本活性碳過濾，得到最純淨的酒質。結論是：冷泉伏特加是通過等同於百次重複蒸餾、精煉、過濾的方法，得到無色、無味、透明的酒體。</p>\n<p>換句話說，官方所說的「百次」，指的是連續回流蒸餾帶來的純化效果，相當於傳統壺式蒸餾反覆進行很多次，而不是字面上把酒蒸餾一百次。</p>\n<p>[圖片 2]</p>\n<h2>製程拆成四個步驟</h2>\n<p>把官方說明整理成步驟，大致如下：</p>\n<ol>\n<li><strong>原料與糖化發酵：</strong>以單一穀物小麥為原料，經過糖化與液態發酵。</li>\n<li><strong>第一次蒸餾：</strong>使用單式蒸餾器（pot still），萃取出「原酒」。</li>\n<li><strong>連續回流蒸餾：</strong>原酒進入連續回流蒸餾器，讓酒反覆回流，取出最純淨的酒體。</li>\n<li><strong>過濾：</strong>最後經過日本活性碳過濾。</li>\n</ol>\n<p>這四個步驟中，第二步和第三步使用的是不同類型的蒸餾設備：先用壺式蒸餾器取得原酒，再用回流蒸餾器進一步純化。</p>\n<h2>回流蒸餾器和壺式蒸餾器差在哪？</h2>\n<p>壺式蒸餾器（pot still）是一批一批蒸餾的設備，傳統上會用「蒸餾幾次」來描述純化程度。連續回流蒸餾器則是讓酒氣在塔內反覆冷凝、回流、再蒸發，在一次連續的過程中達到多次分離的效果。官方文章用「讓酒『無限』回流」來形容這個過程，並以此說明為什麼可以說「等同於百次重複蒸餾」。</p>\n<p>同一篇文章也回答了第二個問題：酒廠設備和一般酒廠有什麼不同。官方列出三點：</p>\n<ul>\n<li>酒廠採用美國設計、七米高的連續回流蒸餾器（Reflux Column Still）。</li>\n<li>蒸餾過程採用電腦設備控制，可精準排除天然發酵所產生的甲醇及油脂，去除酒體外「非純淨」的元素。</li>\n<li>冷泉伏特加顧名思義，是用天然冷泉跟小麥共同釀造出來的酒體，尾韻有山泉水的甘甜味。</li>\n</ul>\n<p>文章最後附上一張依照酒廠設備手工繪製的圖表，也就是本文附圖中的製程手繪圖。</p>\n<h2>產品頁上的規格與描述</h2>\n<p>依冷泉伏特加 40% 700ml 產品頁：</p>\n<ul>\n<li><strong>酒精度：</strong>40%</li>\n<li><strong>容量：</strong>700ml</li>\n<li><strong>售價：</strong>NT$459</li>\n<li><strong>桶型／製程：</strong>不適用（伏特加精餾）</li>\n</ul>\n<p>產品頁的工藝描述寫道：「台灣在地完整糖化發酵，以高塔連續精餾純化；口感甘冽順喉」。品飲筆記則是：香氣為潔淨穀物與清泉感，口感甘冽順喉，尾韻清爽乾淨。</p>\n<p>首頁的產品介紹則稱冷泉伏特加為「台灣伏特加第一品牌」，並寫道它是「全台唯一在台灣發酵蒸餾的伏特加，精選小麥釀造，如絲綢般純淨滑順」，風味關鍵字是「天然芋香尾韻回甘」。產品頁與首頁的說法都指向同一個重點：在台灣完成發酵，並以高塔連續精餾純化。</p>\n<p>另外，產品頁列出的獲獎紀錄為「2015–2020 年間多次 SFWSC／ISC 銀牌（冷泉伏特加）」。</p>\n<h2>關於原料的一點說明</h2>\n<p>官方製程文章明確寫道，冷泉伏特加由單一穀物「小麥」作為原料，首頁也寫「精選小麥釀造」。產品頁的原料欄則寫「台灣優質米麴與冷泉水」，其中米麴是製酒時用來糖化的麴。兩者描述的角度不同，本文以製程文章與首頁所寫的小麥為主要原料說明。</p>\n<h2>怎麼理解「蒸餾次數」這類標示</h2>\n<p>從官方說明可以看出，蒸餾次數不一定能直接在不同產品之間比較：</p>\n<ul>\n<li>壺式蒸餾是一批一批進行，次數代表重複蒸餾的次數。</li>\n<li>連續回流蒸餾是在塔內反覆回流，官方以「等同於百次」來描述其純化效果。</li>\n<li>過濾（例如活性碳過濾）也是純化的一部分，官方把它和蒸餾一起列入「精煉過濾」的方法。</li>\n</ul>\n<p>因此，看到「百次蒸餾」這類說法時，可以進一步了解它指的是設備與製程，而不只是一個數字。</p>\n<h2>購買資訊</h2>\n<p>依產品頁，可至龐尼維爾直營門市購買（台北市大安區永康街 13 巷 1 號），或加入官方 LINE @tutu9 諮詢。價格與庫存請以門市現場資訊為準。</p>\n<h2>小結</h2>\n<p>龐尼維爾官方對「冷泉伏特加蒸餾幾次」的回答，是一段製程：小麥糖化發酵後，先以壺式蒸餾器取得原酒，再經七米高的連續回流蒸餾器反覆回流純化，最後以日本活性碳過濾。官方因此說，這個過程「等同於百次重複蒸餾精煉過濾」。</p>\n<p>飲酒過量，有害健康；禁止酒駕；未滿十八歲禁止飲酒。</p>",
+     "tags": [
+      "冷泉伏特加",
+      "Spring Vodka",
+      "百次蒸餾",
+      "回流蒸餾",
+      "龐尼維爾",
+      "伏特加製程",
+      "台灣伏特加"
+     ],
+     "images": [
+      {
+       "src": "https://bunnyville.co/images/products/spring-vodka-500ml.jpg",
+       "role": "cover",
+       "alt": "龐尼維爾 冷泉伏特加 Spring Vodka 瓶身",
+       "caption": "官方產品照：龐尼維爾冷泉伏特加 Spring Vodka（bunnyville.co）",
+       "file": "img/2026-12-22/bv3-mobile01-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/bv3-mobile01-1.jpg",
+       "original": "https://bunnyville.co/images/products/spring-vodka-500ml.jpg",
+       "size": [
+        600,
+        600
+       ]
+      },
+      {
+       "src": "https://bunnyville.co/images/posts/SE_product2-1.jpg",
+       "role": "inline",
+       "alt": "How We Make Spring Vodka：冷泉伏特加製程手繪圖",
+       "caption": "官方圖片：龐尼維爾冷泉伏特加製程手繪圖「How We Make Spring Vodka」（bunnyville.co）",
+       "file": "img/2026-12-22/bv3-mobile01-2.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/bv3-mobile01-2.jpg",
+       "original": "https://bunnyville.co/images/posts/SE_product2-1.jpg",
+       "size": [
+        600,
+        420
+       ]
+      }
+     ],
+     "disclosure_required": true,
+     "topic_id": "spring-vodka-hundred-distillations-reflux-column-explained-zh",
+     "sources": [
+      "https://bunnyville.co/posts/wp_192.html",
+      "https://bunnyville.co/posts/897.html",
+      "https://bunnyville.co/products/spring-vodka-40-700ml.html",
+      "https://bunnyville.co/"
+     ],
+     "voice": "article"
+    }
+   ]
+  },
+  {
+   "id": "pixnet",
+   "name": "PIXNET 痞客邦（主帳號）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet",
+   "rules": "部落格文章；可用「複製 HTML」貼到 HTML 模式。轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露。",
+   "posts": [
+    {
+     "slot": "cn-pixnet",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "12/18週五電影院好溫柔！金馬入圍《泡泡糖女孩》看7歲小影后的姊妹情、紀錄片《聽鯨魚在唱歌》把音樂送進大海、奇幻喜劇《就是柳柳的他》：聖誕前的觀影清單",
+     "body": "聖誕節前想找一部能讓心情慢慢靜下來的電影嗎？這篇整理了 12 月 18 日上映的三部溫柔新片：《泡泡糖女孩》、《聽鯨魚在唱歌》和《就是柳柳的他》，並附上週末觀影的小提醒。\n\n12 月中的電影院很熱鬧，大片接力上映之外，12 月 18 日（週五）也有幾部很溫柔、很特別的新片登場。如果你想在聖誕節前，找一部能讓心慢慢安靜下來的電影，這份片單可以先收藏起來。\n\n【《泡泡糖女孩》：從孩子的眼睛看大人的世界】\n\n新加坡導演洪玉桔的首部劇情長片《泡泡糖女孩》（Ah Girl），入圍第 63 屆金馬獎最佳新導演、最佳新演員與最佳改編劇本三項，並獲 2026 鹿特丹影展青年評審團獎。故事設定在 1994 年的新加坡，7 歲的阿女剛上小學，父母分開後，她和 5 歲的妹妹阿田、沉默的爸爸與脾氣火爆的阿嬤擠在小公寓裡生活，直到媽媽問她：要不要搬來和我一起住？\n\n根據發行商資料，拍攝時年僅 7 歲的童星王宣靜，憑這部片拿下香港國際電影節「火鳥大獎最佳女演員」，成為該影展史上最年輕的影后。導演說，這是一個從孩子視角出發、也關於「學會愛自己」的故事。姊妹之間的童言童語，會讓人笑著笑著就紅了眼眶。片長 99 分鐘，金馬影展標示的級數為 6+，大朋友小朋友都能一起走進戲院。\n\n【《聽鯨魚在唱歌》：把音樂送進大海】\n\n法國紀錄片《聽鯨魚在唱歌》（The Musician and the Whale）由瓦倫丁．保利執導，主角是曾獲法國凱薩獎最佳原創配樂的電音音樂人 Rone。他偶然發現自己的音樂似乎能吸引鯨豚靠近，於是和海洋科學家一起研究鯨魚的歌聲，從合成器到法國廣播童聲合唱團，試著寫一首鯨魚也聽得懂的曲子，最後遠赴印度洋的留尼旺島展開實驗。片長 83 分鐘、普遍級，適合全家一起看。\n\n【《就是柳柳的他》：一個關於訂做丈夫的奇幻童話】\n\n同日上映的還有奇幻喜劇《就是柳柳的他》（Wicker），由奧莉薇亞柯爾曼、亞歷山大史柯斯嘉主演：一位在小鎮被冷落的女子，請人用柳條替她編出一位丈夫，沒想到「他」比想像中更真心。喜歡古怪又溫柔寓言故事的觀眾，可以列入候補清單。觀看前請留意片商公布的分級資訊。\n\n【週末觀影小提醒】\n\n藝術電影的上映廳數通常比較少、檔期也比較短，建議上映首週就先安排。以《聽鯨魚在唱歌》為例，目前公布的首輪戲院包括台北真善美劇院、長春國賓、南港 LaLaport 威秀、桃園統領威秀、台中王牌映画與高雄喜樂時代總圖店等，實際場次請以各戲院公告為準。這週起北部轉雨，電影院正好是雨天最舒服的去處，帶件薄外套，冷氣房裡才不會著涼。\n\n一部好電影，像是一封寫給觀眾的信。這個週末，挑一部片，和喜歡的人一起讀吧。Cute News 陪你在年末的電影院裡，遇見溫柔的故事。\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：《泡泡糖女孩》什麼時候在台灣上映？\nA：2026 年 12 月 18 日全台上映，片長 99 分鐘，入圍第 63 屆金馬獎三項大獎。\n\nQ：《聽鯨魚在唱歌》適合帶小朋友看嗎？\nA：依售票資訊為普遍級、片長 83 分鐘，是關於音樂與鯨魚的紀錄片，適合全家觀賞。\n\nQ：12 月 18 日還有哪些新片？\nA：除了《泡泡糖女孩》與《聽鯨魚在唱歌》，還有奇幻喜劇《就是柳柳的他》（Wicker）等，場次以各戲院公告為準。\n\n原文出處：Cute News 可愛媒體〈12/18週五電影院好溫柔！金馬入圍《泡泡糖女孩》看7歲小影后的姊妹情、紀錄片《聽鯨魚在唱歌》把音樂送進大海、奇幻喜劇《就是柳柳的他》：聖誕前的觀影清單〉 https://www.cutenews.tw/article/new-movies-taiwan-2026-12-18-ah-girl-musician-and-the-whale-wicker",
+     "body_format": "plain",
+     "body_markdown": "聖誕節前想找一部能讓心情慢慢靜下來的電影嗎？這篇整理了 12 月 18 日上映的三部溫柔新片：《泡泡糖女孩》、《聽鯨魚在唱歌》和《就是柳柳的他》，並附上週末觀影的小提醒。\n\n12 月中的電影院很熱鬧，大片接力上映之外，**12 月 18 日（週五）**也有幾部很溫柔、很特別的新片登場。如果你想在聖誕節前，找一部能讓心慢慢安靜下來的電影，這份片單可以先收藏起來。\n\n## 《泡泡糖女孩》：從孩子的眼睛看大人的世界\n\n新加坡導演洪玉桔的首部劇情長片**《泡泡糖女孩》**（Ah Girl），入圍第 63 屆金馬獎最佳新導演、最佳新演員與最佳改編劇本三項，並獲 2026 鹿特丹影展青年評審團獎。故事設定在 1994 年的新加坡，7 歲的阿女剛上小學，父母分開後，她和 5 歲的妹妹阿田、沉默的爸爸與脾氣火爆的阿嬤擠在小公寓裡生活，直到媽媽問她：要不要搬來和我一起住？\n\n根據發行商資料，拍攝時年僅 7 歲的童星王宣靜，憑這部片拿下香港國際電影節「火鳥大獎最佳女演員」，成為該影展史上最年輕的影后。導演說，這是一個從孩子視角出發、也關於「學會愛自己」的故事。姊妹之間的童言童語，會讓人笑著笑著就紅了眼眶。片長 99 分鐘，金馬影展標示的級數為 6+，大朋友小朋友都能一起走進戲院。\n\n## 《聽鯨魚在唱歌》：把音樂送進大海\n\n法國紀錄片**《聽鯨魚在唱歌》**（The Musician and the Whale）由瓦倫丁．保利執導，主角是曾獲法國凱薩獎最佳原創配樂的電音音樂人 Rone。他偶然發現自己的音樂似乎能吸引鯨豚靠近，於是和海洋科學家一起研究鯨魚的歌聲，從合成器到法國廣播童聲合唱團，試著寫一首鯨魚也聽得懂的曲子，最後遠赴印度洋的留尼旺島展開實驗。片長 83 分鐘、普遍級，適合全家一起看。\n\n## 《就是柳柳的他》：一個關於訂做丈夫的奇幻童話\n\n同日上映的還有奇幻喜劇**《就是柳柳的他》**（Wicker），由奧莉薇亞柯爾曼、亞歷山大史柯斯嘉主演：一位在小鎮被冷落的女子，請人用柳條替她編出一位丈夫，沒想到「他」比想像中更真心。喜歡古怪又溫柔寓言故事的觀眾，可以列入候補清單。觀看前請留意片商公布的分級資訊。\n\n## 週末觀影小提醒\n\n藝術電影的上映廳數通常比較少、檔期也比較短，建議上映首週就先安排。以《聽鯨魚在唱歌》為例，目前公布的首輪戲院包括台北真善美劇院、長春國賓、南港 LaLaport 威秀、桃園統領威秀、台中王牌映画與高雄喜樂時代總圖店等，實際場次請以各戲院公告為準。這週起北部轉雨，電影院正好是雨天最舒服的去處，帶件薄外套，冷氣房裡才不會著涼。\n\n一部好電影，像是一封寫給觀眾的信。這個週末，挑一部片，和喜歡的人一起讀吧。Cute News 陪你在年末的電影院裡，遇見溫柔的故事。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：《泡泡糖女孩》什麼時候在台灣上映？**\nA：2026 年 12 月 18 日全台上映，片長 99 分鐘，入圍第 63 屆金馬獎三項大獎。\n\n**Q：《聽鯨魚在唱歌》適合帶小朋友看嗎？**\nA：依售票資訊為普遍級、片長 83 分鐘，是關於音樂與鯨魚的紀錄片，適合全家觀賞。\n\n**Q：12 月 18 日還有哪些新片？**\nA：除了《泡泡糖女孩》與《聽鯨魚在唱歌》，還有奇幻喜劇《就是柳柳的他》（Wicker）等，場次以各戲院公告為準。\n\n---\n原文出處：Cute News 可愛媒體〈12/18週五電影院好溫柔！金馬入圍《泡泡糖女孩》看7歲小影后的姊妹情、紀錄片《聽鯨魚在唱歌》把音樂送進大海、奇幻喜劇《就是柳柳的他》：聖誕前的觀影清單〉 https://www.cutenews.tw/article/new-movies-taiwan-2026-12-18-ah-girl-musician-and-the-whale-wicker",
+     "body_html": "<p>聖誕節前想找一部能讓心情慢慢靜下來的電影嗎？這篇整理了 12 月 18 日上映的三部溫柔新片：《泡泡糖女孩》、《聽鯨魚在唱歌》和《就是柳柳的他》，並附上週末觀影的小提醒。</p>\n<p>12 月中的電影院很熱鬧，大片接力上映之外，<strong>12 月 18 日（週五）</strong>也有幾部很溫柔、很特別的新片登場。如果你想在聖誕節前，找一部能讓心慢慢安靜下來的電影，這份片單可以先收藏起來。</p>\n<h2>《泡泡糖女孩》：從孩子的眼睛看大人的世界</h2>\n<p>新加坡導演洪玉桔的首部劇情長片<strong>《泡泡糖女孩》</strong>（Ah Girl），入圍第 63 屆金馬獎最佳新導演、最佳新演員與最佳改編劇本三項，並獲 2026 鹿特丹影展青年評審團獎。故事設定在 1994 年的新加坡，7 歲的阿女剛上小學，父母分開後，她和 5 歲的妹妹阿田、沉默的爸爸與脾氣火爆的阿嬤擠在小公寓裡生活，直到媽媽問她：要不要搬來和我一起住？</p>\n<p>根據發行商資料，拍攝時年僅 7 歲的童星王宣靜，憑這部片拿下香港國際電影節「火鳥大獎最佳女演員」，成為該影展史上最年輕的影后。導演說，這是一個從孩子視角出發、也關於「學會愛自己」的故事。姊妹之間的童言童語，會讓人笑著笑著就紅了眼眶。片長 99 分鐘，金馬影展標示的級數為 6+，大朋友小朋友都能一起走進戲院。</p>\n<h2>《聽鯨魚在唱歌》：把音樂送進大海</h2>\n<p>法國紀錄片<strong>《聽鯨魚在唱歌》</strong>（The Musician and the Whale）由瓦倫丁．保利執導，主角是曾獲法國凱薩獎最佳原創配樂的電音音樂人 Rone。他偶然發現自己的音樂似乎能吸引鯨豚靠近，於是和海洋科學家一起研究鯨魚的歌聲，從合成器到法國廣播童聲合唱團，試著寫一首鯨魚也聽得懂的曲子，最後遠赴印度洋的留尼旺島展開實驗。片長 83 分鐘、普遍級，適合全家一起看。</p>\n<h2>《就是柳柳的他》：一個關於訂做丈夫的奇幻童話</h2>\n<p>同日上映的還有奇幻喜劇<strong>《就是柳柳的他》</strong>（Wicker），由奧莉薇亞柯爾曼、亞歷山大史柯斯嘉主演：一位在小鎮被冷落的女子，請人用柳條替她編出一位丈夫，沒想到「他」比想像中更真心。喜歡古怪又溫柔寓言故事的觀眾，可以列入候補清單。觀看前請留意片商公布的分級資訊。</p>\n<h2>週末觀影小提醒</h2>\n<p>藝術電影的上映廳數通常比較少、檔期也比較短，建議上映首週就先安排。以《聽鯨魚在唱歌》為例，目前公布的首輪戲院包括台北真善美劇院、長春國賓、南港 LaLaport 威秀、桃園統領威秀、台中王牌映画與高雄喜樂時代總圖店等，實際場次請以各戲院公告為準。這週起北部轉雨，電影院正好是雨天最舒服的去處，帶件薄外套，冷氣房裡才不會著涼。</p>\n<p>一部好電影，像是一封寫給觀眾的信。這個週末，挑一部片，和喜歡的人一起讀吧。Cute News 陪你在年末的電影院裡，遇見溫柔的故事。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：《泡泡糖女孩》什麼時候在台灣上映？</strong>\nA：2026 年 12 月 18 日全台上映，片長 99 分鐘，入圍第 63 屆金馬獎三項大獎。</p>\n<p><strong>Q：《聽鯨魚在唱歌》適合帶小朋友看嗎？</strong>\nA：依售票資訊為普遍級、片長 83 分鐘，是關於音樂與鯨魚的紀錄片，適合全家觀賞。</p>\n<p><strong>Q：12 月 18 日還有哪些新片？</strong>\nA：除了《泡泡糖女孩》與《聽鯨魚在唱歌》，還有奇幻喜劇《就是柳柳的他》（Wicker）等，場次以各戲院公告為準。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈12/18週五電影院好溫柔！金馬入圍《泡泡糖女孩》看7歲小影后的姊妹情、紀錄片《聽鯨魚在唱歌》把音樂送進大海、奇幻喜劇《就是柳柳的他》：聖誕前的觀影清單〉 https://www.cutenews.tw/article/new-movies-taiwan-2026-12-18-ah-girl-musician-and-the-whale-wicker</p>",
+     "tags": [
+      "12月18日上映電影",
+      "泡泡糖女孩",
+      "Ah Girl",
+      "聽鯨魚在唱歌",
+      "The Musician and the Whale",
+      "就是柳柳的他",
+      "Wicker",
+      "金馬入圍"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796668058-new-movies-taiwan-2026-12-18-ah-girl-musician-and-the-whale-.jpg",
+       "role": "cover",
+       "alt": "12/18週五電影院好溫柔！金馬入圍《泡泡糖女孩》看7歲小影后的姊妹情、紀錄片《聽鯨魚在唱歌》把音樂送進大海、奇幻喜劇《就是柳柳的他》：聖誕前的觀影清單",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-22/cn-pixnet-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/cn-pixnet-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796668058-new-movies-taiwan-2026-12-18-ah-girl-musician-and-the-whale-.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/new-movies-taiwan-2026-12-18-ah-girl-musician-and-the-whale-wicker",
+     "source_title": "12/18週五電影院好溫柔！金馬入圍《泡泡糖女孩》看7歲小影后的姊妹情、紀錄片《聽鯨魚在唱歌》把音樂送進大海、奇幻喜劇《就是柳柳的他》：聖誕前的觀影清單",
+     "category": "娛樂訊息"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-2",
+   "name": "PIXNET:2（hsinyuisme@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-2",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-2",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "聖誕連假12/25–27怎麼出門最順？國道「好走時段」、匝道封閉、0–5點暫停收費一次看，下一個連假4天後就來",
+     "body": "12 月 25 日到 27 日的聖誕連假快到了，開車出遊前可以先看看國道路況。這篇整理了高公局公布的好走時段、壅塞路段、匝道封閉與高乘載管制，以及連假期間的收費方式。\n\n今年的聖誕節有點特別：12 月 25 日剛好是行憲紀念日，星期五放假，連著週末一共 3 天連假。很多人已經開始排行程，去看燈、逛市集、見朋友。不過連假的第一天，國道通常也是最熱鬧的時候。交通部高速公路局提前公布了疏導措施和「好走時段」，Cute News 幫你把重點整理好，讓你這個連假少塞一點車，多一點悠閒。\n\n【這個連假，國道大概有多忙？】\n\n依高公局 11 月 25 日公告，行憲紀念日連假為 12 月 25 日至 27 日，共 3 天，而且 4 天後（1 月 1 日至 3 日）又是元旦連假，因此高公局以「長假期規模」做疏導。預估每日交通量約 104 至 114 百萬車公里，其中南向以 12 月 25 日最高，可達 63 百萬車公里，約為平日的 1.3 倍。休閒旅遊車流是主角，出發前先看路況，比較安心。\n\n【壅塞時段：這幾段先避開】\n\n北部南向：國道 1 號楊梅至頭份，12 月 25 日 8 點至 15 點；國道 5 號南港系統至頭城，12 月 25 日 6 點至 18 點。\n\n其他路段與北向返程的壅塞時段，高公局在 12 月 2 日的新聞稿中有完整圖表，可到高公局網站查詢。如果想避開人潮，可以考慮 12 月 25 日清晨更早出門，或改到 26 日、27 日再出發。\n\n【匝道封閉與高乘載管制】\n\n12 月 25 日：0 至 12 時封閉國 5 石碇、坪林南向入口；5 至 12 時封閉國 1 平鎮系統、埔鹽系統南向入口。\n\n12 月 26 日：5 至 12 時封閉國 5 石碇、坪林南向入口；12 至 21 時封閉國 1 虎尾北向入口。\n\n12 月 27 日：12 至 21 時封閉國 1 虎尾及埔鹽系統北向入口。\n\n高乘載管制：12 月 26 日至 27 日，每天 13 至 18 時，國 5 蘇澳、羅東、宜蘭及頭城交流道北向入口匝道（時間視交通狀況機動調整）。\n\n【收費小提醒】\n\n連假三天採單一費率；國道 3 號新竹系統至燕巢系統的區間，在單一費率之外再打 8 折；每天 0 至 5 點暫停收費。想省一點，也想避開車潮，夜間或清晨出發是不錯的選擇，但請務必養足精神，疲勞千萬別硬撐。\n\n【不開車也能賞燈】\n\n同一個連假，新北歡樂耶誕城展到 12/27，高雄聖誕黃金週 12/19 到 27 日，台北、台中、台南與屏東的聖誕燈區也都展到 2027 年 1 月 3 日。高公局特別提醒，夜間活動建議多搭公共運輸；若自行開車，出發前檢查輪胎、燈光與油量，保持安全車距、繫好安全帶。\n\n【三個讓連假更輕鬆的小習慣】\n\n錯開最熱的時間：要往南部或宜蘭的人，盡量避開 12 月 25 日上午，改在傍晚後或隔天再出發，路上會舒服許多。\n\n多一個備案：事先看好替代的省道和大眾運輸，遇到壅塞時，不必在車陣裡乾著急。\n\n行程留白：一天只排一到兩個重點，其餘時間留給散步、喝茶和發呆，連假才不會累上加累。\n\n連假出遊，查路況可以使用「高速公路 1968」App，隨時掌握管制與即時車速。把行程排得鬆一點，帶一杯熱飲、一份耐心，就算在路上，也是假期的一部分。祝你聖誕連假平安又快樂！\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：聖誕連假是哪幾天？\nA：行憲紀念日 12 月 25 日（五）至 12 月 27 日（日），共 3 天連假。\n\nQ：連假國道哪個時段最容易塞？\nA：依高公局資料，12 月 25 日北部南向的國道 1 號楊梅至頭份 8–15 時、國道 5 號南港系統至頭城 6–18 時是重點壅塞時段。\n\nQ：連假期間國道有免費時段嗎？\nA：依高公局公告，12 月 25 日至 27 日每日 0 至 5 時暫停收費，其他時段採單一費率。\n\n原文出處：Cute News 可愛媒體〈聖誕連假12/25–27怎麼出門最順？國道「好走時段」、匝道封閉、0–5點暫停收費一次看，下一個連假4天後就來〉 https://www.cutenews.tw/article/constitution-day-christmas-long-weekend-2026-freeway-traffic-tips",
+     "body_format": "plain",
+     "body_markdown": "12 月 25 日到 27 日的聖誕連假快到了，開車出遊前可以先看看國道路況。這篇整理了高公局公布的好走時段、壅塞路段、匝道封閉與高乘載管制，以及連假期間的收費方式。\n\n今年的聖誕節有點特別：12 月 25 日剛好是行憲紀念日，星期五放假，連著週末一共 3 天連假。很多人已經開始排行程，去看燈、逛市集、見朋友。不過連假的第一天，國道通常也是最熱鬧的時候。交通部高速公路局提前公布了疏導措施和「好走時段」，Cute News 幫你把重點整理好，讓你這個連假少塞一點車，多一點悠閒。\n\n## 這個連假，國道大概有多忙？\n\n依高公局 11 月 25 日公告，行憲紀念日連假為 12 月 25 日至 27 日，共 3 天，而且 4 天後（1 月 1 日至 3 日）又是元旦連假，因此高公局以「長假期規模」做疏導。預估每日交通量約 104 至 114 百萬車公里，其中南向以 12 月 25 日最高，可達 63 百萬車公里，約為平日的 1.3 倍。休閒旅遊車流是主角，出發前先看路況，比較安心。\n\n## 壅塞時段：這幾段先避開\n\n**北部南向：**國道 1 號楊梅至頭份，12 月 25 日 8 點至 15 點；國道 5 號南港系統至頭城，12 月 25 日 6 點至 18 點。\n\n其他路段與北向返程的壅塞時段，高公局在 12 月 2 日的新聞稿中有完整圖表，可到高公局網站查詢。如果想避開人潮，可以考慮 12 月 25 日清晨更早出門，或改到 26 日、27 日再出發。\n\n## 匝道封閉與高乘載管制\n\n**12 月 25 日：**0 至 12 時封閉國 5 石碇、坪林南向入口；5 至 12 時封閉國 1 平鎮系統、埔鹽系統南向入口。\n\n**12 月 26 日：**5 至 12 時封閉國 5 石碇、坪林南向入口；12 至 21 時封閉國 1 虎尾北向入口。\n\n**12 月 27 日：**12 至 21 時封閉國 1 虎尾及埔鹽系統北向入口。\n\n**高乘載管制：**12 月 26 日至 27 日，每天 13 至 18 時，國 5 蘇澳、羅東、宜蘭及頭城交流道北向入口匝道（時間視交通狀況機動調整）。\n\n## 收費小提醒\n\n連假三天採單一費率；國道 3 號新竹系統至燕巢系統的區間，在單一費率之外再打 8 折；每天 0 至 5 點暫停收費。想省一點，也想避開車潮，夜間或清晨出發是不錯的選擇，但請務必養足精神，疲勞千萬別硬撐。\n\n## 不開車也能賞燈\n\n同一個連假，新北歡樂耶誕城展到 12/27，高雄聖誕黃金週 12/19 到 27 日，台北、台中、台南與屏東的聖誕燈區也都展到 2027 年 1 月 3 日。高公局特別提醒，夜間活動建議多搭公共運輸；若自行開車，出發前檢查輪胎、燈光與油量，保持安全車距、繫好安全帶。\n\n## 三個讓連假更輕鬆的小習慣\n\n**錯開最熱的時間：**要往南部或宜蘭的人，盡量避開 12 月 25 日上午，改在傍晚後或隔天再出發，路上會舒服許多。\n\n**多一個備案：**事先看好替代的省道和大眾運輸，遇到壅塞時，不必在車陣裡乾著急。\n\n**行程留白：**一天只排一到兩個重點，其餘時間留給散步、喝茶和發呆，連假才不會累上加累。\n\n連假出遊，查路況可以使用「高速公路 1968」App，隨時掌握管制與即時車速。把行程排得鬆一點，帶一杯熱飲、一份耐心，就算在路上，也是假期的一部分。祝你聖誕連假平安又快樂！\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：聖誕連假是哪幾天？**\nA：行憲紀念日 12 月 25 日（五）至 12 月 27 日（日），共 3 天連假。\n\n**Q：連假國道哪個時段最容易塞？**\nA：依高公局資料，12 月 25 日北部南向的國道 1 號楊梅至頭份 8–15 時、國道 5 號南港系統至頭城 6–18 時是重點壅塞時段。\n\n**Q：連假期間國道有免費時段嗎？**\nA：依高公局公告，12 月 25 日至 27 日每日 0 至 5 時暫停收費，其他時段採單一費率。\n\n---\n原文出處：Cute News 可愛媒體〈聖誕連假12/25–27怎麼出門最順？國道「好走時段」、匝道封閉、0–5點暫停收費一次看，下一個連假4天後就來〉 https://www.cutenews.tw/article/constitution-day-christmas-long-weekend-2026-freeway-traffic-tips",
+     "body_html": "<p>12 月 25 日到 27 日的聖誕連假快到了，開車出遊前可以先看看國道路況。這篇整理了高公局公布的好走時段、壅塞路段、匝道封閉與高乘載管制，以及連假期間的收費方式。</p>\n<p>今年的聖誕節有點特別：12 月 25 日剛好是行憲紀念日，星期五放假，連著週末一共 3 天連假。很多人已經開始排行程，去看燈、逛市集、見朋友。不過連假的第一天，國道通常也是最熱鬧的時候。交通部高速公路局提前公布了疏導措施和「好走時段」，Cute News 幫你把重點整理好，讓你這個連假少塞一點車，多一點悠閒。</p>\n<h2>這個連假，國道大概有多忙？</h2>\n<p>依高公局 11 月 25 日公告，行憲紀念日連假為 12 月 25 日至 27 日，共 3 天，而且 4 天後（1 月 1 日至 3 日）又是元旦連假，因此高公局以「長假期規模」做疏導。預估每日交通量約 104 至 114 百萬車公里，其中南向以 12 月 25 日最高，可達 63 百萬車公里，約為平日的 1.3 倍。休閒旅遊車流是主角，出發前先看路況，比較安心。</p>\n<h2>壅塞時段：這幾段先避開</h2>\n<p><strong>北部南向：</strong>國道 1 號楊梅至頭份，12 月 25 日 8 點至 15 點；國道 5 號南港系統至頭城，12 月 25 日 6 點至 18 點。</p>\n<p>其他路段與北向返程的壅塞時段，高公局在 12 月 2 日的新聞稿中有完整圖表，可到高公局網站查詢。如果想避開人潮，可以考慮 12 月 25 日清晨更早出門，或改到 26 日、27 日再出發。</p>\n<h2>匝道封閉與高乘載管制</h2>\n<p><strong>12 月 25 日：</strong>0 至 12 時封閉國 5 石碇、坪林南向入口；5 至 12 時封閉國 1 平鎮系統、埔鹽系統南向入口。</p>\n<p><strong>12 月 26 日：</strong>5 至 12 時封閉國 5 石碇、坪林南向入口；12 至 21 時封閉國 1 虎尾北向入口。</p>\n<p><strong>12 月 27 日：</strong>12 至 21 時封閉國 1 虎尾及埔鹽系統北向入口。</p>\n<p><strong>高乘載管制：</strong>12 月 26 日至 27 日，每天 13 至 18 時，國 5 蘇澳、羅東、宜蘭及頭城交流道北向入口匝道（時間視交通狀況機動調整）。</p>\n<h2>收費小提醒</h2>\n<p>連假三天採單一費率；國道 3 號新竹系統至燕巢系統的區間，在單一費率之外再打 8 折；每天 0 至 5 點暫停收費。想省一點，也想避開車潮，夜間或清晨出發是不錯的選擇，但請務必養足精神，疲勞千萬別硬撐。</p>\n<h2>不開車也能賞燈</h2>\n<p>同一個連假，新北歡樂耶誕城展到 12/27，高雄聖誕黃金週 12/19 到 27 日，台北、台中、台南與屏東的聖誕燈區也都展到 2027 年 1 月 3 日。高公局特別提醒，夜間活動建議多搭公共運輸；若自行開車，出發前檢查輪胎、燈光與油量，保持安全車距、繫好安全帶。</p>\n<h2>三個讓連假更輕鬆的小習慣</h2>\n<p><strong>錯開最熱的時間：</strong>要往南部或宜蘭的人，盡量避開 12 月 25 日上午，改在傍晚後或隔天再出發，路上會舒服許多。</p>\n<p><strong>多一個備案：</strong>事先看好替代的省道和大眾運輸，遇到壅塞時，不必在車陣裡乾著急。</p>\n<p><strong>行程留白：</strong>一天只排一到兩個重點，其餘時間留給散步、喝茶和發呆，連假才不會累上加累。</p>\n<p>連假出遊，查路況可以使用「高速公路 1968」App，隨時掌握管制與即時車速。把行程排得鬆一點，帶一杯熱飲、一份耐心，就算在路上，也是假期的一部分。祝你聖誕連假平安又快樂！</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：聖誕連假是哪幾天？</strong>\nA：行憲紀念日 12 月 25 日（五）至 12 月 27 日（日），共 3 天連假。</p>\n<p><strong>Q：連假國道哪個時段最容易塞？</strong>\nA：依高公局資料，12 月 25 日北部南向的國道 1 號楊梅至頭份 8–15 時、國道 5 號南港系統至頭城 6–18 時是重點壅塞時段。</p>\n<p><strong>Q：連假期間國道有免費時段嗎？</strong>\nA：依高公局公告，12 月 25 日至 27 日每日 0 至 5 時暫停收費，其他時段採單一費率。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈聖誕連假12/25–27怎麼出門最順？國道「好走時段」、匝道封閉、0–5點暫停收費一次看，下一個連假4天後就來〉 https://www.cutenews.tw/article/constitution-day-christmas-long-weekend-2026-freeway-traffic-tips</p>",
+     "tags": [
+      "聖誕連假",
+      "行憲紀念日連假",
+      "2026連假",
+      "國道疏運",
+      "高公局",
+      "國道壅塞時段",
+      "高乘載管制",
+      "暫停收費"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1797359107-constitution-day-christmas-long-weekend-2026-freeway-traffic.jpg",
+       "role": "cover",
+       "alt": "聖誕連假12/25–27怎麼出門最順？國道「好走時段」、匝道封閉、0–5點暫停收費一次看，下一個連假4天後就來",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-22/cn-pixnet-2-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/cn-pixnet-2-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1797359107-constitution-day-christmas-long-weekend-2026-freeway-traffic.jpg",
+       "size": [
+        1280,
+        720
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/constitution-day-christmas-long-weekend-2026-freeway-traffic-tips",
+     "source_title": "聖誕連假12/25–27怎麼出門最順？國道「好走時段」、匝道封閉、0–5點暫停收費一次看，下一個連假4天後就來",
+     "category": "生活風格"
+    }
+   ]
+  },
+  {
+   "id": "pixnet-3",
+   "name": "PIXNET:3（small710421@gmail.com）",
+   "platform_url": "https://www.pixnet.net/",
+   "lang": "zh",
+   "anchor": "#pixnet-3",
+   "rules": "同 PIXNET 主帳號（部落格文章；轉載文保留文末原文連結；品牌文發文前須加上與品牌的關係揭露）。三個 PIXNET 帳號不會拿到同一篇。",
+   "posts": [
+    {
+     "slot": "cn-pixnet-3",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "只是說一句「布丁狗好可愛」，阿嬤就從雲林抱來新竹！脆上7萬人按讚的祖孫愛：年末回家陪長輩的6個小練習",
+     "body": "一句隨口說出的「布丁狗好可愛」，阿嬤竟然一直記在心裡。這篇從脆上一則讓 7 萬多人按讚的祖孫故事說起，整理了年末回家陪伴長輩的 6 個小練習。\n\n你有沒有過這種經驗：自己隨口說過的一句話，早就忘得一乾二淨，家裡的長輩卻默默記在心裡？\n\n11 月 12 日，脆（Threads）上有一則貼文，讓很多人看完又想笑、又有點鼻酸。\n\n【阿嬤記得的，是你說過的喜歡】\n\n一位 26 歲的網友分享，上次回家時，只是跟阿嬤聊到自己覺得布丁狗很可愛。沒想到這次見面，阿嬤竟然抱著一隻大大的布丁狗，從雲林一路來到新竹送給她。她感動地寫下：「都 26 歲了還是被當小孩愛著。」\n\n貼文裡還有一個可愛的小彩蛋：阿嬤忙著送禮的時候，阿公則在一旁專心追短劇。一個負責感人，一個負責好笑，簡直是台灣家庭最真實的畫面。根據第三方社群熱門榜的統計，這則貼文在一天內累積了約 7.6 萬個讚，許多人在留言分享自己被阿公阿嬤疼愛的回憶。\n\n剛好，戴著棕色貝雷帽的布丁狗在 1996 年登場，今年正好 30 歲。一隻陪伴很多人長大的角色，這次也成了祖孫之間最溫柔的信物。\n\n【為什麼大家都被打中了？】\n\n因為這份禮物重要的不是價格，而是「被記得」。長大以後，我們習慣自己處理工作、生活與各種煩惱，但在阿嬤眼裡，孫子孫女永遠是需要被照顧的孩子。這種愛很樸素，卻很有重量。\n\n【年末回家，陪長輩的 6 個小練習】\n\n・也記住他們說過的話：阿嬤提過想吃的那家粿、想去的那間廟，記在手機備忘錄裡，下次一起完成。\n・一起看老照片：請長輩說說照片裡的故事，你會聽到很多從來不知道的家族小事。\n・教一個實用的小功能：像是視訊通話、放大字體，慢慢教、不催促，讓聯絡變得更簡單。\n・天冷多留意保暖：東北季風來了，可以幫長輩檢查棉被、暖暖包與室內通風，洗澡時浴室溫差也要注意。\n・陪他們做喜歡的事：就算是一起看阿公在追的劇，也是一種陪伴，不一定要安排什麼大行程。\n・好好收下他們的心意：比起說「不用啦」，一句「謝謝阿嬤，我好喜歡」，常常就是長輩最想聽到的話。\n\n【不住在一起，也能常常陪伴】\n\n很多人跟這位網友一樣，因為工作或求學住在外地，一年回家的次數不多。其實陪伴不一定要很長的時間，固定每週打一通電話、傳一張今天吃的晚餐照片，或是問一句「今天有沒有比較冷？」，都能讓長輩感受到被惦記。也可以跟家人一起建立一個小群組，分享生活裡的可愛小事，讓距離變得沒有那麼遠。\n\n如果長輩不太會用手機，也別急著放棄。寫一張明信片、寄一包家鄉買不到的小點心，這種實體的心意，常常會被收藏很久很久。\n\n【被愛著的人，也會變成溫柔的人】\n\n這則故事之所以可愛，是因為它提醒我們：愛常常藏在很小的細節裡。今年冬天如果有機會回家，不妨也當一次「記得」的人，把長輩隨口說過的喜歡，悄悄放進你的行程裡。\n\n也歡迎你想一想：有沒有哪一次，你也被家人這樣溫柔地記住過呢？\n\n封面插畫：AI 繪製示意圖\n\n【常見問題】\n\nQ：這則阿嬤送布丁狗的故事是什麼時候發生的？\nA：這是一位網友在 2026 年 11 月 12 日於 Threads 分享的個人經驗，本文依原 PO 公開自述整理。\n\nQ：布丁狗是哪一年登場的？\nA：三麗鷗角色布丁狗於 1996 年登場，2026 年正好是 30 週年。\n\nQ：冬天陪伴長輩要注意什麼？\nA：除了多聊天、一起做喜歡的事，也要留意保暖、浴室溫差與室內通風，讓長輩舒服又安心地過冬。\n\n原文出處：Cute News 可愛媒體〈只是說一句「布丁狗好可愛」，阿嬤就從雲林抱來新竹！脆上7萬人按讚的祖孫愛：年末回家陪長輩的6個小練習〉 https://www.cutenews.tw/article/grandma-remembers-pompompurin-family-love-2026",
+     "body_format": "plain",
+     "body_markdown": "一句隨口說出的「布丁狗好可愛」，阿嬤竟然一直記在心裡。這篇從脆上一則讓 7 萬多人按讚的祖孫故事說起，整理了年末回家陪伴長輩的 6 個小練習。\n\n你有沒有過這種經驗：自己隨口說過的一句話，早就忘得一乾二淨，家裡的長輩卻默默記在心裡？\n\n11 月 12 日，脆（Threads）上有一則貼文，讓很多人看完又想笑、又有點鼻酸。\n\n## 阿嬤記得的，是你說過的喜歡\n\n一位 26 歲的網友分享，上次回家時，只是跟阿嬤聊到自己覺得布丁狗很可愛。沒想到這次見面，阿嬤竟然抱著一隻大大的布丁狗，從雲林一路來到新竹送給她。她感動地寫下：「都 26 歲了還是被當小孩愛著。」\n\n貼文裡還有一個可愛的小彩蛋：阿嬤忙著送禮的時候，阿公則在一旁專心追短劇。一個負責感人，一個負責好笑，簡直是台灣家庭最真實的畫面。根據第三方社群熱門榜的統計，這則貼文在一天內累積了約 7.6 萬個讚，許多人在留言分享自己被阿公阿嬤疼愛的回憶。\n\n剛好，戴著棕色貝雷帽的布丁狗在 1996 年登場，今年正好 30 歲。一隻陪伴很多人長大的角色，這次也成了祖孫之間最溫柔的信物。\n\n## 為什麼大家都被打中了？\n\n因為這份禮物重要的不是價格，而是「被記得」。長大以後，我們習慣自己處理工作、生活與各種煩惱，但在阿嬤眼裡，孫子孫女永遠是需要被照顧的孩子。這種愛很樸素，卻很有重量。\n\n## 年末回家，陪長輩的 6 個小練習\n\n- **也記住他們說過的話：**阿嬤提過想吃的那家粿、想去的那間廟，記在手機備忘錄裡，下次一起完成。\n- **一起看老照片：**請長輩說說照片裡的故事，你會聽到很多從來不知道的家族小事。\n- **教一個實用的小功能：**像是視訊通話、放大字體，慢慢教、不催促，讓聯絡變得更簡單。\n- **天冷多留意保暖：**東北季風來了，可以幫長輩檢查棉被、暖暖包與室內通風，洗澡時浴室溫差也要注意。\n- **陪他們做喜歡的事：**就算是一起看阿公在追的劇，也是一種陪伴，不一定要安排什麼大行程。\n- **好好收下他們的心意：**比起說「不用啦」，一句「謝謝阿嬤，我好喜歡」，常常就是長輩最想聽到的話。\n\n## 不住在一起，也能常常陪伴\n\n很多人跟這位網友一樣，因為工作或求學住在外地，一年回家的次數不多。其實陪伴不一定要很長的時間，固定每週打一通電話、傳一張今天吃的晚餐照片，或是問一句「今天有沒有比較冷？」，都能讓長輩感受到被惦記。也可以跟家人一起建立一個小群組，分享生活裡的可愛小事，讓距離變得沒有那麼遠。\n\n如果長輩不太會用手機，也別急著放棄。寫一張明信片、寄一包家鄉買不到的小點心，這種實體的心意，常常會被收藏很久很久。\n\n## 被愛著的人，也會變成溫柔的人\n\n這則故事之所以可愛，是因為它提醒我們：愛常常藏在很小的細節裡。今年冬天如果有機會回家，不妨也當一次「記得」的人，把長輩隨口說過的喜歡，悄悄放進你的行程裡。\n\n也歡迎你想一想：有沒有哪一次，你也被家人這樣溫柔地記住過呢？\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：這則阿嬤送布丁狗的故事是什麼時候發生的？**\nA：這是一位網友在 2026 年 11 月 12 日於 Threads 分享的個人經驗，本文依原 PO 公開自述整理。\n\n**Q：布丁狗是哪一年登場的？**\nA：三麗鷗角色布丁狗於 1996 年登場，2026 年正好是 30 週年。\n\n**Q：冬天陪伴長輩要注意什麼？**\nA：除了多聊天、一起做喜歡的事，也要留意保暖、浴室溫差與室內通風，讓長輩舒服又安心地過冬。\n\n---\n原文出處：Cute News 可愛媒體〈只是說一句「布丁狗好可愛」，阿嬤就從雲林抱來新竹！脆上7萬人按讚的祖孫愛：年末回家陪長輩的6個小練習〉 https://www.cutenews.tw/article/grandma-remembers-pompompurin-family-love-2026",
+     "body_html": "<p>一句隨口說出的「布丁狗好可愛」，阿嬤竟然一直記在心裡。這篇從脆上一則讓 7 萬多人按讚的祖孫故事說起，整理了年末回家陪伴長輩的 6 個小練習。</p>\n<p>你有沒有過這種經驗：自己隨口說過的一句話，早就忘得一乾二淨，家裡的長輩卻默默記在心裡？</p>\n<p>11 月 12 日，脆（Threads）上有一則貼文，讓很多人看完又想笑、又有點鼻酸。</p>\n<h2>阿嬤記得的，是你說過的喜歡</h2>\n<p>一位 26 歲的網友分享，上次回家時，只是跟阿嬤聊到自己覺得布丁狗很可愛。沒想到這次見面，阿嬤竟然抱著一隻大大的布丁狗，從雲林一路來到新竹送給她。她感動地寫下：「都 26 歲了還是被當小孩愛著。」</p>\n<p>貼文裡還有一個可愛的小彩蛋：阿嬤忙著送禮的時候，阿公則在一旁專心追短劇。一個負責感人，一個負責好笑，簡直是台灣家庭最真實的畫面。根據第三方社群熱門榜的統計，這則貼文在一天內累積了約 7.6 萬個讚，許多人在留言分享自己被阿公阿嬤疼愛的回憶。</p>\n<p>剛好，戴著棕色貝雷帽的布丁狗在 1996 年登場，今年正好 30 歲。一隻陪伴很多人長大的角色，這次也成了祖孫之間最溫柔的信物。</p>\n<h2>為什麼大家都被打中了？</h2>\n<p>因為這份禮物重要的不是價格，而是「被記得」。長大以後，我們習慣自己處理工作、生活與各種煩惱，但在阿嬤眼裡，孫子孫女永遠是需要被照顧的孩子。這種愛很樸素，卻很有重量。</p>\n<h2>年末回家，陪長輩的 6 個小練習</h2>\n<ul>\n<li><strong>也記住他們說過的話：</strong>阿嬤提過想吃的那家粿、想去的那間廟，記在手機備忘錄裡，下次一起完成。</li>\n<li><strong>一起看老照片：</strong>請長輩說說照片裡的故事，你會聽到很多從來不知道的家族小事。</li>\n<li><strong>教一個實用的小功能：</strong>像是視訊通話、放大字體，慢慢教、不催促，讓聯絡變得更簡單。</li>\n<li><strong>天冷多留意保暖：</strong>東北季風來了，可以幫長輩檢查棉被、暖暖包與室內通風，洗澡時浴室溫差也要注意。</li>\n<li><strong>陪他們做喜歡的事：</strong>就算是一起看阿公在追的劇，也是一種陪伴，不一定要安排什麼大行程。</li>\n<li><strong>好好收下他們的心意：</strong>比起說「不用啦」，一句「謝謝阿嬤，我好喜歡」，常常就是長輩最想聽到的話。</li>\n</ul>\n<h2>不住在一起，也能常常陪伴</h2>\n<p>很多人跟這位網友一樣，因為工作或求學住在外地，一年回家的次數不多。其實陪伴不一定要很長的時間，固定每週打一通電話、傳一張今天吃的晚餐照片，或是問一句「今天有沒有比較冷？」，都能讓長輩感受到被惦記。也可以跟家人一起建立一個小群組，分享生活裡的可愛小事，讓距離變得沒有那麼遠。</p>\n<p>如果長輩不太會用手機，也別急著放棄。寫一張明信片、寄一包家鄉買不到的小點心，這種實體的心意，常常會被收藏很久很久。</p>\n<h2>被愛著的人，也會變成溫柔的人</h2>\n<p>這則故事之所以可愛，是因為它提醒我們：愛常常藏在很小的細節裡。今年冬天如果有機會回家，不妨也當一次「記得」的人，把長輩隨口說過的喜歡，悄悄放進你的行程裡。</p>\n<p>也歡迎你想一想：有沒有哪一次，你也被家人這樣溫柔地記住過呢？</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：這則阿嬤送布丁狗的故事是什麼時候發生的？</strong>\nA：這是一位網友在 2026 年 11 月 12 日於 Threads 分享的個人經驗，本文依原 PO 公開自述整理。</p>\n<p><strong>Q：布丁狗是哪一年登場的？</strong>\nA：三麗鷗角色布丁狗於 1996 年登場，2026 年正好是 30 週年。</p>\n<p><strong>Q：冬天陪伴長輩要注意什麼？</strong>\nA：除了多聊天、一起做喜歡的事，也要留意保暖、浴室溫差與室內通風，讓長輩舒服又安心地過冬。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈只是說一句「布丁狗好可愛」，阿嬤就從雲林抱來新竹！脆上7萬人按讚的祖孫愛：年末回家陪長輩的6個小練習〉 https://www.cutenews.tw/article/grandma-remembers-pompompurin-family-love-2026</p>",
+     "tags": [
+      "Threads暖心故事",
+      "阿嬤",
+      "布丁狗",
+      "三麗鷗",
+      "祖孫",
+      "家人",
+      "陪伴長輩",
+      "年末回家"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1795174815-grandma-remembers-pompompurin-family-love-2026.jpg",
+       "role": "cover",
+       "alt": "只是說一句「布丁狗好可愛」，阿嬤就從雲林抱來新竹！脆上7萬人按讚的祖孫愛：年末回家陪長輩的6個小練習",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-22/cn-pixnet-3-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/cn-pixnet-3-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1795174815-grandma-remembers-pompompurin-family-love-2026.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/grandma-remembers-pompompurin-family-love-2026",
+     "source_title": "只是說一句「布丁狗好可愛」，阿嬤就從雲林抱來新竹！脆上7萬人按讚的祖孫愛：年末回家陪長輩的6個小練習",
+     "category": "生活風格"
+    }
+   ]
+  },
+  {
+   "id": "vocus",
+   "name": "方格子 vocus",
+   "platform_url": "https://vocus.cc/",
+   "lang": "zh",
+   "anchor": "#vocus",
+   "rules": "方格子編輯器支援標題與清單；品牌文發文前須加上與品牌的關係揭露，避免純廣告文（可能被下架）。",
+   "posts": [
+    {
+     "slot": "cn-vocus",
+     "kind": "cutenews",
+     "lang": "zh",
+     "title": "拉拉熊耶誕音樂盒在竹南轉起來了！2026苗栗耶誕城亮到2027/2/21：每晚整點燈光秀、角落小夥伴燈區，12/19–20親子市集、12/24–27耶誕演唱會",
+     "body": "拉拉熊耶誕音樂盒在苗栗竹南亮起來了！這篇整理 2026 苗栗耶誕城的亮燈期間、每晚整點燈光秀、周邊燈區與活動，以及白天、晚上串連的一日遊玩法。\n\n想帶孩子去看拉拉熊和角落小夥伴，不一定要出國！**「2026 苗栗耶誕城－苗栗來尞 CHILL 耶誕」**從 11 月 20 日點燈，一路亮到 **2027 年 2 月 21 日**，展期長達 94 天，橫跨耶誕、跨年、春節到元宵。兩大展區就在竹南的**苗北藝文中心**與**竹南運動公園**，每天 17:00 到 23:00 亮燈，免費參觀。\n\n## 主燈「拉拉熊耶誕旋轉夢」：像一個巨大的音樂盒\n\n今年的大型主燈以「耶誕音樂盒」為靈感，把聖誕樹、旋轉舞台、拉拉熊和燈光音樂結合在一起。依媒體與親子平台整理，每晚 18:00、19:00、20:00、21:00、22:00 整點各有一場燈光展演，每場約 3 分鐘（場次細節以主辦單位現場公告為準）。音樂一響起，旋轉的燈光就像打開了一個會發亮的禮物盒。\n\n## 「貓裏喵的慢慢邀請卡」：在燈區裡找角色\n\n活動以苗栗吉祥物「貓裏喵」的「慢慢邀請卡」為故事主軸，邀請大家放慢腳步。燈組分散在兩大園區各處，有拉拉熊、角落小夥伴等五大主題燈景，也融入木雕、溫泉等苗栗特色裝置。它不是一整片燈海，而是比較像「散步尋寶」，很適合傍晚帶孩子一邊走、一邊找角色拍照。\n\n## 接下來的週末活動\n\n**12/19–20 文創親子市集：**15:00–21:00，有在地美食、文創小物與免費親子 DIY（每日 17:00–20:30，限額 50 名，額滿為止）。\n\n**12/24–27 耶誕演唱會：**連續四天不同主題的耶誕音樂演出，免費參與，實際卡司與時段以官方粉專公告為準。\n\n**2027 年元旦起：**部分燈飾換上新春造型，變身「2027 苗栗歡聚城－苗栗來尞 CHILL 新年」，之後還有 1/16–17「苗栗在地好食光」與 2/13–14「甜蜜元宵市集」。\n\n苗栗縣政府表示，耶誕城也結合周邊商家優惠資訊，賞燈前後可以在竹南、頭份一帶吃頓晚餐、買點伴手禮。冬天的苗栗還有泰安、大湖、苑裡等地的溫泉，把賞燈和泡湯排在同一趟，就是很舒服的冬日小旅行。\n\n## 白天這樣玩，晚上再賞燈\n\n可以安排「白天山線、晚上燈區」的一日遊：上午騎舊山線鐵道自行車或到三義看木雕，中午吃一頓客家菜，下午泡個溫泉暖身，傍晚再回到竹南賞燈。苗北藝文中心地址是苗栗縣竹南鎮公園路 206 號，搭台鐵到竹南站後可轉乘公車或計程車；連假晚上人多，建議提早抵達。\n\n帶長輩同行的話，可以先在苗北藝文中心這側看主燈，再慢慢走到對面的竹南運動公園，沿路找角色燈組，累了就在旁邊的長椅坐一下，不用趕場。\n\n## 溫柔小提醒\n\n這週起東北季風增強，竹南靠海、晚上風比較大，帽子、外套和保溫杯都帶著；園區草地入夜後較暗，請牽好小朋友的手。DIY 名額有限，想參加記得早點到現場排隊。\n\n一個會轉圈的拉拉熊音樂盒、一路亮到元宵的燈，讓苗栗的冬天慢慢地、暖暖地發光。這個週末，來竹南「慢慢」地玩一晚吧！Cute News 陪你一起出發。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：2026 苗栗耶誕城在哪裡、亮到什麼時候？**\nA：在竹南苗北藝文中心與竹南運動公園，11 月 20 日至 2027 年 2 月 21 日，每天 17:00–23:00 亮燈。\n\n**Q：拉拉熊主燈燈光秀幾點？**\nA：依媒體整理，每晚 18:00 至 22:00 整點各一場、約 3 分鐘，實際以主辦單位現場公告為準。\n\n**Q：苗栗耶誕城 12 月有哪些活動？**\nA：12/19–20 有文創親子市集與免費 DIY，12/24–27 有連續四天的耶誕演唱會。\n\n---\n原文出處：Cute News 可愛媒體〈拉拉熊耶誕音樂盒在竹南轉起來了！2026苗栗耶誕城亮到2027/2/21：每晚整點燈光秀、角落小夥伴燈區，12/19–20親子市集、12/24–27耶誕演唱會〉 https://www.cutenews.tw/article/miaoli-christmas-city-2026-rilakkuma-zhunan-lights-guide",
+     "body_format": "markdown",
+     "body_markdown": "拉拉熊耶誕音樂盒在苗栗竹南亮起來了！這篇整理 2026 苗栗耶誕城的亮燈期間、每晚整點燈光秀、周邊燈區與活動，以及白天、晚上串連的一日遊玩法。\n\n想帶孩子去看拉拉熊和角落小夥伴，不一定要出國！**「2026 苗栗耶誕城－苗栗來尞 CHILL 耶誕」**從 11 月 20 日點燈，一路亮到 **2027 年 2 月 21 日**，展期長達 94 天，橫跨耶誕、跨年、春節到元宵。兩大展區就在竹南的**苗北藝文中心**與**竹南運動公園**，每天 17:00 到 23:00 亮燈，免費參觀。\n\n## 主燈「拉拉熊耶誕旋轉夢」：像一個巨大的音樂盒\n\n今年的大型主燈以「耶誕音樂盒」為靈感，把聖誕樹、旋轉舞台、拉拉熊和燈光音樂結合在一起。依媒體與親子平台整理，每晚 18:00、19:00、20:00、21:00、22:00 整點各有一場燈光展演，每場約 3 分鐘（場次細節以主辦單位現場公告為準）。音樂一響起，旋轉的燈光就像打開了一個會發亮的禮物盒。\n\n## 「貓裏喵的慢慢邀請卡」：在燈區裡找角色\n\n活動以苗栗吉祥物「貓裏喵」的「慢慢邀請卡」為故事主軸，邀請大家放慢腳步。燈組分散在兩大園區各處，有拉拉熊、角落小夥伴等五大主題燈景，也融入木雕、溫泉等苗栗特色裝置。它不是一整片燈海，而是比較像「散步尋寶」，很適合傍晚帶孩子一邊走、一邊找角色拍照。\n\n## 接下來的週末活動\n\n**12/19–20 文創親子市集：**15:00–21:00，有在地美食、文創小物與免費親子 DIY（每日 17:00–20:30，限額 50 名，額滿為止）。\n\n**12/24–27 耶誕演唱會：**連續四天不同主題的耶誕音樂演出，免費參與，實際卡司與時段以官方粉專公告為準。\n\n**2027 年元旦起：**部分燈飾換上新春造型，變身「2027 苗栗歡聚城－苗栗來尞 CHILL 新年」，之後還有 1/16–17「苗栗在地好食光」與 2/13–14「甜蜜元宵市集」。\n\n苗栗縣政府表示，耶誕城也結合周邊商家優惠資訊，賞燈前後可以在竹南、頭份一帶吃頓晚餐、買點伴手禮。冬天的苗栗還有泰安、大湖、苑裡等地的溫泉，把賞燈和泡湯排在同一趟，就是很舒服的冬日小旅行。\n\n## 白天這樣玩，晚上再賞燈\n\n可以安排「白天山線、晚上燈區」的一日遊：上午騎舊山線鐵道自行車或到三義看木雕，中午吃一頓客家菜，下午泡個溫泉暖身，傍晚再回到竹南賞燈。苗北藝文中心地址是苗栗縣竹南鎮公園路 206 號，搭台鐵到竹南站後可轉乘公車或計程車；連假晚上人多，建議提早抵達。\n\n帶長輩同行的話，可以先在苗北藝文中心這側看主燈，再慢慢走到對面的竹南運動公園，沿路找角色燈組，累了就在旁邊的長椅坐一下，不用趕場。\n\n## 溫柔小提醒\n\n這週起東北季風增強，竹南靠海、晚上風比較大，帽子、外套和保溫杯都帶著；園區草地入夜後較暗，請牽好小朋友的手。DIY 名額有限，想參加記得早點到現場排隊。\n\n一個會轉圈的拉拉熊音樂盒、一路亮到元宵的燈，讓苗栗的冬天慢慢地、暖暖地發光。這個週末，來竹南「慢慢」地玩一晚吧！Cute News 陪你一起出發。\n\n封面插畫：AI 繪製示意圖\n\n## 常見問題\n\n**Q：2026 苗栗耶誕城在哪裡、亮到什麼時候？**\nA：在竹南苗北藝文中心與竹南運動公園，11 月 20 日至 2027 年 2 月 21 日，每天 17:00–23:00 亮燈。\n\n**Q：拉拉熊主燈燈光秀幾點？**\nA：依媒體整理，每晚 18:00 至 22:00 整點各一場、約 3 分鐘，實際以主辦單位現場公告為準。\n\n**Q：苗栗耶誕城 12 月有哪些活動？**\nA：12/19–20 有文創親子市集與免費 DIY，12/24–27 有連續四天的耶誕演唱會。\n\n---\n原文出處：Cute News 可愛媒體〈拉拉熊耶誕音樂盒在竹南轉起來了！2026苗栗耶誕城亮到2027/2/21：每晚整點燈光秀、角落小夥伴燈區，12/19–20親子市集、12/24–27耶誕演唱會〉 https://www.cutenews.tw/article/miaoli-christmas-city-2026-rilakkuma-zhunan-lights-guide",
+     "body_html": "<p>拉拉熊耶誕音樂盒在苗栗竹南亮起來了！這篇整理 2026 苗栗耶誕城的亮燈期間、每晚整點燈光秀、周邊燈區與活動，以及白天、晚上串連的一日遊玩法。</p>\n<p>想帶孩子去看拉拉熊和角落小夥伴，不一定要出國！<strong>「2026 苗栗耶誕城－苗栗來尞 CHILL 耶誕」</strong>從 11 月 20 日點燈，一路亮到 <strong>2027 年 2 月 21 日</strong>，展期長達 94 天，橫跨耶誕、跨年、春節到元宵。兩大展區就在竹南的<strong>苗北藝文中心</strong>與<strong>竹南運動公園</strong>，每天 17:00 到 23:00 亮燈，免費參觀。</p>\n<h2>主燈「拉拉熊耶誕旋轉夢」：像一個巨大的音樂盒</h2>\n<p>今年的大型主燈以「耶誕音樂盒」為靈感，把聖誕樹、旋轉舞台、拉拉熊和燈光音樂結合在一起。依媒體與親子平台整理，每晚 18:00、19:00、20:00、21:00、22:00 整點各有一場燈光展演，每場約 3 分鐘（場次細節以主辦單位現場公告為準）。音樂一響起，旋轉的燈光就像打開了一個會發亮的禮物盒。</p>\n<h2>「貓裏喵的慢慢邀請卡」：在燈區裡找角色</h2>\n<p>活動以苗栗吉祥物「貓裏喵」的「慢慢邀請卡」為故事主軸，邀請大家放慢腳步。燈組分散在兩大園區各處，有拉拉熊、角落小夥伴等五大主題燈景，也融入木雕、溫泉等苗栗特色裝置。它不是一整片燈海，而是比較像「散步尋寶」，很適合傍晚帶孩子一邊走、一邊找角色拍照。</p>\n<h2>接下來的週末活動</h2>\n<p><strong>12/19–20 文創親子市集：</strong>15:00–21:00，有在地美食、文創小物與免費親子 DIY（每日 17:00–20:30，限額 50 名，額滿為止）。</p>\n<p><strong>12/24–27 耶誕演唱會：</strong>連續四天不同主題的耶誕音樂演出，免費參與，實際卡司與時段以官方粉專公告為準。</p>\n<p><strong>2027 年元旦起：</strong>部分燈飾換上新春造型，變身「2027 苗栗歡聚城－苗栗來尞 CHILL 新年」，之後還有 1/16–17「苗栗在地好食光」與 2/13–14「甜蜜元宵市集」。</p>\n<p>苗栗縣政府表示，耶誕城也結合周邊商家優惠資訊，賞燈前後可以在竹南、頭份一帶吃頓晚餐、買點伴手禮。冬天的苗栗還有泰安、大湖、苑裡等地的溫泉，把賞燈和泡湯排在同一趟，就是很舒服的冬日小旅行。</p>\n<h2>白天這樣玩，晚上再賞燈</h2>\n<p>可以安排「白天山線、晚上燈區」的一日遊：上午騎舊山線鐵道自行車或到三義看木雕，中午吃一頓客家菜，下午泡個溫泉暖身，傍晚再回到竹南賞燈。苗北藝文中心地址是苗栗縣竹南鎮公園路 206 號，搭台鐵到竹南站後可轉乘公車或計程車；連假晚上人多，建議提早抵達。</p>\n<p>帶長輩同行的話，可以先在苗北藝文中心這側看主燈，再慢慢走到對面的竹南運動公園，沿路找角色燈組，累了就在旁邊的長椅坐一下，不用趕場。</p>\n<h2>溫柔小提醒</h2>\n<p>這週起東北季風增強，竹南靠海、晚上風比較大，帽子、外套和保溫杯都帶著；園區草地入夜後較暗，請牽好小朋友的手。DIY 名額有限，想參加記得早點到現場排隊。</p>\n<p>一個會轉圈的拉拉熊音樂盒、一路亮到元宵的燈，讓苗栗的冬天慢慢地、暖暖地發光。這個週末，來竹南「慢慢」地玩一晚吧！Cute News 陪你一起出發。</p>\n<p>封面插畫：AI 繪製示意圖</p>\n<h2>常見問題</h2>\n<p><strong>Q：2026 苗栗耶誕城在哪裡、亮到什麼時候？</strong>\nA：在竹南苗北藝文中心與竹南運動公園，11 月 20 日至 2027 年 2 月 21 日，每天 17:00–23:00 亮燈。</p>\n<p><strong>Q：拉拉熊主燈燈光秀幾點？</strong>\nA：依媒體整理，每晚 18:00 至 22:00 整點各一場、約 3 分鐘，實際以主辦單位現場公告為準。</p>\n<p><strong>Q：苗栗耶誕城 12 月有哪些活動？</strong>\nA：12/19–20 有文創親子市集與免費 DIY，12/24–27 有連續四天的耶誕演唱會。</p>\n<hr />\n<p>原文出處：Cute News 可愛媒體〈拉拉熊耶誕音樂盒在竹南轉起來了！2026苗栗耶誕城亮到2027/2/21：每晚整點燈光秀、角落小夥伴燈區，12/19–20親子市集、12/24–27耶誕演唱會〉 https://www.cutenews.tw/article/miaoli-christmas-city-2026-rilakkuma-zhunan-lights-guide</p>",
+     "tags": [
+      "苗栗耶誕城",
+      "2026苗栗耶誕城",
+      "拉拉熊",
+      "角落小夥伴",
+      "竹南景點",
+      "苗北藝文中心",
+      "竹南運動公園",
+      "苗栗聖誕節"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1796754552-miaoli-christmas-city-2026-rilakkuma-zhunan-lights-guide.jpg",
+       "role": "cover",
+       "alt": "拉拉熊耶誕音樂盒在竹南轉起來了！2026苗栗耶誕城亮到2027/2/21：每晚整點燈光秀、角落小夥伴燈區，12/19–20親子市集、12/24–27耶誕演唱會",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-22/cn-vocus-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/cn-vocus-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1796754552-miaoli-christmas-city-2026-rilakkuma-zhunan-lights-guide.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/miaoli-christmas-city-2026-rilakkuma-zhunan-lights-guide",
+     "source_title": "拉拉熊耶誕音樂盒在竹南轉起來了！2026苗栗耶誕城亮到2027/2/21：每晚整點燈光秀、角落小夥伴燈區，12/19–20親子市集、12/24–27耶誕演唱會",
+     "category": "旅遊資訊"
+    }
+   ]
+  },
+  {
+   "id": "medium",
+   "name": "Medium",
+   "platform_url": "https://medium.com/",
+   "lang": "en",
+   "anchor": "#medium",
+   "rules": "For cutenews reposts prefer Medium's 'Import a story' (sets the canonical URL to the cutenews.tw original). For brand posts, add your brand-relationship disclosure before posting.",
+   "posts": [
+    {
+     "slot": "cn-medium",
+     "kind": "cutenews",
+     "lang": "en",
+     "title": "Peel a Tangerine Straight from the Orchard: A Guide to 4 Tangerine-Picking Orchards in Hsinchu for Winter 2026, in Xinpu, Baoshan and Guanxi, with Ticket Prices from NT$50 to NT$150 That Can Be Deducted from Your Purchase",
+     "body": "*Translated from Cute News (cutenews.tw), a Traditional Chinese site. A guide to four tangerine-picking orchards in Hsinchu, published on December 12, 2026.*\n\nDecember is the sweetest season for tangerines! Walk into an orchard on a hillside, where the sunlight makes each citrus fruit glow, and the fragrance of a freshly peeled tangerine fills your palms all at once. The Xinpu (新埔), Baoshan (寶山) and Guanxi (關西) areas of Hsinchu are popular winter tangerine-picking spots for people in northern Taiwan. Around this time, orchards open one after another, and sugar tangerines (砂糖橘) and \"emperor\" tangerines (帝王柑) take turns coming into season. Cute News has put together the opening information for 4 sightseeing orchards in Hsinchu. If you want to take the family out at the weekend, you can save this first.\n\n## Xinpu | Xinbao Sightseeing Orchard (新寶觀光果園): a free farm truck takes you up the hill\n\nAccording to a December 9 report by ETtoday Travel Cloud (ETtoday 旅遊雲), Xinbao Sightseeing Orchard is about 4 km from the Qionglin (芎林) interchange on National Freeway No. 3. It grows several varieties, including ponkan (椪柑), red-fleshed oranges (紅肉柳丁), sugar tangerines, emperor tangerines and \"yanyang\" tangerines (豔陽柑), and it opens gradually from mid-November each year. The ticket is NT$100 per person (charged from the age of 1) and can be fully deducted from fruit-picking purchases, but any unused amount is not refunded. There is a steep slope between the ticket office and the orchard, and the orchard provides free farm trucks and vans as a shuttle. Free tasting is available in the orchard, but bringing a juicer is not allowed. Opening hours are 08:00–16:00.\n\n## Xinpu | Lumingkeng Mixed Sightseeing Orchard (鹿鳴坑綜合觀光果園): ride an iron ox cart to pick ponkan\n\nAccording to 2026 information compiled by a parenting blogger, Lumingkeng Mixed Sightseeing Orchard opened the first batch of varieties on November 14, opened emperor tangerine and sugar tangerine picking on December 5, and opens all varieties fully from January 1, 2027. The ticket is NT$50 per person, and you can eat while you pick. Scissors require a deposit, which is returned at checkout. To pick ponkan, you take the orchard's iron ox shuttle cart (鐵牛) up the hill, which is the part that excites children the most. The orchard has no parking lot of its own, so you need to park by the roadside in accordance with the rules.\n\n## Baoshan | Juman Yuan Baoshan Farm (桔滿緣寶山農場): reachable by bus\n\nJuman Yuan Baoshan Farm opened for fruit picking on December 5 this year. Opening hours are 09:00–17:00, and it is closed on Mondays. According to a blogger's sharing, the ticket is NT$100, and it can be fully deducted if you spend NT$700 or more on purchases (up to NT$500 per car). Tangerines in the orchard can be tasted, and peels should be put into the sorting bins. If you are not driving, you can take bus 5823 from Hsinchu Railway Station to the \"Huangcuo\" (黃厝) stop and then walk about 5 minutes.\n\n## Guanxi | Dongshan Farm (東山農園): sugar tangerine picking opens on 12/20\n\nDongshan Farm's official website announced that picking of green-skinned ponkan opened on November 7; according to a blogger's mid-November update, sugar tangerines were expected to open on December 20. The entry fee is NT$150 and can be deducted from fruit-picking costs; the deductible amount differs between weekdays and holidays. You cannot eat while picking inside the orchard; if you want to taste, you can try it at the entrance. Opening hours are 09:00–17:00 (from November to the end of March each year).\n\n## 5 small tips for picking tangerines\n\n**1. Check before you go:** The varieties open at each orchard and the prices may change every day, so follow each orchard's announcement on the day.\n\n**2. Wear shoes that are easy to walk in:** Orchards are mostly on hillsides, so light clothing and non-slip shoes are the most practical.\n\n**3. Bring mosquito repellent:** There are quite a few mosquitoes in orchards, so spray some before you go.\n\n**4. Only pick fruit that has turned fully yellow:** Use scissors to cut close to the stem, so you don't damage the neighbouring fruit and branches. Many orchards explain that the white powder on the peel is calcium carbonate used to protect the fruit; just wash it off when you get home.\n\n**5. Check the weather before heading out:** From the 14th, the northeast monsoon strengthens, and northern Taiwan turns cooler with rain; on Sunday the 13th the daytime weather is relatively stable and suitable for outdoor plans.\n\nAfter picking, sit down beside the orchard and peel a tangerine. The sweet-and-sour juice with the winter sunshine is the simplest kind of happiness. The tangerine fragrance you can't take home can stay in today's memories. Cute News walks with you into the fields of every season.\n\nCover illustration: AI-generated illustration\n\n## FAQ\n\n**Q: When is the best time to pick tangerines in Hsinchu?**\nA: The orchards open gradually from about November, and from December varieties such as sugar tangerines and emperor tangerines come into picking season one after another. The season mostly lasts until the following spring. Please check each orchard's announcement on the day for which varieties are open.\n\n**Q: Can the tangerine-picking ticket be deducted?**\nA: Most can. For example, Xinbao's NT$100 ticket can be fully deducted, Juman Yuan allows a deduction for purchases of NT$700 or more, and Dongshan's NT$150 entry fee can be deducted from fruit-picking costs, but any unused amount is usually not refunded.\n\n**Q: Can I go without a car?**\nA: For Juman Yuan in Baoshan, you can take bus 5823 from Hsinchu Railway Station to the Huangcuo stop and walk about 5 minutes. The other orchards are mostly in mountain areas, so driving or arranging a shuttle is recommended.\n\n---\nSource (Chinese original): Cute News — https://www.cutenews.tw/article/hsinchu-tangerine-picking-2026-xinpu-baoshan-guanxi-orchards-guide\n",
+     "body_format": "markdown",
+     "body_markdown": "*Translated from Cute News (cutenews.tw), a Traditional Chinese site. A guide to four tangerine-picking orchards in Hsinchu, published on December 12, 2026.*\n\nDecember is the sweetest season for tangerines! Walk into an orchard on a hillside, where the sunlight makes each citrus fruit glow, and the fragrance of a freshly peeled tangerine fills your palms all at once. The Xinpu (新埔), Baoshan (寶山) and Guanxi (關西) areas of Hsinchu are popular winter tangerine-picking spots for people in northern Taiwan. Around this time, orchards open one after another, and sugar tangerines (砂糖橘) and \"emperor\" tangerines (帝王柑) take turns coming into season. Cute News has put together the opening information for 4 sightseeing orchards in Hsinchu. If you want to take the family out at the weekend, you can save this first.\n\n## Xinpu | Xinbao Sightseeing Orchard (新寶觀光果園): a free farm truck takes you up the hill\n\nAccording to a December 9 report by ETtoday Travel Cloud (ETtoday 旅遊雲), Xinbao Sightseeing Orchard is about 4 km from the Qionglin (芎林) interchange on National Freeway No. 3. It grows several varieties, including ponkan (椪柑), red-fleshed oranges (紅肉柳丁), sugar tangerines, emperor tangerines and \"yanyang\" tangerines (豔陽柑), and it opens gradually from mid-November each year. The ticket is NT$100 per person (charged from the age of 1) and can be fully deducted from fruit-picking purchases, but any unused amount is not refunded. There is a steep slope between the ticket office and the orchard, and the orchard provides free farm trucks and vans as a shuttle. Free tasting is available in the orchard, but bringing a juicer is not allowed. Opening hours are 08:00–16:00.\n\n## Xinpu | Lumingkeng Mixed Sightseeing Orchard (鹿鳴坑綜合觀光果園): ride an iron ox cart to pick ponkan\n\nAccording to 2026 information compiled by a parenting blogger, Lumingkeng Mixed Sightseeing Orchard opened the first batch of varieties on November 14, opened emperor tangerine and sugar tangerine picking on December 5, and opens all varieties fully from January 1, 2027. The ticket is NT$50 per person, and you can eat while you pick. Scissors require a deposit, which is returned at checkout. To pick ponkan, you take the orchard's iron ox shuttle cart (鐵牛) up the hill, which is the part that excites children the most. The orchard has no parking lot of its own, so you need to park by the roadside in accordance with the rules.\n\n## Baoshan | Juman Yuan Baoshan Farm (桔滿緣寶山農場): reachable by bus\n\nJuman Yuan Baoshan Farm opened for fruit picking on December 5 this year. Opening hours are 09:00–17:00, and it is closed on Mondays. According to a blogger's sharing, the ticket is NT$100, and it can be fully deducted if you spend NT$700 or more on purchases (up to NT$500 per car). Tangerines in the orchard can be tasted, and peels should be put into the sorting bins. If you are not driving, you can take bus 5823 from Hsinchu Railway Station to the \"Huangcuo\" (黃厝) stop and then walk about 5 minutes.\n\n## Guanxi | Dongshan Farm (東山農園): sugar tangerine picking opens on 12/20\n\nDongshan Farm's official website announced that picking of green-skinned ponkan opened on November 7; according to a blogger's mid-November update, sugar tangerines were expected to open on December 20. The entry fee is NT$150 and can be deducted from fruit-picking costs; the deductible amount differs between weekdays and holidays. You cannot eat while picking inside the orchard; if you want to taste, you can try it at the entrance. Opening hours are 09:00–17:00 (from November to the end of March each year).\n\n## 5 small tips for picking tangerines\n\n**1. Check before you go:** The varieties open at each orchard and the prices may change every day, so follow each orchard's announcement on the day.\n\n**2. Wear shoes that are easy to walk in:** Orchards are mostly on hillsides, so light clothing and non-slip shoes are the most practical.\n\n**3. Bring mosquito repellent:** There are quite a few mosquitoes in orchards, so spray some before you go.\n\n**4. Only pick fruit that has turned fully yellow:** Use scissors to cut close to the stem, so you don't damage the neighbouring fruit and branches. Many orchards explain that the white powder on the peel is calcium carbonate used to protect the fruit; just wash it off when you get home.\n\n**5. Check the weather before heading out:** From the 14th, the northeast monsoon strengthens, and northern Taiwan turns cooler with rain; on Sunday the 13th the daytime weather is relatively stable and suitable for outdoor plans.\n\nAfter picking, sit down beside the orchard and peel a tangerine. The sweet-and-sour juice with the winter sunshine is the simplest kind of happiness. The tangerine fragrance you can't take home can stay in today's memories. Cute News walks with you into the fields of every season.\n\nCover illustration: AI-generated illustration\n\n## FAQ\n\n**Q: When is the best time to pick tangerines in Hsinchu?**\nA: The orchards open gradually from about November, and from December varieties such as sugar tangerines and emperor tangerines come into picking season one after another. The season mostly lasts until the following spring. Please check each orchard's announcement on the day for which varieties are open.\n\n**Q: Can the tangerine-picking ticket be deducted?**\nA: Most can. For example, Xinbao's NT$100 ticket can be fully deducted, Juman Yuan allows a deduction for purchases of NT$700 or more, and Dongshan's NT$150 entry fee can be deducted from fruit-picking costs, but any unused amount is usually not refunded.\n\n**Q: Can I go without a car?**\nA: For Juman Yuan in Baoshan, you can take bus 5823 from Hsinchu Railway Station to the Huangcuo stop and walk about 5 minutes. The other orchards are mostly in mountain areas, so driving or arranging a shuttle is recommended.\n\n---\nSource (Chinese original): Cute News — https://www.cutenews.tw/article/hsinchu-tangerine-picking-2026-xinpu-baoshan-guanxi-orchards-guide\n",
+     "body_html": "<p><em>Translated from Cute News (cutenews.tw), a Traditional Chinese site. A guide to four tangerine-picking orchards in Hsinchu, published on December 12, 2026.</em></p>\n<p>December is the sweetest season for tangerines! Walk into an orchard on a hillside, where the sunlight makes each citrus fruit glow, and the fragrance of a freshly peeled tangerine fills your palms all at once. The Xinpu (新埔), Baoshan (寶山) and Guanxi (關西) areas of Hsinchu are popular winter tangerine-picking spots for people in northern Taiwan. Around this time, orchards open one after another, and sugar tangerines (砂糖橘) and \"emperor\" tangerines (帝王柑) take turns coming into season. Cute News has put together the opening information for 4 sightseeing orchards in Hsinchu. If you want to take the family out at the weekend, you can save this first.</p>\n<h2>Xinpu | Xinbao Sightseeing Orchard (新寶觀光果園): a free farm truck takes you up the hill</h2>\n<p>According to a December 9 report by ETtoday Travel Cloud (ETtoday 旅遊雲), Xinbao Sightseeing Orchard is about 4 km from the Qionglin (芎林) interchange on National Freeway No. 3. It grows several varieties, including ponkan (椪柑), red-fleshed oranges (紅肉柳丁), sugar tangerines, emperor tangerines and \"yanyang\" tangerines (豔陽柑), and it opens gradually from mid-November each year. The ticket is NT$100 per person (charged from the age of 1) and can be fully deducted from fruit-picking purchases, but any unused amount is not refunded. There is a steep slope between the ticket office and the orchard, and the orchard provides free farm trucks and vans as a shuttle. Free tasting is available in the orchard, but bringing a juicer is not allowed. Opening hours are 08:00–16:00.</p>\n<h2>Xinpu | Lumingkeng Mixed Sightseeing Orchard (鹿鳴坑綜合觀光果園): ride an iron ox cart to pick ponkan</h2>\n<p>According to 2026 information compiled by a parenting blogger, Lumingkeng Mixed Sightseeing Orchard opened the first batch of varieties on November 14, opened emperor tangerine and sugar tangerine picking on December 5, and opens all varieties fully from January 1, 2027. The ticket is NT$50 per person, and you can eat while you pick. Scissors require a deposit, which is returned at checkout. To pick ponkan, you take the orchard's iron ox shuttle cart (鐵牛) up the hill, which is the part that excites children the most. The orchard has no parking lot of its own, so you need to park by the roadside in accordance with the rules.</p>\n<h2>Baoshan | Juman Yuan Baoshan Farm (桔滿緣寶山農場): reachable by bus</h2>\n<p>Juman Yuan Baoshan Farm opened for fruit picking on December 5 this year. Opening hours are 09:00–17:00, and it is closed on Mondays. According to a blogger's sharing, the ticket is NT$100, and it can be fully deducted if you spend NT$700 or more on purchases (up to NT$500 per car). Tangerines in the orchard can be tasted, and peels should be put into the sorting bins. If you are not driving, you can take bus 5823 from Hsinchu Railway Station to the \"Huangcuo\" (黃厝) stop and then walk about 5 minutes.</p>\n<h2>Guanxi | Dongshan Farm (東山農園): sugar tangerine picking opens on 12/20</h2>\n<p>Dongshan Farm's official website announced that picking of green-skinned ponkan opened on November 7; according to a blogger's mid-November update, sugar tangerines were expected to open on December 20. The entry fee is NT$150 and can be deducted from fruit-picking costs; the deductible amount differs between weekdays and holidays. You cannot eat while picking inside the orchard; if you want to taste, you can try it at the entrance. Opening hours are 09:00–17:00 (from November to the end of March each year).</p>\n<h2>5 small tips for picking tangerines</h2>\n<p><strong>1. Check before you go:</strong> The varieties open at each orchard and the prices may change every day, so follow each orchard's announcement on the day.</p>\n<p><strong>2. Wear shoes that are easy to walk in:</strong> Orchards are mostly on hillsides, so light clothing and non-slip shoes are the most practical.</p>\n<p><strong>3. Bring mosquito repellent:</strong> There are quite a few mosquitoes in orchards, so spray some before you go.</p>\n<p><strong>4. Only pick fruit that has turned fully yellow:</strong> Use scissors to cut close to the stem, so you don't damage the neighbouring fruit and branches. Many orchards explain that the white powder on the peel is calcium carbonate used to protect the fruit; just wash it off when you get home.</p>\n<p><strong>5. Check the weather before heading out:</strong> From the 14th, the northeast monsoon strengthens, and northern Taiwan turns cooler with rain; on Sunday the 13th the daytime weather is relatively stable and suitable for outdoor plans.</p>\n<p>After picking, sit down beside the orchard and peel a tangerine. The sweet-and-sour juice with the winter sunshine is the simplest kind of happiness. The tangerine fragrance you can't take home can stay in today's memories. Cute News walks with you into the fields of every season.</p>\n<p>Cover illustration: AI-generated illustration</p>\n<h2>FAQ</h2>\n<p><strong>Q: When is the best time to pick tangerines in Hsinchu?</strong>\nA: The orchards open gradually from about November, and from December varieties such as sugar tangerines and emperor tangerines come into picking season one after another. The season mostly lasts until the following spring. Please check each orchard's announcement on the day for which varieties are open.</p>\n<p><strong>Q: Can the tangerine-picking ticket be deducted?</strong>\nA: Most can. For example, Xinbao's NT$100 ticket can be fully deducted, Juman Yuan allows a deduction for purchases of NT$700 or more, and Dongshan's NT$150 entry fee can be deducted from fruit-picking costs, but any unused amount is usually not refunded.</p>\n<p><strong>Q: Can I go without a car?</strong>\nA: For Juman Yuan in Baoshan, you can take bus 5823 from Hsinchu Railway Station to the Huangcuo stop and walk about 5 minutes. The other orchards are mostly in mountain areas, so driving or arranging a shuttle is recommended.</p>\n<hr />\n<p>Source (Chinese original): Cute News — https://www.cutenews.tw/article/hsinchu-tangerine-picking-2026-xinpu-baoshan-guanxi-orchards-guide</p>",
+     "tags": [
+      "Hsinchu",
+      "tangerine picking",
+      "Taiwan travel",
+      "winter fruit",
+      "family trip",
+      "Xinpu",
+      "Baoshan",
+      "Guanxi",
+      "orchards"
+     ],
+     "images": [
+      {
+       "src": "https://www.cutenews.tw/uploads/1797014040-hsinchu-tangerine-picking-2026-xinpu-baoshan-guanxi-orchards.jpg",
+       "role": "cover",
+       "alt": "冬天就是要去果園剝橘子！2026新竹採橘子4園一次看：新埔新寶、鹿鳴坑，寶山桔滿緣、關西東山，門票50到150元可折抵、砂糖橘陸續開採",
+       "caption": "封面圖（cutenews.tw 原文封面）",
+       "file": "img/2026-12-22/cn-medium-1.jpg",
+       "url": "https://jimhsu2000-alt.github.io/bunnyville-reports/posting/img/2026-12-22/cn-medium-1.jpg",
+       "original": "https://www.cutenews.tw/uploads/1797014040-hsinchu-tangerine-picking-2026-xinpu-baoshan-guanxi-orchards.jpg",
+       "size": [
+        1600,
+        900
+       ]
+      }
+     ],
+     "disclosure_required": false,
+     "source_url": "https://www.cutenews.tw/article/hsinchu-tangerine-picking-2026-xinpu-baoshan-guanxi-orchards-guide",
+     "source_title": "冬天就是要去果園剝橘子！2026新竹採橘子4園一次看：新埔新寶、鹿鳴坑，寶山桔滿緣、關西東山，門票50到150元可折抵、砂糖橘陸續開採",
+     "category": "旅遊資訊"
+    }
+   ]
+  },
+  {
+   "id": "substack",
+   "name": "Substack",
+   "platform_url": "https://substack.com/",
+   "lang": "en",
+   "anchor": "#substack",
+   "rules": "Publish as a post (sending to subscribers is optional). Keep the source line at the end of cutenews reposts; for brand posts add your brand-relationship disclosure before posting.",
+   "posts": []
+  }
+ ]
+}
